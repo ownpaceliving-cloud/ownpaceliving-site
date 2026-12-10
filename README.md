@@ -1,0 +1,19 @@
+# Own Pace Living website
+
+Plain HTML/CSS/JS. No build step. Open `index.html` in a browser to preview.
+
+## Pages
+- `index.html` home, `reacher.html` grabber 2-pack (waitlist until a supplier is set), `medical-alert-quiz.html` 5-question quiz with email capture
+- `about.html`, `help.html` (returns + shipping), `privacy.html`, `disclosure.html`, `thanks.html`
+
+## Settings to fill in (`assets/config.js`)
+- `formEndpoint`: free form at formspree.io; paste its URL so email signups are collected.
+- `affiliateLinks`: paste each program's link once approved (Alert1 on Awin etc.).
+
+## Before ads
+- Paste the Meta Pixel base code where `<!-- META PIXEL -->` sits in each page's `<head>`. Events already wired: `Lead` (reacher waitlist), custom `QuizStart`, `QuizComplete`, `QuizSignup`, `AffiliateClick`. Quiz answers are never sent to Meta.
+- Edit the About story and delivery window (look for `EDIT:` comments).
+- Add real photos in `assets/` (see comments in index.html and reacher.html).
+
+## Domain (Squarespace) → hosting
+Point ownpaceliving.com's DNS at the host (Cloudflare Pages / Netlify / GitHub Pages) using the records the host gives you.
