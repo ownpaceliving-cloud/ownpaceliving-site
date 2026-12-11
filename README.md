@@ -17,3 +17,8 @@ Plain HTML/CSS/JS. No build step. Open `index.html` in a browser to preview.
 
 ## Domain (Squarespace) → hosting
 Point ownpaceliving.com's DNS at the host (Cloudflare Pages / Netlify / GitHub Pages) using the records the host gives you.
+
+## Buying guides (blog)
+- `guides/` holds money-first buying guides. Each has a quick answer box, FAQ and Article schema for Google and AI answers. `sitemap.xml`, `robots.txt` and `llms.txt` list them.
+- Amazon buttons are search links. Paste your Amazon Associates tracking ID into `amazonTag` in `assets/config.js` and every button starts earning.
+- After approval, submit `https://ownpaceliving.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
