@@ -22,7 +22,7 @@
 .lp-hero p{font-size:20px;max-width:680px;margin:0 auto 6px}
 .ggrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:22px;padding:24px 0 40px}
 .gcard{background:#fff;border:1px solid #e4e0d6;border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
-.gimg{display:flex;align-items:center;justify-content:center;aspect-ratio:4/3;font-size:84px;text-decoration:none}
+.gimg{display:block;position:relative;aspect-ratio:4/3;background:#e6efe9;overflow:hidden}.gimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.gimg:hover img{transform:scale(1.04)}.gimg .credit{position:absolute;right:8px;bottom:6px;font-size:11px;color:#fff;background:rgba(0,0,0,.45);padding:2px 6px;border-radius:6px}
 .gbody{padding:18px 20px 22px;display:flex;flex-direction:column;gap:10px;flex:1}
 .gbody h2{font-size:23px;margin:0}
 .gbody p{margin:0;font-size:18px;line-height:1.5;flex:1}
@@ -44,7 +44,7 @@
     <h2 class="lp-sec" id="grandkids">For the grandkids</h2>
     <section class="ggrid" aria-label="Gift picks">
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Bluey+Light+and+Surprise+Heeler+House" rel="sponsored nofollow noopener" target="_blank" style="background:#e6efe9" aria-label="Bluey&#x27;s Light &amp; Surprise Heeler House on Amazon"><span aria-hidden="true">🏠</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Bluey+Light+and+Surprise+Heeler+House" rel="sponsored nofollow noopener" target="_blank" aria-label="Bluey&#x27;s Light &amp; Surprise Heeler House on Amazon"><img src="https://images.unsplash.com/photo-1701854711357-ac1374019816?w=640&q=70&auto=format&fit=crop" alt="Wrapped presents under a Christmas tree" loading="lazy" width="640" height="480"><span class="credit">Photo: Eugenia Pan'kiv / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Ages 3 and up</span>
     <h2>Bluey&#x27;s Light &amp; Surprise Heeler House</h2>
@@ -53,7 +53,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=KPop+Demon+Hunters+singing+doll" rel="sponsored nofollow noopener" target="_blank" style="background:#f6ead2" aria-label="KPop Demon Hunters singing dolls on Amazon"><span aria-hidden="true">🎤</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=KPop+Demon+Hunters+singing+doll" rel="sponsored nofollow noopener" target="_blank" aria-label="KPop Demon Hunters singing dolls on Amazon"><img src="https://images.unsplash.com/photo-1543590171-8d8f63719332?w=640&q=70&auto=format&fit=crop" alt="Toys by a Christmas tree" loading="lazy" width="640" height="480"><span class="credit">Photo: Annie Spratt / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Ages 4 and up</span>
     <h2>KPop Demon Hunters singing dolls</h2>
@@ -62,7 +62,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Tickle+Me+Elmo+Giggle+Max" rel="sponsored nofollow noopener" target="_blank" style="background:#f3e3e3" aria-label="Tickle Me Elmo Giggle Max on Amazon"><span aria-hidden="true">🧸</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Tickle+Me+Elmo+Giggle+Max" rel="sponsored nofollow noopener" target="_blank" aria-label="Tickle Me Elmo Giggle Max on Amazon"><img src="https://images.unsplash.com/photo-1671993791134-6df684abf714?w=640&q=70&auto=format&fit=crop" alt="A wagon of stuffed animals by a Christmas tree" loading="lazy" width="640" height="480"><span class="credit">Photo: Jessica Christian / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Toddlers</span>
     <h2>Tickle Me Elmo Giggle Max</h2>
@@ -71,7 +71,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Gui+Gui+Mega+Slime+Haul" rel="sponsored nofollow noopener" target="_blank" style="background:#e3ecf3" aria-label="Gui Gui Mega Slime Haul on Amazon"><span aria-hidden="true">🫧</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Gui+Gui+Mega+Slime+Haul" rel="sponsored nofollow noopener" target="_blank" aria-label="Gui Gui Mega Slime Haul on Amazon"><img src="https://images.unsplash.com/photo-1785233765883-bac7637e761d?w=640&q=70&auto=format&fit=crop" alt="A hand holding slime" loading="lazy" width="640" height="480"><span class="credit">Photo: Shubham Dhage / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Ages 6 and up</span>
     <h2>Gui Gui Mega Slime Haul</h2>
@@ -80,7 +80,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Tamagotchi+Paradise" rel="sponsored nofollow noopener" target="_blank" style="background:#e6efe9" aria-label="Tamagotchi Paradise on Amazon"><span aria-hidden="true">🥚</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Tamagotchi+Paradise" rel="sponsored nofollow noopener" target="_blank" aria-label="Tamagotchi Paradise on Amazon"><img src="https://images.unsplash.com/photo-1640519066824-9f76e650fc15?w=640&q=70&auto=format&fit=crop" alt="An original 1996 Tamagotchi" loading="lazy" width="640" height="480"><span class="credit">Photo: COSMOH / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Ages 6 and up</span>
     <h2>Tamagotchi Paradise</h2>
@@ -89,7 +89,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Canon+PowerShot+G7+X+Mark+III" rel="sponsored nofollow noopener" target="_blank" style="background:#f6ead2" aria-label="Canon PowerShot G7 X camera on Amazon"><span aria-hidden="true">📷</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=Canon+PowerShot+G7+X+Mark+III" rel="sponsored nofollow noopener" target="_blank" aria-label="Canon PowerShot G7 X camera on Amazon"><img src="https://images.unsplash.com/photo-1558530737-1a5aad5874f7?w=640&q=70&auto=format&fit=crop" alt="A black point-and-shoot camera" loading="lazy" width="640" height="480"><span class="credit">Photo: Joey Huang / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Teens and young adults</span>
     <h2>Canon PowerShot G7 X camera</h2>
@@ -98,7 +98,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=walking+pad+under+desk+treadmill" rel="sponsored nofollow noopener" target="_blank" style="background:#f3e3e3" aria-label="Under-desk walking pad on Amazon"><span aria-hidden="true">🚶</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=walking+pad+under+desk+treadmill" rel="sponsored nofollow noopener" target="_blank" aria-label="Under-desk walking pad on Amazon"><img src="https://images.unsplash.com/photo-1637714409323-d5e6e9731252?w=640&q=70&auto=format&fit=crop" alt="Walking on a treadmill" loading="lazy" width="640" height="480"><span class="credit">Photo: Intenza Fitness / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">Teens and young adults</span>
     <h2>Under-desk walking pad</h2>
@@ -111,7 +111,7 @@
     <p class="lp-sub">Because the cat is family too.</p>
     <section class="ggrid" aria-label="Gifts for cats">
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=feather+wand+cat+toy" rel="sponsored nofollow noopener" target="_blank" style="background:#e6efe9" aria-label="Feather wand toy on Amazon"><span aria-hidden="true">🪶</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=feather+wand+cat+toy" rel="sponsored nofollow noopener" target="_blank" aria-label="Feather wand toy on Amazon"><img src="https://images.unsplash.com/photo-1708979346185-5f3235e1becd?w=640&q=70&auto=format&fit=crop" alt="A cat playing with a toy" loading="lazy" width="640" height="480"><span class="credit">Photo: nader saremi / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">For playful cats</span>
     <h2>Feather wand toy</h2>
@@ -120,7 +120,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=catnip+kicker+cat+toy" rel="sponsored nofollow noopener" target="_blank" style="background:#f6ead2" aria-label="Catnip kicker toy on Amazon"><span aria-hidden="true">🌿</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=catnip+kicker+cat+toy" rel="sponsored nofollow noopener" target="_blank" aria-label="Catnip kicker toy on Amazon"><img src="https://images.unsplash.com/photo-1770751857462-4954bffba866?w=640&q=70&auto=format&fit=crop" alt="A kitten playing with a colorful toy" loading="lazy" width="640" height="480"><span class="credit">Photo: Galina Bogdanova / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">For cats who love catnip</span>
     <h2>Catnip kicker toy</h2>
@@ -129,7 +129,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=crinkle+cat+tunnel+collapsible" rel="sponsored nofollow noopener" target="_blank" style="background:#f3e3e3" aria-label="Crinkle cat tunnel on Amazon"><span aria-hidden="true">🌀</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=crinkle+cat+tunnel+collapsible" rel="sponsored nofollow noopener" target="_blank" aria-label="Crinkle cat tunnel on Amazon"><img src="https://images.unsplash.com/photo-1684217336119-893cfb549d4a?w=640&q=70&auto=format&fit=crop" alt="A white cat playing with a toy" loading="lazy" width="640" height="480"><span class="credit">Photo: lanlan wu / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">For curious cats</span>
     <h2>Crinkle cat tunnel</h2>
@@ -138,7 +138,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=cat+window+perch+suction" rel="sponsored nofollow noopener" target="_blank" style="background:#e3ecf3" aria-label="Window perch on Amazon"><span aria-hidden="true">🪟</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=cat+window+perch+suction" rel="sponsored nofollow noopener" target="_blank" aria-label="Window perch on Amazon"><img src="https://images.unsplash.com/photo-1738093174896-5c5adecf5185?w=640&q=70&auto=format&fit=crop" alt="An orange cat sitting at a window" loading="lazy" width="640" height="480"><span class="credit">Photo: Ahmed / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">For bird watchers</span>
     <h2>Window perch</h2>
@@ -147,7 +147,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=self+warming+cat+bed" rel="sponsored nofollow noopener" target="_blank" style="background:#e6efe9" aria-label="Self-warming cat bed on Amazon"><span aria-hidden="true">🛏️</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=self+warming+cat+bed" rel="sponsored nofollow noopener" target="_blank" aria-label="Self-warming cat bed on Amazon"><img src="https://images.unsplash.com/photo-1782355570268-3b6386fcb585?w=640&q=70&auto=format&fit=crop" alt="A cat resting in a cat bed" loading="lazy" width="640" height="480"><span class="credit">Photo: krzhck / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">For older cats</span>
     <h2>Self-warming cat bed</h2>
@@ -156,7 +156,7 @@
   </div>
 </article>
 <article class="gcard">
-  <a class="gimg" data-amz href="https://www.amazon.com/s?k=cat+water+fountain+quiet" rel="sponsored nofollow noopener" target="_blank" style="background:#f6ead2" aria-label="Cat water fountain on Amazon"><span aria-hidden="true">💧</span></a>
+  <a class="gimg" data-amz href="https://www.amazon.com/s?k=cat+water+fountain+quiet" rel="sponsored nofollow noopener" target="_blank" aria-label="Cat water fountain on Amazon"><img src="https://images.unsplash.com/photo-1571131116858-2295ade82a72?w=640&q=70&auto=format&fit=crop" alt="A cat drinking water" loading="lazy" width="640" height="480"><span class="credit">Photo: Carolien van Oijen / Unsplash</span></a>
   <div class="gbody">
     <span class="tag">For the whole household</span>
     <h2>Cat water fountain</h2>
@@ -172,6 +172,7 @@
     </section>
     <footer class="lp-foot">
       <p><strong>Tip:</strong> when in doubt, ask a parent which one is already on the list. Prices and stock change fast in December, so check before you promise it.</p>
+      <p>Photos are free-to-use pictures from <a href="https://unsplash.com" rel="nofollow noopener" target="_blank">Unsplash</a> that show the kind of gift, not the exact product. Tap through to see the real item on Amazon.</p>
       <p>Where these picks come from:</p>
       <ol>
 <li id="src-fox-hot20"><a href="https://www.fox5ny.com/news/bluey-kpop-demon-hunters-top-2026-list-hottest-toys-christmas-experts" rel="nofollow noopener" target="_blank">Bluey, KPop Demon Hunters top 2026 list of hottest toys for Christmas: experts</a>, FOX 5 New York</li>
