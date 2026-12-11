@@ -95,7 +95,10 @@
     var em = $("cm-em").value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(em)) { $("cm-em").focus(); return; }
     var cfg = window.OPL_CONFIG || {};
-    if (cfg.formEndpoint) { fetch(cfg.formEndpoint, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(e.target) }).catch(function () {}); }
+    if (cfg.formEndpoint) {
+      var fd = new FormData(e.target); fd.append("page", location.pathname);
+      fetch(cfg.formEndpoint, { method: "POST", mode: "no-cors", body: new URLSearchParams(fd) }).catch(function () {});
+    }
     if (window.fbq) window.fbq("track", "Lead");
     unlock();
   });

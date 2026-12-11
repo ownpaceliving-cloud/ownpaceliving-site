@@ -22,8 +22,14 @@
     var btn = form.querySelector('button[type="submit"]');
     btn.disabled = true; btn.textContent = "Sending…";
     try {
-      var res = await fetch(cfg.formEndpoint, { method: "POST", headers: { Accept: "application/json" }, body: new FormData(form) });
-      if (!res.ok) throw new Error("bad status");
+      var fd = new FormData(form); fd.append("page", location.pathname);
+      if (/script\.google\.com/.test(cfg.formEndpoint)) {
+        // Google Apps Script: send as a simple form post; the response can't be read cross-site.
+        await fetch(cfg.formEndpoint, { method: "POST", mode: "no-cors", body: new URLSearchParams(fd) });
+      } else {
+        var res = await fetch(cfg.formEndpoint, { method: "POST", headers: { Accept: "application/json" }, body: fd });
+        if (!res.ok) throw new Error("bad status");
+      }
       form.innerHTML = '<p class="form-success">Thank you! Please check your email.</p>';
       track(form.dataset.form === "quiz-result" ? "QuizSignup" : "Lead", form.dataset.form === "quiz-result");
     } catch (err) {
