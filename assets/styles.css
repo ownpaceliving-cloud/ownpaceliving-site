@@ -317,3 +317,6 @@ h1.center { margin-bottom: 36px; }
 .shop-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
 .shop-gallery img { width: 100%; border-radius: 12px; background: #f1efea; }
 .shop-box .btn[disabled] { opacity: .5; cursor: not-allowed; }
+
+/* Placeholder until we have a real photo of the actual product (rule: real product photos only). */
+.soon-box { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; background: repeating-linear-gradient(45deg, #efe9de 0 14px, #e8e2d6 14px 28px); color: #5b6660; font-weight: 700; font-size: 1.05rem; }
