@@ -9,7 +9,7 @@ def human(d): return datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
 def amz(q):
     return "https://www.amazon.com/s?k=" + quote_plus(q)
 
-NAV = [("/index.html","Home"),("/guides/","Guides"),("/reacher.html","Shop"),("/medical-alert-quiz.html","Medical Alert Guide"),("/about.html","About Us"),("/help.html","Help & Returns")]
+NAV = [("/index.html","Home"),("/shop.html","Shop"),("/christmas.html","Gifts"),("/guides/","Guides"),("/send-a-smile.html","Free Card"),("/about.html","About"),("/help.html","Help")]
 
 def head(title, desc, path, schema):
     return f"""<!DOCTYPE html>
@@ -50,7 +50,7 @@ FOOT = """</main>
     <div class="footer-grid">
       <div>
         <h3>Own Pace Living</h3>
-        <p>Simple tools and honest guides that help parents and grandparents keep doing things their own way, at home.</p>
+        <p>Everyday helpers, heartfelt gifts and honest guides for grandparents and the families who love them.</p>
         <p>Questions? Email <a href="mailto:ownpaceliving@gmail.com">ownpaceliving@gmail.com</a>. A real person replies within one business day.</p>
       </div>
       <div><h3>Shop &amp; learn</h3><ul><li><a href="/guides/">Buying Guides</a></li><li><a href="/reacher.html">Reacher &amp; Grabber</a></li><li><a href="/medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="/send-a-smile.html">Send a free card</a></li><li><a href="/about.html">About Us</a></li></ul></div>
@@ -156,6 +156,6 @@ pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.h
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in pages) + "</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\n\nSitemap: {SITE}/sitemap.xml\n")
-llms = "# Own Pace Living\n\n> Simple tools and plain-English buying guides that help older adults stay independent at home. Written for older adults and their adult children. General information, not medical advice.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n"
+llms = "# Own Pace Living\n\n> Everyday helpers, photo gifts and plain-English buying guides for older adults and their families. Written for older adults and their adult children. General information, not medical advice.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n"
 open(os.path.join(ROOT,"llms.txt"),"w").write(llms)
 print("built", len(GUIDES))
