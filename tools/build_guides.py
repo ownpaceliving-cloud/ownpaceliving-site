@@ -53,7 +53,7 @@ FOOT = """</main>
         <p>Simple tools and honest guides that help parents and grandparents keep doing things their own way, at home.</p>
         <p>Questions? Email <a href="mailto:ownpaceliving@gmail.com">ownpaceliving@gmail.com</a>. A real person replies within one business day.</p>
       </div>
-      <div><h3>Shop &amp; learn</h3><ul><li><a href="/guides/">Buying Guides</a></li><li><a href="/reacher.html">Reacher &amp; Grabber</a></li><li><a href="/medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="/about.html">About Us</a></li></ul></div>
+      <div><h3>Shop &amp; learn</h3><ul><li><a href="/guides/">Buying Guides</a></li><li><a href="/reacher.html">Reacher &amp; Grabber</a></li><li><a href="/medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="/send-a-smile.html">Send a free card</a></li><li><a href="/about.html">About Us</a></li></ul></div>
       <div><h3>Help</h3><ul><li><a href="/help.html">Help &amp; Returns</a></li><li><a href="/help.html#shipping">Shipping</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/disclosure.html">Affiliate Disclosure</a></li></ul></div>
     </div>
     <p class="disclosure">Own Pace Living may earn a commission when you buy through some links on this site, at no extra cost to you. Our guides are general information, not medical advice; talk with a doctor or occupational therapist about health and safety needs. &copy; <span id="yr">2026</span> Own Pace Living.</p>
@@ -61,6 +61,8 @@ FOOT = """</main>
 </footer>
 <script src="/assets/config.js"></script>
 <script src="/assets/guides.js"></script>
+<script src="/assets/forms.js"></script>
+<script src="/assets/signup.js"></script>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
 </body>
 </html>
@@ -150,7 +152,7 @@ idx += "</div></div></section>\n" + FOOT
 open(os.path.join(ROOT,"guides","index.html"),"w").write(idx)
 
 # sitemap
-pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
+pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in pages) + "</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\n\nSitemap: {SITE}/sitemap.xml\n")

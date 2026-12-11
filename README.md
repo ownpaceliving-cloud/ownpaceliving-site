@@ -25,5 +25,6 @@ Point ownpaceliving.com's DNS at the host (Cloudflare Pages / Netlify / GitHub P
 - Guides live as JSON in `content/guides/`. Make new ones with the pipeline in `.claude/skills/write-guide/SKILL.md`: brief, sourced research, draft, `tools/qa_guides.py`, independent fact-check, Cat's read-aloud, then `tools/build_guides.py`. The latest QA report is `content/qa-report.md`.
 
 ## Products
-- `shop.html` lists everything. `photo-blanket.html` is the custom photo blanket (waitlist until a print partner and checkout are set). Prices: $79 / $99, family packs 3 for $199, 5 for $299. Confirm print + shipping cost keeps at least 50% margin before launch.
+- `shop.html` lists everything. `photo-blanket.html` is the custom photo blanket (waitlist until a print partner and checkout are set). Prices: $89 / $109, family packs 3 for $229, 5 for $339, with a 10% first-order discount built in. Confirm print + shipping cost keeps at least 50% margin after the 10% code before launch. Pricing rules: /mnt/project-files/playbook/pricing-and-signups.md (project files).
 - `cats.html` is a short link for The Daily Cats HQ YouTube channel; it forwards to the cat supplies guide.
+- `send-a-smile.html` is the free photo card maker (email unlocks sending; photos stay on the device). `assets/signup.js` is the site-wide "10% off your first order" slide-in; it only appears once `formEndpoint` is set, and someone has to email the code (set one up in the store's checkout first).
