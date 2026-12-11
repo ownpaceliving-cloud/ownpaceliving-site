@@ -209,3 +209,23 @@ section { padding: 80px 0; }
 .nav a { font-size: 0.95rem; padding: 10px 10px; }
 @media (max-width: 860px) { .values { grid-template-columns: 1fr; } }
 h1.center { margin-bottom: 36px; }
+
+/* Guides */
+.guide .wrap.prose { padding-top: 8px; }
+.crumbs { font-size: 0.95rem; color: var(--muted); }
+.byline { color: var(--muted); font-size: 0.95rem; margin-bottom: 6px; }
+.aff-note { font-size: 0.9rem; color: var(--muted); }
+.quick-answer { background: var(--cream); border-left: 6px solid var(--green); border-radius: 10px; padding: 18px 22px; margin: 18px 0 8px; font-size: 1.1rem; }
+.quick-answer p:last-child { margin-bottom: 0; }
+.pick-label { text-transform: uppercase; letter-spacing: 0.08em; font-weight: 700; color: var(--green); font-size: 0.85rem; margin-bottom: 6px; }
+.pick { border: 2px solid var(--cream-2); border-radius: var(--radius); padding: 26px; margin: 0 0 20px; background: var(--white); }
+.pick .checklist { margin-bottom: 18px; }
+.pick .checklist li { font-size: 1rem; padding-top: 4px; padding-bottom: 4px; }
+.guide-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 24px; margin-top: 24px; }
+.guide-card { display: flex; flex-direction: column; background: var(--white); border: 2px solid var(--cream-2); border-radius: var(--radius); padding: 26px; color: var(--ink); text-decoration: none; }
+.guide-card:hover { border-color: var(--green); }
+.guide-card h2, .guide-card h3 { font-size: 1.3rem; }
+.guide-card .more { margin-top: auto; font-weight: 700; color: var(--green); }
+.cite { font-size: 0.75em; text-decoration: none; font-weight: 700; }
+.sources { font-size: 0.92rem; color: var(--muted); padding-left: 22px; }
+.sources li { margin-bottom: 10px; }

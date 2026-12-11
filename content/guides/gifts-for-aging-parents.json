@@ -1,0 +1,131 @@
+{
+  "slug": "gifts-for-aging-parents",
+  "crumb": "Gifts",
+  "title": "Practical Gifts for Aging Parents Who Say They Don't Need Anything | Own Pace Living",
+  "h1": "Practical gifts for aging parents who say they don't need anything",
+  "desc": "Useful gift ideas for parents and grandparents 65+ that make everyday tasks easier at home, from reachers to motion lights to medical alerts.",
+  "answer": "The gifts older parents actually use fix a small daily hassle. Think a foldable reacher for dropped things, motion night lights for the hallway, a long shoe horn, or a medical alert if they live alone. Pick something that solves a struggle you've watched them have, and skip anything that looks like a \"senior\" label.",
+  "picks": [
+    {
+      "name": "Family photo blanket",
+      "badge": "Our own product",
+      "own": "/photo-blanket.html",
+      "cta": "See photo blankets",
+      "why": "The grandkids, the wedding, the dog, all on a soft throw they'll use on the couch every night. Family packs let every household give one.",
+      "look": [
+        "Up to 9 photos for a collage",
+        "A preview to approve before it prints",
+        "Family packs that ship to different addresses"
+      ]
+    },
+    {
+      "name": "Foldable reacher grabber",
+      "badge": "Our own product",
+      "own": "/reacher.html",
+      "cta": "See our 2-pack",
+      "why": "The gift that gets used every day: dropped pills, the TV remote under the couch, the top shelf. A 2-pack means one for the kitchen and one by the bed.",
+      "look": [
+        "32 inches long, so it reaches the floor from a chair",
+        "Rubber jaws that grip a coin or a can",
+        "Folds in half for the car or a walker bag"
+      ]
+    },
+    {
+      "name": "Plug-in motion night lights",
+      "q": "plug in motion sensor night light",
+      "why": "More than one in four people 65 and older fall each year [[cdc-falls]]. A light that switches on by itself means nobody fumbles for a switch in the dark, and the National Institute on Aging suggests exactly that [[nia-home-light]].",
+      "look": [
+        "Motion and dusk sensor, so they only turn on when needed",
+        "Warm, soft light that won't wake anyone",
+        "A multi-pack for hallway, bathroom and bedroom"
+      ]
+    },
+    {
+      "name": "Long-handled shoe horn",
+      "q": "long handled shoe horn for seniors",
+      "why": "Putting on shoes without bending is a small daily win, especially after a hip or back surgery.",
+      "look": [
+        "24 to 30 inches long",
+        "Sturdy metal or thick plastic, not thin plastic",
+        "A hook or loop for hanging by the door"
+      ]
+    },
+    {
+      "name": "Medical alert system",
+      "quiz": true,
+      "why": "If your parent lives alone, this is the one the whole family sleeps better over. The right type depends on whether they drive, have a landline, and how active they are. Original Medicare won't pay for it [[ncoa-alert-om]], so check their plan first.",
+      "look": [
+        "Automatic fall detection",
+        "Works without a landline (cellular)",
+        "No long contract"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "How to pick a gift they'll actually use",
+      "html": "<p>Watch for one thing your parent now finds annoying: bending down, reaching up, getting up at night, opening jars. Then buy the tool that removes that one hassle. A gift that fixes a real problem gets used every day. A gadget ends up in a drawer.</p><p>Wrap it like any other present, and talk about it as handy, not as a safety thing. Nobody wants a gift that feels like a label.</p>"
+    },
+    {
+      "h": "Gifts to skip",
+      "html": "<p>Skip anything labeled \"for the elderly\" on the box, complicated smart-home gear that needs an app, and anything that needs a monthly fee unless you've talked about it first.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do you buy an elderly parent who has everything?",
+      "a": "Buy something that makes a daily task easier: a reacher grabber, motion night lights, an electric throw, or a long-handled shoe horn. Useful beats decorative."
+    },
+    {
+      "q": "Is a medical alert system a good gift?",
+      "a": "It can be, if your parent lives alone and agrees to wear it. Talk with them first, pick one with fall detection and no long contract, and set it up together. Original Medicare doesn't cover it [[ncoa-alert-om]]."
+    },
+    {
+      "q": "What gifts help seniors stay independent?",
+      "a": "Tools that remove bending, reaching and fumbling in the dark: reachers, sock aids, motion lights, grab bars and jar openers."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cdc-falls",
+      "title": "Facts About Older Adult Falls",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/falls/data-research/facts-stats/index.html",
+      "quote": "more than one out of four older people falls each year, but less than half tell their doctor",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "nia-home-light",
+      "title": "Preventing Falls at Home: Room by Room",
+      "publisher": "National Institute on Aging",
+      "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room",
+      "quote": "use a night light that turns on automatically in the dark",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "ncoa-alert-om",
+      "title": "Does Insurance Cover Medical Alert Systems?",
+      "publisher": "National Council on Aging",
+      "url": "https://ncoa.org/article/does-insurance-cover-medical-alert-systems",
+      "quote": "Original Medicare (Parts A and B) does not pay for the costs of medical alert systems.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    }
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "status": "published",
+  "order": 1,
+  "qa": {
+    "date": "2026-12-11",
+    "warnings": 1
+  }
+}

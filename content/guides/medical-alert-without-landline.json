@@ -1,0 +1,103 @@
+{
+  "slug": "medical-alert-without-landline",
+  "crumb": "Medical alerts",
+  "title": "Medical Alert Systems Without a Landline: How to Choose (2026) | Own Pace Living",
+  "h1": "Medical alert systems without a landline: how to choose",
+  "desc": "How cellular medical alert systems work, which features matter (fall detection, GPS, contracts), and how to pick the right type for your parent.",
+  "answer": "Yes. Cellular medical alert systems have their own built-in connection, so they work anywhere with cell coverage and don't need a phone line. Pick an in-home cellular unit if your parent stays home most of the day, or a mobile GPS one if they drive, walk or travel. Add fall detection if they live alone, and skip long contracts.",
+  "picks": [
+    {
+      "name": "Find the right type in 1 minute",
+      "badge": "Free tool",
+      "quiz": true,
+      "why": "Our 5-question quiz looks at how your parent lives and tells you which type of system fits, in plain English. No sales calls.",
+      "look": [
+        "In-home vs. mobile GPS",
+        "Whether fall detection is worth it",
+        "Smartwatch-style options for active parents"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "The three types of medical alert",
+      "html": "<ol class='steps'><li><div><strong>In-home cellular.</strong> A base unit plus a button worn as a pendant or wristband. Good for someone who is home most of the day. Check the range so it reaches the yard and the mailbox.</div></li><li><div><strong>Mobile GPS.</strong> A small device on a lanyard or belt that works anywhere with cell service and can share location with the responder. Good for anyone who drives, walks or travels.</div></li><li><div><strong>Smartwatch style.</strong> Looks like a regular watch, which a lot of people are happier to wear. Check battery life, since some need charging every day.</div></li></ol>"
+    },
+    {
+      "h": "Features that matter",
+      "html": "<ul class='checklist'><li>Automatic fall detection (ask whether it costs extra)</li><li>A monitoring center that answers 24/7</li><li>A waterproof button, so it can be worn in the shower</li><li>Month-to-month billing and a free return period</li><li>Several days of battery life on mobile units</li></ul>"
+    },
+    {
+      "h": "Watch out for",
+      "html": "<p>Long contracts, cancellation fees, \"free\" equipment tied to a multi-year agreement, and pressure-sales calls. A good company lets you cancel anytime.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do medical alert systems work without a landline?",
+      "a": "Cellular ones do. They have their own built-in connection and work anywhere with cell coverage."
+    },
+    {
+      "q": "Does Medicare pay for a medical alert system?",
+      "a": "Original Medicare doesn't [[ncoa-alert-om]]. Some Medicare Advantage plans pay part or all of it [[ncoa-alert-ma]]. Most Medicaid programs don't [[ncoa-alert-mcd]]. Call the plan to check."
+    },
+    {
+      "q": "Is fall detection worth it?",
+      "a": "For someone who lives alone, it's worth a close look, since it can call for help when they can't press the button. More than one in four people 65 and older fall each year [[cdc-falls]]. It can miss falls, so the button still matters."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cdc-falls",
+      "title": "Facts About Older Adult Falls",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/falls/data-research/facts-stats/index.html",
+      "quote": "more than one out of four older people falls each year, but less than half tell their doctor",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "ncoa-alert-om",
+      "title": "Does Insurance Cover Medical Alert Systems?",
+      "publisher": "National Council on Aging",
+      "url": "https://ncoa.org/article/does-insurance-cover-medical-alert-systems",
+      "quote": "Original Medicare (Parts A and B) does not pay for the costs of medical alert systems.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "ncoa-alert-ma",
+      "title": "Does Insurance Cover Medical Alert Systems?",
+      "publisher": "National Council on Aging",
+      "url": "https://ncoa.org/article/does-insurance-cover-medical-alert-systems",
+      "quote": "Some Medicare Part C, or Medicare Advantage, plans partially or entirely cover medical alert system costs.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "ncoa-alert-mcd",
+      "title": "Does Insurance Cover Medical Alert Systems?",
+      "publisher": "National Council on Aging",
+      "url": "https://ncoa.org/article/does-insurance-cover-medical-alert-systems",
+      "quote": "Most Medicaid programs do not cover medical alert systems.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    }
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "status": "published",
+  "order": 3,
+  "qa": {
+    "date": "2026-12-11",
+    "warnings": 0
+  }
+}

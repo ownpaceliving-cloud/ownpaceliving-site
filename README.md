@@ -17,3 +17,13 @@ Plain HTML/CSS/JS. No build step. Open `index.html` in a browser to preview.
 
 ## Domain (Squarespace) → hosting
 Point ownpaceliving.com's DNS at the host (Cloudflare Pages / Netlify / GitHub Pages) using the records the host gives you.
+
+## Buying guides (blog)
+- `guides/` holds money-first buying guides. Each has a quick answer box, FAQ and Article schema for Google and AI answers. `sitemap.xml`, `robots.txt` and `llms.txt` list them.
+- Amazon buttons are search links. Paste your Amazon Associates tracking ID into `amazonTag` in `assets/config.js` and every button starts earning.
+- After approval, submit `https://ownpaceliving.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+- Guides live as JSON in `content/guides/`. Make new ones with the pipeline in `.claude/skills/write-guide/SKILL.md`: brief, sourced research, draft, `tools/qa_guides.py`, independent fact-check, Cat's read-aloud, then `tools/build_guides.py`. The latest QA report is `content/qa-report.md`.
+
+## Products
+- `shop.html` lists everything. `photo-blanket.html` is the custom photo blanket (waitlist until a print partner and checkout are set). Prices: $79 / $99, family packs 3 for $199, 5 for $299. Confirm print + shipping cost keeps at least 50% margin before launch.
+- `cats.html` is a short link for The Daily Cats HQ YouTube channel; it forwards to the cat supplies guide.

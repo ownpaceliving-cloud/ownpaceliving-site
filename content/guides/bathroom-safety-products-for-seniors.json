@@ -1,0 +1,147 @@
+{
+  "slug": "bathroom-safety-products-for-seniors",
+  "crumb": "Bathroom safety",
+  "title": "Bathroom Safety Products for Seniors: A Simple Checklist | Own Pace Living",
+  "h1": "Bathroom safety for seniors: a simple checklist",
+  "desc": "The bathroom safety products that matter most for older adults: grab bars, shower chairs, non-slip mats, raised toilet seats and handheld showers.",
+  "answer": "More than one in four adults 65 and older fall each year [[cdc-falls]], and the bathroom is full of wet, hard surfaces. Start with grab bars by the toilet and on both the inside and outside of the tub or shower [[nia-home]]. Then add nonskid mats on anything that gets wet [[nia-home-mats]], a shower chair, a raised toilet seat and a handheld shower head.",
+  "picks": [
+    {
+      "name": "Screw-in grab bars",
+      "badge": "Start here",
+      "q": "stainless steel grab bar 16 inch",
+      "why": "The National Institute on Aging puts grab bars first on its bathroom list [[nia-home]]. Screw them into studs or use proper anchors. Suction-cup bars are for balance, not for holding your weight.",
+      "look": [
+        "Stainless steel, textured grip",
+        "16 to 24 inches long",
+        "A weight rating printed on the box",
+        "Screw-in, not suction cup"
+      ]
+    },
+    {
+      "name": "Shower chair or tub transfer bench",
+      "q": "shower chair with back for seniors",
+      "why": "Sitting to shower removes the most dangerous moment: standing on a wet floor. A transfer bench helps with stepping over a tub wall.",
+      "look": [
+        "Adjustable legs with rubber tips",
+        "Back rest and arms",
+        "Weight rating that fits the user"
+      ]
+    },
+    {
+      "name": "Non-slip tub mat",
+      "q": "non slip bath mat for elderly",
+      "why": "Cheap, and it works the day it arrives. Put nonskid mats or strips on anything that gets wet [[nia-home-mats]], inside the tub and on the floor outside it.",
+      "look": [
+        "Suction cups across the whole mat",
+        "Machine washable",
+        "Drain holes to prevent mold"
+      ]
+    },
+    {
+      "name": "Raised toilet seat or safety frame",
+      "q": "raised toilet seat with handles",
+      "why": "Makes sitting down and standing up easier on knees and hips.",
+      "look": [
+        "2 to 5 inch lift",
+        "Locks onto the bowl",
+        "Padded arms if strength is limited"
+      ]
+    },
+    {
+      "name": "Handheld shower head",
+      "q": "handheld shower head with long hose",
+      "why": "Lets someone shower while seated and point the water where needed.",
+      "look": [
+        "Hose of 60 inches or more",
+        "Slide bar for height",
+        "Easy on/off button"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "A 10-minute bathroom check",
+      "html": "<ul class='checklist'><li>Is there something solid to hold getting in and out of the shower?</li><li>Is the floor slippery when wet?</li><li>Is the toilet so low that standing up is a struggle?</li><li>Is there a light that comes on by itself at night [[nia-home-light]]?</li><li>Could a phone or medical alert button be reached from the floor?</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the most important bathroom safety item for seniors?",
+      "a": "Grab bars. The National Institute on Aging recommends them near the toilet and on both sides of the tub or shower wall [[nia-home]]."
+    },
+    {
+      "q": "Are suction cup grab bars safe?",
+      "a": "Use them for balance only. For anything that has to hold your weight, use a bar screwed into the wall."
+    },
+    {
+      "q": "Does Medicare cover shower chairs or grab bars?",
+      "a": "Check the plan before you buy. Medicare Advantage plans may sometimes cover home changes like grab bars [[ncoa-mods]]."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cdc-falls",
+      "title": "Facts About Older Adult Falls",
+      "publisher": "CDC",
+      "url": "https://www.cdc.gov/falls/data-research/facts-stats/index.html",
+      "quote": "more than one out of four older people falls each year, but less than half tell their doctor",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "nia-home",
+      "title": "Preventing Falls at Home: Room by Room",
+      "publisher": "National Institute on Aging",
+      "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room",
+      "quote": "Mount grab bars near toilets and on both the inside and outside of your tub and shower.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "nia-home-mats",
+      "title": "Preventing Falls at Home: Room by Room",
+      "publisher": "National Institute on Aging",
+      "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room",
+      "quote": "Place nonskid mats, strips, or carpet on all surfaces that may get wet.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "nia-home-light",
+      "title": "Preventing Falls at Home: Room by Room",
+      "publisher": "National Institute on Aging",
+      "url": "https://www.nia.nih.gov/health/falls-and-falls-prevention/preventing-falls-home-room-room",
+      "quote": "use a night light that turns on automatically in the dark",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "ncoa-mods",
+      "title": "Does Medicare Cover Walk-In Tubs?",
+      "publisher": "National Council on Aging",
+      "url": "https://www.ncoa.org/article/does-medicare-cover-walk-in-tubs/",
+      "quote": "Medicare Advantage plans may sometimes cover these modifications.",
+      "verified": {
+        "date": "2026-12-10",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    }
+  ],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "status": "published",
+  "order": 2,
+  "qa": {
+    "date": "2026-12-11",
+    "warnings": 0
+  }
+}
