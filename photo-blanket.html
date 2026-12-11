@@ -52,6 +52,20 @@
         <tr><th>5 blankets</th><td>$339 ($67.80 each, save $106), our lowest price per blanket</td></tr>
       </table>
       <p>Family packs can use the same photo or a different one for each blanket, and ship to different addresses.</p>
+      <div class="shop-box" data-shop hidden id="build">
+        <h2 style="font-size:1.4rem;margin:0">Make yours</h2>
+        <label for="sz">Size</label>
+        <select id="sz" name="product"><option value="blanket-50x60">50&quot; x 60&quot; throw, $89</option><option value="blanket-60x80">60&quot; x 80&quot; bed size, $109</option></select>
+        <label for="ph">Your photo</label>
+        <input id="ph" type="file" accept="image/jpeg,image/png">
+        <label for="qt">How many</label>
+        <select id="qt" name="quantity"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+        <button class="btn btn-outline" type="button" data-preview>See my blanket</button>
+        <div class="shop-gallery" data-gallery></div>
+        <p class="form-note" data-msg aria-live="polite">Your photo is only used to print your order.</p>
+        <button class="btn btn-primary" type="button" data-buy disabled>Buy now, free US shipping</button>
+      </div>
+      <div data-waitlist>
       <div id="order" class="note" style="margin-bottom:18px">
         <strong>Orders open soon.</strong> Leave your email and we&#39;ll tell you the day ordering opens, with time to spare before Valentine&#39;s Day and Mother&#39;s Day.
       </div>
@@ -62,6 +76,7 @@
         <button class="btn btn-primary" type="submit">Notify me when ordering opens</button>
         <p class="form-note">One email when it launches. Unsubscribe any time.</p>
       </form>
+      </div>
     </div>
   </div>
 </section>
@@ -118,5 +133,6 @@
 <script src="assets/config.js"></script>
 <script src="assets/forms.js"></script>
 <script src="assets/signup.js"></script>
+<script src="assets/shop.js"></script>
 </body>
 </html>

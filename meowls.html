@@ -49,6 +49,17 @@
         <li>Cut to shape and sealed, no zipper</li>
         <li>Made to order in the US and ships free within the US</li>
       </ul>
+      <div class="shop-box" data-shop hidden>
+        <label for="msz">Size</label>
+        <select id="msz" name="product"><option value="meowl-mini">Mini 10&quot;, $39</option><option value="meowl-classic" selected>Classic 16&quot;, $49</option><option value="meowl-big">Big 22&quot;, $59</option><option value="meowl-pair">Pair of Classics, $89</option></select>
+        <label for="mqt">How many</label>
+        <select id="mqt" name="quantity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        <div class="shop-gallery" data-gallery></div>
+        <p class="form-note" data-msg aria-live="polite"></p>
+        <button class="btn btn-primary" type="button" data-buy>Buy now, free US shipping</button>
+        <button class="btn btn-outline" type="button" data-preview>See the real pillow</button>
+      </div>
+      <div data-waitlist>
       <div class="note" style="margin-bottom:18px"><strong>The first Meowls are being made now.</strong> Leave your email and you&#39;ll be first to know when you can order, plus 10% off your first order.</div>
       <form class="form" data-form="waitlist-meowl" novalidate>
         <label for="emm">Your email</label>
@@ -57,6 +68,7 @@
         <button class="btn btn-primary" type="submit">Tell me when Meowls are ready</button>
         <p class="form-note">One email when they launch. Unsubscribe any time.</p>
       </form>
+      </div>
     </div>
   </div>
 </section>
@@ -102,5 +114,6 @@
 <script src="assets/guides.js"></script>
 <script src="assets/forms.js"></script>
 <script src="assets/signup.js"></script>
+<script src="assets/shop.js"></script>
 </body>
 </html>

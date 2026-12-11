@@ -4,6 +4,10 @@ window.OPL_CONFIG = {
   // e.g. "https://formspree.io/f/abcdwxyz". Leave "" until then (signups will show an error message).
   formEndpoint: "https://script.google.com/macros/s/AKfycbzMHAT6QPnYO-Iz6KDIq56AnVmwHd1UYhKRCYqA7wueSOepKGaCZHuY_wNENSsG_CU/exec",
 
+  // Shop backend (tools/printful-shop.gs deployed as a Google Apps Script web app). When set, the
+  // photo blanket and Meowl pages show live previews and Buy buttons. Leave "" to show waitlists.
+  shopEndpoint: "",
+
   // Amazon Associates tracking ID (looks like "ownpaceliving-20"). Paste it once approved and every
   // "See options on Amazon" button in the guides starts earning. Leave "" until then.
   amazonTag: "",
