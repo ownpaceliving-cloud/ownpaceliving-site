@@ -22,3 +22,4 @@ Point ownpaceliving.com's DNS at the host (Cloudflare Pages / Netlify / GitHub P
 - `guides/` holds money-first buying guides. Each has a quick answer box, FAQ and Article schema for Google and AI answers. `sitemap.xml`, `robots.txt` and `llms.txt` list them.
 - Amazon buttons are search links. Paste your Amazon Associates tracking ID into `amazonTag` in `assets/config.js` and every button starts earning.
 - After approval, submit `https://ownpaceliving.com/sitemap.xml` in Google Search Console and Bing Webmaster Tools.
+- Guides live as JSON in `content/guides/`. Make new ones with the pipeline in `.claude/skills/write-guide/SKILL.md`: brief, sourced research, draft, `tools/qa_guides.py`, independent fact-check, Cat's read-aloud, then `tools/build_guides.py`. The latest QA report is `content/qa-report.md`.

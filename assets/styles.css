@@ -226,3 +226,6 @@ h1.center { margin-bottom: 36px; }
 .guide-card:hover { border-color: var(--green); }
 .guide-card h2, .guide-card h3 { font-size: 1.3rem; }
 .guide-card .more { margin-top: auto; font-weight: 700; color: var(--green); }
+.cite { font-size: 0.75em; text-decoration: none; font-weight: 700; }
+.sources { font-size: 0.92rem; color: var(--muted); padding-left: 22px; }
+.sources li { margin-bottom: 10px; }
