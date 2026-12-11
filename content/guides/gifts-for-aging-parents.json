@@ -7,6 +7,18 @@
   "answer": "The gifts older parents actually use fix a small daily hassle. Think a foldable reacher for dropped things, motion night lights for the hallway, a long shoe horn, or a medical alert if they live alone. Pick something that solves a struggle you've watched them have, and skip anything that looks like a \"senior\" label.",
   "picks": [
     {
+      "name": "Family photo blanket",
+      "badge": "Our own product",
+      "own": "/photo-blanket.html",
+      "cta": "See photo blankets",
+      "why": "The grandkids, the wedding, the dog, all on a soft throw they'll use on the couch every night. Family packs let every household give one.",
+      "look": [
+        "Up to 9 photos for a collage",
+        "A preview to approve before it prints",
+        "Family packs that ship to different addresses"
+      ]
+    },
+    {
       "name": "Foldable reacher grabber",
       "badge": "Our own product",
       "own": "/reacher.html",
@@ -114,6 +126,6 @@
   "order": 1,
   "qa": {
     "date": "2026-12-11",
-    "warnings": 4
+    "warnings": 1
   }
 }

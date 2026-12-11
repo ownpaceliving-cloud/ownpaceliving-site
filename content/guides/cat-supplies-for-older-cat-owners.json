@@ -1,0 +1,102 @@
+{
+  "slug": "cat-supplies-for-older-cat-owners",
+  "order": 6,
+  "crumb": "Cat lovers",
+  "title": "Easy-Care Cat Supplies for Older Cat Owners | Own Pace Living",
+  "h1": "Easy-care cat supplies for cat lovers",
+  "desc": "Cat supplies that mean less bending, lifting and scooping: lighter litter, raised bowls, automatic feeders, water fountains and gifts for cat lovers.",
+  "answer": "The cat gear worth buying cuts out bending and heavy lifting. Start with lightweight litter and a litter box you don't have to stoop over. Then add a raised food bowl, an automatic feeder and a water fountain you refill every few days. For gifts, a photo blanket of their own cat is hard to beat.",
+  "picks": [
+    {
+      "name": "Lightweight cat litter",
+      "badge": "Start here",
+      "q": "lightweight clumping cat litter",
+      "why": "Regular clay litter is heavy to carry in from the car. Lightweight litter does the same job in a bag you can actually lift.",
+      "look": [
+        "Says \"lightweight\" on the bag",
+        "Clumping, so scooping is quick",
+        "Low dust"
+      ]
+    },
+    {
+      "name": "Easy-scoop litter box",
+      "q": "high sided litter box with scoop",
+      "why": "A box with high sides and a scoop that hangs on it means less mess on the floor and no hunting for the scoop.",
+      "look": [
+        "High sides or a top entry to keep litter in",
+        "A long-handled scoop",
+        "Low front so older cats can step in"
+      ]
+    },
+    {
+      "name": "Raised food and water bowls",
+      "q": "elevated cat bowls tilted",
+      "why": "Bowls on a stand mean less bending when you fill them, and tilted ones are easier for the cat too.",
+      "look": [
+        "Raised a few inches off the floor",
+        "Ceramic or stainless steel, easy to wash",
+        "Non-slip base"
+      ]
+    },
+    {
+      "name": "Automatic feeder",
+      "q": "automatic cat feeder timed",
+      "why": "Feeds on a schedule, so a late morning or a day out doesn't mean a hungry cat at the door.",
+      "look": [
+        "Simple buttons, no app needed",
+        "Battery backup",
+        "Lid that locks so the cat can't break in"
+      ]
+    },
+    {
+      "name": "Cat water fountain",
+      "q": "cat water fountain quiet",
+      "why": "Holds more water than a bowl, so you refill it less often.",
+      "look": [
+        "Quiet pump",
+        "Dishwasher-safe parts",
+        "Easy-to-find replacement filters"
+      ]
+    },
+    {
+      "name": "Your cat on a photo blanket",
+      "badge": "Our own product",
+      "own": "/photo-blanket.html",
+      "cta": "See photo blankets",
+      "why": "Upload a few favorite photos of the cat and we print them on a soft throw. A gift every cat person will use.",
+      "look": [
+        "Up to 9 photos for a collage",
+        "Add the cat's name",
+        "Preview before it prints"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Make the daily chores easier",
+      "html": "<ul class='checklist'><li>Keep the litter box in a spot you can reach without stairs</li><li>Buy litter in smaller bags, or have it delivered</li><li>Use a long-handled scoop and a lidded trash can right next to the box</li><li>Set feeding and water on a raised stand so nobody kneels on the floor</li></ul>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the easiest cat litter to carry?",
+      "a": "Lightweight clumping litter. It does the same job as regular clay litter in a much lighter bag."
+    },
+    {
+      "q": "Is an automatic cat feeder worth it?",
+      "a": "If your schedule varies or you're away for a day now and then, yes. Pick one with simple buttons and battery backup so it still works if the power goes out."
+    },
+    {
+      "q": "What's a good gift for a cat lover?",
+      "a": "Something with their own cat on it, like a photo blanket, or something that makes care easier, like a quiet water fountain."
+    }
+  ],
+  "sources": [],
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "status": "published",
+  "qa": {
+    "date": "2026-12-11",
+    "warnings": 0
+  }
+}
