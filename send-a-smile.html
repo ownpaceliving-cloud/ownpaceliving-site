@@ -39,9 +39,26 @@
           <label class="option"><input type="radio" name="theme" value="birthday"> Happy birthday</label>
           <label class="option"><input type="radio" name="theme" value="thinking"> Thinking of you</label>
         </fieldset>
-        <label for="cm-photo">2. Add a photo (optional)</label>
-        <input id="cm-photo" type="file" accept="image/*" class="cm-file">
-        <label for="cm-to">3. Who is it for?</label>
+        <p class="cm-step"><strong>2. Add a photo (optional)</strong></p>
+        <div class="btn-row" style="margin-top:0">
+          <button class="btn btn-primary" type="button" id="cm-cam-open">Take a photo</button>
+          <label class="btn btn-outline" for="cm-photo" style="margin:0">Choose a photo</label>
+        </div>
+        <input id="cm-photo" type="file" accept="image/*" class="visually-hidden">
+        <input id="cm-snap-file" type="file" accept="image/*" capture="user" class="visually-hidden">
+        <div id="cm-cam" hidden>
+          <video id="cm-video" playsinline autoplay muted></video>
+          <div class="btn-row"><button class="btn btn-primary" type="button" id="cm-snap">Snap it</button><button class="btn btn-outline" type="button" id="cm-cam-close">Cancel</button></div>
+        </div>
+        <p class="form-note">Your photo stays on this device. We never upload or save it.</p>
+        <fieldset class="cm-themes"><legend>3. Pick a frame</legend>
+          <label class="option"><input type="radio" name="frame" value="plain" checked> Simple white</label>
+          <label class="option"><input type="radio" name="frame" value="candy"> Candy cane</label>
+          <label class="option"><input type="radio" name="frame" value="lights"> Christmas lights</label>
+          <label class="option"><input type="radio" name="frame" value="hearts"> Hearts</label>
+          <label class="option"><input type="radio" name="frame" value="confetti"> Party confetti</label>
+        </fieldset>
+        <label for="cm-to">4. Who is it for?</label>
         <input id="cm-to" type="text" maxlength="30" placeholder="e.g. Emma and Jack">
         <label for="cm-msg">Your message</label>
         <textarea id="cm-msg" maxlength="140" rows="3" class="cm-text">Can&#39;t wait to see you. Love you more than cookies!</textarea>
