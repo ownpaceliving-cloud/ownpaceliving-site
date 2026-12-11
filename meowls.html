@@ -49,6 +49,17 @@
         <li>Cut to shape and sealed, no zipper</li>
         <li>Made to order in the US and ships free within the US</li>
       </ul>
+      <div class="shop-box" data-shop hidden>
+        <label for="msz">Size</label>
+        <select id="msz" name="product"><option value="meowl-mini">Mini 10&quot;, $39</option><option value="meowl-classic" selected>Classic 16&quot;, $49</option><option value="meowl-big">Big 22&quot;, $59</option><option value="meowl-pair">Pair of Classics, $89</option></select>
+        <label for="mqt">How many</label>
+        <select id="mqt" name="quantity"><option>1</option><option>2</option><option>3</option><option>4</option></select>
+        <div class="shop-gallery" data-gallery></div>
+        <p class="form-note" data-msg aria-live="polite"></p>
+        <button class="btn btn-primary" type="button" data-buy>Buy now, free US shipping</button>
+        <button class="btn btn-outline" type="button" data-preview>See the real pillow</button>
+      </div>
+      <div data-waitlist>
       <div class="note" style="margin-bottom:18px"><strong>The first Meowls are being made now.</strong> Leave your email and you&#39;ll be first to know when you can order, plus 10% off your first order.</div>
       <form class="form" data-form="waitlist-meowl" novalidate>
         <label for="emm">Your email</label>
@@ -57,7 +68,20 @@
         <button class="btn btn-primary" type="submit">Tell me when Meowls are ready</button>
         <p class="form-note">One email when they launch. Unsubscribe any time.</p>
       </form>
+      </div>
     </div>
+  </div>
+</section>
+<section class="band-green">
+  <div class="wrap">
+    <p class="eyebrow">Can&#39;t wait for yours?</p>
+    <h2>Shop Meowl gifts right now</h2>
+    <p class="lead">Mugs, shirts, stickers and more with cat-owls on them, made and shipped by our partner Zazzle.</p>
+    <div class="btn-row">
+      <a class="btn btn-gold" data-zazzle href="https://www.zazzle.com/s/meowl" rel="sponsored nofollow noopener" target="_blank">Shop Meowl gifts</a>
+      <a class="btn btn-outline" data-zazzle href="https://www.zazzle.com/s/cat+owl" rel="sponsored nofollow noopener" target="_blank">See all cat-owl designs</a>
+    </div>
+    <p class="form-note" style="color:#e4ebe2;margin-top:14px">We may earn a commission on Zazzle purchases, at no extra cost to you.</p>
   </div>
 </section>
 <section class="bg-cream">
@@ -86,8 +110,10 @@
   </div>
 </footer>
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
-<script src="assets/forms.js"></script>
 <script src="assets/config.js"></script>
+<script src="assets/guides.js"></script>
+<script src="assets/forms.js"></script>
 <script src="assets/signup.js"></script>
+<script src="assets/shop.js"></script>
 </body>
 </html>
