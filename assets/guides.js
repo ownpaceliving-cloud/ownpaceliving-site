@@ -8,3 +8,11 @@
     });
   });
 })();
+/* Adds the Zazzle Ambassador referral ID to Zazzle links. */
+(function () {
+  var id = (window.OPL_CONFIG && window.OPL_CONFIG.zazzleId) || "";
+  document.querySelectorAll("a[data-zazzle]").forEach(function (a) {
+    if (id) { a.href += (a.href.indexOf("?") > -1 ? "&" : "?") + "rf=" + encodeURIComponent(id); }
+    a.addEventListener("click", function () { if (window.fbq) { window.fbq("trackCustom", "AffiliateClick", { network: "zazzle" }); } });
+  });
+})();
