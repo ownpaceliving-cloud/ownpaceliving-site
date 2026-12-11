@@ -15,7 +15,7 @@ window.OPL_CONFIG = {
 
   // Amazon Associates tracking ID (looks like "ownpaceliving-20"). Paste it once approved and every
   // "See options on Amazon" button in the guides starts earning. Leave "" until then.
-  amazonTag: "",
+  amazonTag: "ownpaceliving-20",
 
   // Zazzle Ambassador ID (free to join at zazzle.com, Ambassador Center). Every Zazzle button on the
   // Christmas sweater page then pays 15% of the sale. Leave "" until then.
