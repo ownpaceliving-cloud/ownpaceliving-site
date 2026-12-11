@@ -5,6 +5,8 @@
   var box = document.querySelector("[data-shop]");
   if (!box) return;
   if (!url) return; // waitlist stays visible
+  if (!cfg.shopLive && !/[?&]shoptest=1/.test(location.search)) return;
+  if (box.getAttribute("data-requires") && !cfg[box.getAttribute("data-requires")]) return;
   box.hidden = false;
   var wait = document.querySelector("[data-waitlist]");
   if (wait) wait.hidden = true;

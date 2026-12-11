@@ -6,7 +6,12 @@ window.OPL_CONFIG = {
 
   // Shop backend (tools/printful-shop.gs deployed as a Google Apps Script web app). When set, the
   // photo blanket and Meowl pages show live previews and Buy buttons. Leave "" to show waitlists.
-  shopEndpoint: "",
+  shopEndpoint: "https://script.google.com/macros/s/AKfycbwX_-Yv911NLTd8Y6oc9HvxdvCr0a546VUQG8hzJHiIMqcvD2hQJdKxhi5dPbnITNqRIg/exec",
+  // false while Stripe is in test mode: Buy buttons only show with ?shoptest=1 in the address.
+  // Set to true after switching the script to the live Stripe key.
+  shopLive: false,
+  // true once the Meowl print file is uploaded and MEOWL_IMAGE_URL is set in the script.
+  meowlReady: false,
 
   // Amazon Associates tracking ID (looks like "ownpaceliving-20"). Paste it once approved and every
   // "See options on Amazon" button in the guides starts earning. Leave "" until then.
