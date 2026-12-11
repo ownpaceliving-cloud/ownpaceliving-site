@@ -1,0 +1,156 @@
+{
+  "slug": "christmas-gifts-for-teens-from-grandparents",
+  "order": 8,
+  "crumb": "Gifts for teens",
+  "title": "Christmas Gifts for Teens from Grandparents | Own Pace Living",
+  "h1": "Christmas gifts for teens from Grandma and Grandpa: what they actually want this year",
+  "desc": "What teens are asking for this Christmas, from the camera all over TikTok to cozy throws and walking pads, plus how to give a big gift without overspending.",
+  "answer": "Teens and young adults on TikTok keep asking for a compact Canon camera, an under-desk walking pad and a soft faux-fur throw [[as-camera]] [[as-walkpad]] [[as-throw]]. If those cost too much, cash or a gift card works too. A photo blanket from you is the one they keep. When in doubt, ask their parents.",
+  "picks": [
+    {
+      "name": "Canon PowerShot G7 X camera",
+      "badge": "The big one",
+      "q": "Canon PowerShot G7 X",
+      "cta": "See it on Amazon",
+      "why": "A writer who studies Gen Z Christmas wishlist videos every year says it's still the most-wanted camera, and still hard to find [[as-method]] [[as-camera]]. It's pricey, so this is a good gift to split with the parents.",
+      "look": [
+        "Ask which version they want",
+        "Buy from a trusted seller",
+        "Add a memory card and a small case"
+      ]
+    },
+    {
+      "name": "Under-desk walking pad",
+      "badge": "Teens and young adults",
+      "q": "walking pad under desk treadmill",
+      "cta": "See options on Amazon",
+      "why": "Walking pads came up over and over on Gen Z wishlists this year, with no single brand winning [[as-walkpad]].",
+      "look": [
+        "Folds or slides under a bed",
+        "A remote or app to change speed",
+        "Check the weight it's rated for"
+      ]
+    },
+    {
+      "name": "A soft faux-fur throw",
+      "badge": "Cozy pick",
+      "q": "Lola faux fur throw blanket",
+      "cta": "See options on Amazon",
+      "why": "The Lola faux-fur throw is the clear favorite on those wishlists, even with hundreds of look-alikes out there [[as-throw]]. A soft throw in their favorite color works well too.",
+      "look": [
+        "Machine washable",
+        "Throw size for a bed or dorm",
+        "A color that matches their room"
+      ]
+    },
+    {
+      "name": "A photo blanket of the two of you",
+      "badge": "Our own product",
+      "own": "/photo-blanket.html",
+      "cta": "See photo blankets",
+      "why": "A blanket covered in photos of the two of you is the kind of gift that sticks around. Pair it with cash or a gift card and you've covered both.",
+      "look": [
+        "Up to 9 photos for a collage",
+        "A preview to approve before it prints",
+        "Ships free in the US"
+      ]
+    },
+    {
+      "name": "Cash or a gift card, done right",
+      "badge": "Always works",
+      "q": "gift card",
+      "cta": "See gift cards on Amazon",
+      "why": "Cash lets them pick exactly what they want. Tuck it in a card with a short note about what you hope they'll do with it, and it feels like a real gift.",
+      "look": [
+        "A store or app they already use",
+        "A handwritten note, not just a signature",
+        "Our free photo card for a personal touch"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "How to find out what they want",
+      "html": "<p>Ask the parents first. Teens often have a wishlist on their phone, and parents know if a gift is already covered. If you text the teen yourself, ask \"What's one thing you'd love that you wouldn't buy yourself?\" You'll get a better answer than \"What do you want?\"</p>"
+    },
+    {
+      "h": "Where these picks come from",
+      "html": "<p>The camera, walking pad and throw come from a writer who has spent the days after Thanksgiving watching Christmas wishlist videos on TikTok for the last five years [[as-method]]. She focuses on teens, college students and recent grads. We don't sell those items ourselves. Some links go to Amazon, and we may earn a small commission at no cost to you.</p>"
+    },
+    {
+      "h": "A free extra",
+      "html": "<p>Our <a href=\"/send-a-smile.html\">free photo card maker</a> lets you snap a photo, add a frame and a message, and text it to them. It's a nice way to send the gift card or say Merry Christmas.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What do teenagers want for Christmas in 2026?",
+      "a": "Gen Z wishlist videos on TikTok keep asking for a Canon PowerShot G7 X camera, under-desk walking pads and soft faux-fur throws."
+    },
+    {
+      "q": "How much should a grandparent spend on a teen?",
+      "a": "There's no right number. Spend what's comfortable, and split a big item with the parents if they're on board."
+    },
+    {
+      "q": "Is cash a good gift for a teenager?",
+      "a": "Cash or a gift card lets them choose. Add a personal note or photo card so it feels thoughtful."
+    },
+    {
+      "q": "What's a sentimental gift a teen will actually keep?",
+      "a": "A photo blanket or framed photo of the two of you. Keep it fun, not formal, and pair it with something on their list."
+    }
+  ],
+  "sources": [
+    {
+      "id": "as-method",
+      "title": "What Gen Z Wants For Christmas 2026, According to TikTok",
+      "publisher": "After School (Casey Lewis)",
+      "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
+      "quote": "For the last five years, I’ve spent the days after Thanksgiving watching thousands of Christmas wishlist TikToks.",
+      "verified": {
+        "date": "2026-12-11",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "as-camera",
+      "title": "What Gen Z Wants For Christmas 2026, According to TikTok",
+      "publisher": "After School (Casey Lewis)",
+      "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
+      "quote": "Last year’s most-wanted camera is still the most-wanted camera, and it’s still hard to find.",
+      "verified": {
+        "date": "2026-12-11",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "as-walkpad",
+      "title": "What Gen Z Wants For Christmas 2026, According to TikTok",
+      "publisher": "After School (Casey Lewis)",
+      "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
+      "quote": "No single brand dominated, but the under-desk treadmill came up over and over.",
+      "verified": {
+        "date": "2026-12-11",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    },
+    {
+      "id": "as-throw",
+      "title": "What Gen Z Wants For Christmas 2026, According to TikTok",
+      "publisher": "After School (Casey Lewis)",
+      "url": "https://afterschool.substack.com/p/what-gen-z-wants-for-christmas-2026",
+      "quote": "There are hundreds of nearly identical-looking faux-fur throws on the market, but the Lola is by far the most popular.",
+      "verified": {
+        "date": "2026-12-11",
+        "method": "Opened the page with a web fetch and found the quote word for word"
+      }
+    }
+  ],
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "status": "published",
+  "qa": {
+    "date": "2026-12-11",
+    "warnings": 0
+  }
+}
