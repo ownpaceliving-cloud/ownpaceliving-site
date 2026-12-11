@@ -18,6 +18,25 @@
     });
     if (line) ctx.fillText(line, x, y);
   }
+  function drawFrame(fr, x, y, w, h) {
+    var i, n;
+    if (fr === "candy") {
+      ctx.save(); ctx.beginPath(); ctx.rect(x - 24, y - 24, w + 48, h + 48); ctx.rect(x, y, w, h); ctx.clip("evenodd");
+      for (i = -h; i < w + h; i += 40) { ctx.fillStyle = (i / 40) % 2 ? "#ffffff" : "#c8282d"; ctx.beginPath(); ctx.moveTo(x - 24 + i, y - 24); ctx.lineTo(x - 4 + i, y - 24); ctx.lineTo(x - 4 + i - h - 48, y + h + 24); ctx.lineTo(x - 24 + i - h - 48, y + h + 24); ctx.fill(); }
+      ctx.restore();
+    } else if (fr === "lights") {
+      var cols = ["#e53935", "#fdd835", "#43a047", "#1e88e5", "#fb8c00"]; n = 0;
+      ctx.strokeStyle = "#1b3d2a"; ctx.lineWidth = 4; ctx.strokeRect(x - 12, y - 12, w + 24, h + 24);
+      function bulb(bx, by) { ctx.fillStyle = cols[n++ % cols.length]; ctx.beginPath(); ctx.ellipse(bx, by, 11, 16, 0, 0, Math.PI * 2); ctx.fill(); }
+      for (i = 0; i <= w; i += 64) { bulb(x + i, y - 12); bulb(x + i, y + h + 12); }
+      for (i = 64; i < h; i += 64) { bulb(x - 12, y + i); bulb(x + w + 12, y + i); }
+    } else if (fr === "hearts" || fr === "confetti") {
+      var sym = fr === "hearts" ? "\u2665" : "\u25CF", pal = fr === "hearts" ? ["#d6455d", "#f28aa0"] : ["#e53935", "#fdd835", "#43a047", "#1e88e5", "#8e24aa"];
+      ctx.font = (fr === "hearts" ? 34 : 18) + "px Arial"; n = 0;
+      for (i = 0; i <= w; i += 46) { ctx.fillStyle = pal[n++ % pal.length]; ctx.fillText(sym, x + i, y - 4); ctx.fillText(sym, x + i, y + h + 30); }
+      for (i = 40; i < h; i += 46) { ctx.fillStyle = pal[n++ % pal.length]; ctx.fillText(sym, x - 12, y + i); ctx.fillText(sym, x + w + 12, y + i); }
+    }
+  }
   function draw() {
     var t = theme(), W = c.width, H = c.height;
     ctx.fillStyle = t.bg; ctx.fillRect(0, 0, W, H);
@@ -27,7 +46,8 @@
     ctx.font = "60px Georgia, serif";
     for (var i = 0; i < 6; i++) { ctx.fillText(t.deco, 90 + i * 180, H - 25); }
     var fx = 140, fy = 260, fw = 800, fh = 640;
-    ctx.fillStyle = "#ffffff"; ctx.fillRect(fx - 16, fy - 16, fw + 32, fh + 32);
+    var fr = (document.querySelector('input[name="frame"]:checked') || {}).value || "plain";
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(fx - 24, fy - 24, fw + 48, fh + 48);
     if (img) {
       var r = Math.max(fw / img.width, fh / img.height), w = img.width * r, h = img.height * r;
       ctx.save(); ctx.beginPath(); ctx.rect(fx, fy, fw, fh); ctx.clip();
@@ -36,6 +56,7 @@
       ctx.fillStyle = t.band; ctx.globalAlpha = 0.15; ctx.fillRect(fx, fy, fw, fh); ctx.globalAlpha = 1;
       ctx.fillStyle = t.band; ctx.font = "220px Georgia, serif"; ctx.fillText("?", W / 2, fy + fh / 2 + 75);
     }
+    drawFrame(fr, fx, fy, fw, fh);
     ctx.fillStyle = t.ink;
     var to = $("cm-to").value.trim(), from = $("cm-from").value.trim();
     ctx.font = "bold 54px Georgia, serif"; if (to) ctx.fillText("Dear " + to + ",", W / 2, 990);
@@ -43,11 +64,29 @@
     ctx.font = "italic 48px Georgia, serif"; if (from) ctx.fillText("Love, " + from, W / 2, 1220);
   }
   document.getElementById("cm-form").addEventListener("input", draw);
-  $("cm-photo").addEventListener("change", function (e) {
+  function loadFile(e) {
     var f = e.target.files[0]; if (!f) return;
     var r = new FileReader();
     r.onload = function () { img = new Image(); img.onload = draw; img.src = r.result; };
     r.readAsDataURL(f);
+  }
+  $("cm-photo").addEventListener("change", loadFile);
+  $("cm-snap-file").addEventListener("change", loadFile);
+  var stream = null;
+  function stopCam() { if (stream) stream.getTracks().forEach(function (t) { t.stop(); }); stream = null; $("cm-cam").hidden = true; }
+  $("cm-cam-open").addEventListener("click", function () {
+    if (!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) { $("cm-snap-file").click(); return; }
+    navigator.mediaDevices.getUserMedia({ video: { facingMode: "user" }, audio: false }).then(function (s) {
+      stream = s; $("cm-video").srcObject = s; $("cm-cam").hidden = false;
+    }).catch(function () { $("cm-snap-file").click(); });
+  });
+  $("cm-cam-close").addEventListener("click", stopCam);
+  $("cm-snap").addEventListener("click", function () {
+    var v = $("cm-video"), t = document.createElement("canvas");
+    t.width = v.videoWidth; t.height = v.videoHeight;
+    var tc = t.getContext("2d"); tc.translate(t.width, 0); tc.scale(-1, 1); tc.drawImage(v, 0, 0);
+    img = new Image(); img.onload = draw; img.src = t.toDataURL("image/jpeg", 0.92);
+    stopCam();
   });
   function unlock() { $("cm-gate").hidden = true; $("cm-send").hidden = false; try { localStorage.setItem("opl_email", "1"); } catch (e) {} }
   if (localStorage.getItem("opl_email")) unlock();

@@ -242,3 +242,6 @@ h1.center { margin-bottom: 36px; }
 .welcome .close { position: absolute; top: 8px; right: 8px; min-height: 48px; min-width: 48px; background: none; border: 0; font-size: 1.6rem; cursor: pointer; color: var(--ink); }
 .welcome .no { background: none; border: 0; color: var(--muted); text-decoration: underline; font-size: 1rem; cursor: pointer; padding: 10px 0; font-family: inherit; }
 @media (max-width: 800px) { .card-maker { grid-template-columns: 1fr; } .welcome { left: 12px; right: 12px; bottom: 12px; max-width: none; } }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.cm-step { margin: 8px 0 0; }
+#cm-cam video { width: 100%; border-radius: var(--radius); transform: scaleX(-1); background: #000; margin: 10px 0; }
