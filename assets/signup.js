@@ -2,7 +2,7 @@
    Shows only when a form endpoint is set in config.js, and stays away for 14 days after "No thanks". */
 (function () {
   var cfg = window.OPL_CONFIG || {};
-  if (!cfg.formEndpoint) return;
+  if (!cfg.formEndpoint || cfg.welcomeOffer === false) return;
   try {
     if (localStorage.getItem("opl_email")) return;
     var until = +localStorage.getItem("opl_welcome_snooze") || 0;

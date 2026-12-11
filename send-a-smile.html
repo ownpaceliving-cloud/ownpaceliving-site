@@ -17,6 +17,9 @@
 <!-- META PIXEL: paste the Meta Pixel base code here once the Pixel is created (see README). -->
 </head>
 <body>
+<script>/* Boomer Christmas flow: ?flow=xmas hides the rest of the site so visitors stay on the gift list + card. */
+if(/[?&]flow=xmas\b/.test(location.search)){document.documentElement.classList.add('flow-xmas');}</script>
+<style>.flow-xmas .site-header .nav,.flow-xmas .site-footer{display:none}.flow-xmas .site-header .brand{pointer-events:none}.flow-back{display:none}.flow-xmas .flow-back{display:block;padding:14px 0 0;font-size:18px}</style>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
   <div class="wrap">
@@ -25,6 +28,7 @@
   </div>
 </header>
 <main id="main">
+<div class="wrap flow-back"><a href="/go/grandkids.html">&larr; Back to the gift list</a></div>
 
 <section class="bg-cream">
   <div class="wrap">
@@ -68,7 +72,7 @@
       <div class="cm-preview">
         <canvas id="cm-canvas" width="1080" height="1350" aria-label="Your card preview"></canvas>
         <div id="cm-gate">
-          <p><strong>Ready to send?</strong> Enter your email to unlock sending. We&#39;ll also email you 10% off your first order.</p>
+          <p><strong>Ready to send?</strong> Enter your email to unlock sending.</p>
           <form class="form" id="cm-email" novalidate>
             <label for="cm-em">Your email</label>
             <input id="cm-em" name="email" type="email" autocomplete="email" required placeholder="name@example.com">
