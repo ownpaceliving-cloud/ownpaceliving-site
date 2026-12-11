@@ -26,6 +26,23 @@
  *      > Every 5 minutes. If an order can't be sent, you get an email.
  */
 
+// ONE-TIME SETUP: paste your keys between the quotes, click Run on setupKeys, then
+// DELETE the keys from this function again so they don't sit in the code.
+function setupKeys() {
+  var keys = {
+    PRINTFUL_TOKEN: "",
+    STRIPE_SECRET: "",
+    SITE_URL: "https://ownpaceliving.com",
+    AUTO_CONFIRM: "false",
+    MEOWL_IMAGE_URL: ""
+  };
+  var props = PropertiesService.getScriptProperties();
+  Object.keys(keys).forEach(function (k) { if (keys[k]) props.setProperty(k, keys[k]); });
+  ScriptApp.getProjectTriggers().forEach(function (t) { if (t.getHandlerFunction() === "processPaidOrders") ScriptApp.deleteTrigger(t); });
+  ScriptApp.newTrigger("processPaidOrders").timeBased().everyMinutes(5).create();
+  Logger.log("Saved. Now delete the keys above and Deploy > New deployment > Web app.");
+}
+
 // Our prices in cents. The browser only sends a product key; prices come from here.
 var PRODUCTS = {
   "blanket-50x60": { name: "Family Photo Blanket, 50 x 60 in", price: 8900, printfulProduct: 395, variant: 10986, customerPhoto: true },
@@ -55,9 +72,23 @@ function doPost(e) {
 }
 
 // ---------- Printful ----------
+// Printful account tokens need a store id. We use the first store on the account
+// (create one in Printful: Stores > Add store > Manual order platform / API).
+function pfStore_() {
+  var id = prop_("PRINTFUL_STORE_ID");
+  if (id) return id;
+  var res = UrlFetchApp.fetch("https://api.printful.com/stores", { muteHttpExceptions: true,
+    headers: { Authorization: "Bearer " + prop_("PRINTFUL_TOKEN") } });
+  var stores = (JSON.parse(res.getContentText()).result) || [];
+  if (!stores.length) throw new Error("No Printful store yet. In Printful: Stores > Add store > Manual order platform / API.");
+  id = String(stores[0].id);
+  PropertiesService.getScriptProperties().setProperty("PRINTFUL_STORE_ID", id);
+  return id;
+}
+
 function pf_(method, path, payload) {
   var opts = { method: method, muteHttpExceptions: true, contentType: "application/json",
-    headers: { Authorization: "Bearer " + prop_("PRINTFUL_TOKEN") } };
+    headers: { Authorization: "Bearer " + prop_("PRINTFUL_TOKEN"), "X-PF-Store-Id": pfStore_() } };
   if (payload) opts.payload = JSON.stringify(payload);
   var res = UrlFetchApp.fetch("https://api.printful.com" + path, opts);
   var data = JSON.parse(res.getContentText());
