@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice Notes | Own Pace Living</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#466653">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/styles.css">
+<style>
+.vn{max-width:680px;margin:0 auto}
+.vn-rec{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;width:100%;min-height:200px;border:0;border-radius:28px;background:#466653;color:#fff;font:700 2rem/1.15 'Atkinson Hyperlegible',sans-serif;cursor:pointer;box-shadow:0 10px 28px rgba(0,0,0,.18)}
+.vn-rec .ico{font-size:3.4rem}.vn-rec.on{background:#a8322d;animation:vnp 1.6s infinite}
+.vn-rec:focus-visible{outline:5px solid #f2c94c;outline-offset:4px}
+@keyframes vnp{50%{box-shadow:0 0 0 14px rgba(168,50,45,.18)}}
+.vn-time{font-size:1.4rem;text-align:center;margin:12px 0 0;min-height:1.6em}
+.vn label{display:block;font-weight:700;font-size:1.2rem;margin:22px 0 8px}
+.vn textarea{width:100%;min-height:170px;font:1.3rem/1.5 'Atkinson Hyperlegible',sans-serif;padding:16px;border:2px solid #c9cfc9;border-radius:16px}
+.vn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:12px}
+.vn-btn{flex:1 1 140px;min-height:60px;border-radius:14px;border:2px solid #466653;background:#fff;color:#24302a;font:700 1.15rem 'Atkinson Hyperlegible',sans-serif;cursor:pointer}
+.vn-btn.main{background:#466653;color:#fff}.vn-btn.warn{border-color:#a8322d;color:#a8322d}
+.vn-note{background:#fff;border:2px solid #e3e0d8;border-radius:18px;padding:18px;margin:16px 0}
+.vn-note h3{margin:0 0 8px;font-size:1.15rem}.vn-note p{font-size:1.25rem;line-height:1.5;white-space:pre-wrap;margin:0 0 10px}
+.vn-note audio{width:100%;margin:6px 0}
+.vn-msg{font-size:1.15rem;margin-top:10px;min-height:1.4em}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/index.html" ><img src="/assets/logo.png" alt="Own Pace Living" width="300" height="40"></a>
+    <nav class="nav" aria-label="Main"><a href="/index.html">Home</a><a href="/shop.html">Shop</a><a href="/christmas.html">Gifts</a><a href="/guides/">Guides</a><a href="/send-a-smile.html">Free Card</a><a href="/about.html">About</a><a href="/help.html">Help</a></nav>
+  </div>
+</header>
+<main id="main">
+<section class="bg-cream">
+  <div class="wrap vn">
+    <p class="eyebrow">Free tool</p>
+    <h1>Voice notes</h1>
+    <p class="lead">Tap the big button and talk. We write down what you say, so you can keep a shopping list, a reminder or a story for the grandkids. Your notes stay on this phone or computer.</p>
+    <button class="vn-rec" id="vnRec" type="button"><span class="ico" aria-hidden="true">🎤</span><span id="vnRecLabel">Tap to start talking</span></button>
+    <p class="vn-time" id="vnTime" aria-live="polite"></p>
+    <label for="vnText">Your words (you can fix anything)</label>
+    <textarea id="vnText" placeholder="Your words show up here as you talk. You can also type."></textarea>
+    <div class="vn-row"><button class="vn-btn main" id="vnSave" type="button">Save this note</button><button class="vn-btn" id="vnClear" type="button">Start over</button></div>
+    <p class="vn-msg" id="vnMsg" aria-live="polite"></p>
+    <h2 style="margin-top:36px">Saved notes</h2>
+    <div id="vnList"><p>No notes yet.</p></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>Own Pace Living</h3>
+        <p>Everyday helpers, heartfelt gifts and honest guides for grandparents and the families who love them.</p>
+        <p>Questions? Email <a href="mailto:ownpaceliving@gmail.com">ownpaceliving@gmail.com</a>. A real person replies within one business day.</p>
+      </div>
+      <div><h3>Shop &amp; learn</h3><ul><li><a href="/guides/">Buying Guides</a></li><li><a href="/shop.html">Shop</a></li><li><a href="photo-blanket.html">Photo Blankets</a></li><li><a href="reacher.html">Reacher &amp; Grabber</a></li><li><a href="medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="how-it-helps.html">How It Helps</a></li><li><a href="/send-a-smile.html">Send a free card</a></li><li><a href="/about.html">About Us</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="/help.html">Help &amp; Returns</a></li><li><a href="/help.html#shipping">Shipping</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/disclosure.html">Affiliate Disclosure</a></li></ul></div>
+    </div>
+    <p class="disclosure">Own Pace Living may earn a commission when you buy through some links on this site, at no extra cost to you. We only recommend products we believe are genuinely useful. Our guides are general information, not medical advice; talk with a doctor about health and safety needs. &copy; <span id="yr">2026</span> Own Pace Living.</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+<script src="/assets/voice-notes.js"></script>
+</body>
+</html>
