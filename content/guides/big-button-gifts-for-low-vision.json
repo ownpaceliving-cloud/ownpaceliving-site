@@ -1,0 +1,141 @@
+{
+  "slug": "big-button-gifts-for-low-vision",
+  "crumb": "Gifts",
+  "title": "Big-Button and Large-Print Gifts for Older Eyes | Own Pace Living",
+  "h1": "Big-button and large-print gifts for older eyes",
+  "desc": "Easy-to-see picks for a parent or grandparent whose eyesight isn't what it was: a big-button TV remote, big-button phone, day clock, large-print keyboard and more.",
+  "answer": "If small buttons and tiny print are getting hard to see, start with a big-button TV remote. It's the thing they reach for most every day. After that, a big-button phone, a clock that shows the day in large words, jumbo playing cards and a lighted magnifier all help. Look for bold, high-contrast markings and as few buttons as possible.",
+  "picks": [
+    {
+      "name": "Big-button universal TV remote",
+      "q": "big button universal tv remote for seniors",
+      "why": "Today's remotes have dozens of tiny buttons. A big-button remote keeps only power, volume and channel, in large print. Fewer buttons means fewer wrong presses and fewer calls asking you to fix the TV.",
+      "look": [
+        "Large, high-contrast buttons with bold labels",
+        "Works with the TV and cable box they already have",
+        "A simple setup code, or one you can set before you hand it over"
+      ]
+    },
+    {
+      "name": "Big-button phone",
+      "q": "big button phone for seniors with photo speed dial",
+      "why": "A phone with large keys and photo speed-dial buttons lets them call family by tapping a face. Some families also write key numbers on an index card in bold print, which is a tip from a state low vision program [[wi-obvi]].",
+      "look": [
+        "Large keys with bold numbers",
+        "Photo speed-dial buttons",
+        "Loud, adjustable ringer and handset volume"
+      ]
+    },
+    {
+      "name": "Day and date clock",
+      "q": "large digital day clock for seniors",
+      "why": "A clock that spells out the day, date and \"morning\" or \"evening\" in big letters is easy to read from across the room. It's handy for keeping track of pills and appointments.",
+      "look": [
+        "Full words for the day, not abbreviations",
+        "A screen that dims at night",
+        "Battery backup for power cuts"
+      ]
+    },
+    {
+      "name": "Large-print keyboard",
+      "q": "large print keyboard high contrast",
+      "why": "University of Utah Health notes that high-contrast or large-letter keyboards make typing easier [[utah-lv]]. It's a small change for anyone who emails, plays games or video chats with the grandkids.",
+      "look": [
+        "Yellow keys with black letters, or white on black",
+        "Plugs into the computer they already have",
+        "Keys the same size as a normal keyboard"
+      ]
+    },
+    {
+      "name": "Jumbo-print playing cards",
+      "q": "jumbo index large print playing cards",
+      "why": "Card night stays fun when everyone can read their hand. Jumbo-index cards print the numbers and suits much larger than a standard deck.",
+      "look": [
+        "Jumbo index, not just a bigger card",
+        "Normal card size, so they still fit in the hand",
+        "A plastic-coated finish that lasts"
+      ]
+    },
+    {
+      "name": "Lighted magnifier",
+      "q": "lighted magnifying glass for reading seniors",
+      "why": "Hand magnifiers help with smaller print [[utah-lv]], and an extension program suggests lit magnifiers for reading print [[ndsu-lv]]. Think pill bottles, mail and recipes.",
+      "look": [
+        "A built-in LED light",
+        "A big lens that's easy to hold",
+        "A stand version if their hands get tired"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "What makes something easy to see",
+      "html": "<p>Size helps, but contrast matters just as much. Dark letters on a light background, or yellow on black, are easier to read than gray on gray. Fewer buttons beats more features.</p><p>Small, cheap fixes help too. University of Utah Health mentions using raised bump dots to mark buttons on things like a TV remote control [[utah-lv]]. Put one on the power button and one on volume up.</p>"
+    },
+    {
+      "h": "Cut the glare",
+      "html": "<p>Glare can make reading harder. To cut it, one extension program suggests a gooseneck lamp placed over the shoulder and below eye level [[ndsu-lv]].</p>"
+    },
+    {
+      "h": "Talk to their eye doctor too",
+      "html": "<p>These gifts make daily life easier, but they don't replace an eye exam. If their eyesight has changed lately, help them book a visit.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the easiest TV remote for seniors?",
+      "a": "Look for a big-button universal remote with only the basics: power, volume and channel. Large, high-contrast labels and fewer buttons make it simplest. Set it up before you give it."
+    },
+    {
+      "q": "What gifts help someone with poor eyesight?",
+      "a": "A big-button remote, a big-button phone with photo speed dial, a day clock, jumbo-print playing cards, a large-print keyboard and a lighted magnifier all make everyday things easier to see."
+    },
+    {
+      "q": "How can I make a regular remote easier to use?",
+      "a": "Put a raised bump dot on the buttons they use most, like power and volume [[utah-lv]]. Or swap it for a simple big-button remote."
+    }
+  ],
+  "sources": [
+    {
+      "id": "utah-lv",
+      "title": "Tips to Make Living with Low Vision Easier and Safer",
+      "publisher": "University of Utah Health",
+      "url": "https://healthcare.utah.edu/healthfeed/2025/05/tips-make-living-low-vision-easier-and-safer",
+      "quote": "High-contrast or large-letter computer keyboards make typing easier.",
+      "verified": {
+        "date": "2026-12-12",
+        "method": "Opened the page with a web fetch and found the quote word for word; independent fact-check pass 2026-12-12"
+      }
+    },
+    {
+      "id": "ndsu-lv",
+      "title": "Tips for Living With Low Vision",
+      "publisher": "NDSU Extension",
+      "url": "https://www.ndsu.edu/agriculture/extension/publications/tips-living-low-vision",
+      "quote": "Use mounted, stand or hand-held lit magnifiers.",
+      "verified": {
+        "date": "2026-12-12",
+        "method": "Opened the page with a web fetch and found the quote word for word; independent fact-check pass 2026-12-12"
+      }
+    },
+    {
+      "id": "wi-obvi",
+      "title": "OBVI: Tips for Living With Low Vision",
+      "publisher": "Wisconsin Department of Health Services",
+      "url": "https://www.dhs.wisconsin.gov/obvi/eyediseases/living-lowvision.htm",
+      "quote": "Write each number on an index card in bold print.",
+      "verified": {
+        "date": "2026-12-12",
+        "method": "Opened the page with a web fetch and found the quote word for word; independent fact-check pass 2026-12-12"
+      }
+    }
+  ],
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "status": "published",
+  "order": 1,
+  "qa": {
+    "date": "2026-12-12",
+    "warnings": 3
+  }
+}
