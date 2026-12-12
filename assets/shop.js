@@ -12,6 +12,9 @@
   if (wait) wait.hidden = true;
 
   var product = box.querySelector("[name=product]");
+  var option = box.querySelector("[name=option]"); // color/size or shape, when the product has choices
+  var composeName = box.getAttribute("data-compose"); // e.g. "sweatshirt": we design the print file in the browser
+  function opt() { return option ? option.value : ""; }
   var qty = box.querySelector("[name=quantity]");
   var file = box.querySelector("input[type=file]");
   var previewBtn = box.querySelector("[data-preview]");
@@ -41,9 +44,13 @@
       photo = { dataUrl: c.toDataURL("image/jpeg", 0.92), width: c.width, height: c.height };
       URL.revokeObjectURL(img.src);
       if (c.width < 1500 || c.height < 1500) say("This photo is a little small, so it may print soft. A larger photo will look sharper.", true);
-      else say("Great photo. Tap See my blanket for a preview.");
+      else say("Great photo. Now tap the preview button to see it.");
     };
     img.src = URL.createObjectURL(f);
+  });
+
+  [product, option].forEach(function (el) {
+    if (el) el.addEventListener("change", function () { imageUrl = null; if (buyBtn) buyBtn.disabled = true; if (photo) say("Tap the preview button again to see this choice."); });
   });
 
   function poll(key, tries) {
@@ -60,9 +67,15 @@
     if (needsPhoto && !photo) { say("Please choose a photo first.", true); return; }
     previewBtn.disabled = true;
     say("Making your preview. This takes about 30 seconds...");
-    var body = { action: "mockup", product: product.value };
-    if (needsPhoto) { body.image = photo.dataUrl; body.width = photo.width; body.height = photo.height; }
-    post(body).then(function (r) {
+    var body = { action: "mockup", product: product.value, option: opt() };
+    var ready = Promise.resolve(photo);
+    if (needsPhoto && composeName && window.OPL_COMPOSE && window.OPL_COMPOSE[composeName]) {
+      ready = window.OPL_COMPOSE[composeName](photo, box);
+    }
+    ready.then(function (img) {
+      if (needsPhoto) { body.image = img.dataUrl; body.width = img.width; body.height = img.height; }
+      return post(body);
+    }).then(function (r) {
       if (!r.ok) throw new Error(r.error);
       imageUrl = r.imageUrl;
       return poll(r.taskKey, 0);
@@ -82,7 +95,7 @@
   if (buyBtn) buyBtn.addEventListener("click", function () {
     buyBtn.disabled = true;
     say("Opening secure checkout...");
-    post({ action: "checkout", product: product.value, quantity: qty ? qty.value : 1, imageUrl: imageUrl })
+    post({ action: "checkout", product: product.value, option: opt(), quantity: qty ? qty.value : 1, imageUrl: imageUrl })
       .then(function (r) {
         if (!r.ok) throw new Error(r.error);
         if (window.fbq) window.fbq("track", "InitiateCheckout", { content_name: product.value });
