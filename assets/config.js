@@ -15,6 +15,9 @@ window.OPL_CONFIG = {
   shopLive: false,
   // true once the Meowl print file is uploaded and MEOWL_IMAGE_URL is set in the script.
   meowlReady: false,
+  // Big "Tell us what would help" voice button. true once the updated shop script (voice action)
+  // is deployed. Messages are emailed to NOTIFY_EMAIL (script property) or the script owner.
+  voiceReady: false,
 
   // Amazon Associates tracking ID (looks like "ownpaceliving-20"). Paste it once approved and every
   // "See options on Amazon" button in the guides starts earning. Leave "" until then.
