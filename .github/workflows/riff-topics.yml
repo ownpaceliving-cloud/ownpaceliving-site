@@ -1,0 +1,19 @@
+# Refreshes the riff recorder's daily news topics (riff/topics.json). Free on public repos.
+name: Riff topics
+on:
+  schedule:
+    - cron: "0 12 * * *"   # 4am Pacific
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  topics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/build_riff_topics.py riff/topics.json
+      - run: |
+          git config user.name "riff-topics bot"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add riff/topics.json
+          git diff --cached --quiet || (git commit -m "Daily riff topics" && git push)
