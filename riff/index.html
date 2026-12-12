@@ -39,6 +39,7 @@ summary{font-weight:700;cursor:pointer}
 .sess:first-child{border-top:0}
 .sess audio{width:100%;margin:6px 0}
 .sess .verdict{font-size:.95rem}
+.meta{color:var(--dim);font-size:.85rem}
 .sess .meta{color:var(--dim);font-size:.85rem}
 </style>
 </head>
@@ -64,6 +65,13 @@ summary{font-weight:700;cursor:pointer}
   <details open>
     <summary>Locked-screen test (do this first)</summary>
     <p>1. Untick "Keep screen on". 2. Tap Start and talk. 3. Press the power button to lock the phone and keep talking for about 30 seconds. 4. Unlock and tap Stop. The result below says whether your phone kept recording while locked. Then try again with "Keep screen on" ticked, and once after adding this page to your home screen.</p>
+  </details>
+
+  <details>
+    <summary>Google Drive backup</summary>
+    <p id="driveState"></p>
+    <p class="meta">To turn it on, open the link from your Google script once on this phone (setup steps are in tools/riff-drive-backup.gs).</p>
+    <div class="row"><button id="driveOff" type="button">Turn off Drive backup</button></div>
   </details>
 
   <details open>

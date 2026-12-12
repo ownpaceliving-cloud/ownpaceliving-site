@@ -192,8 +192,8 @@
       var idx = i++;
       cur.chunks++; cur.bytes += e.data.size; cur.chunkTimes.push(now());
       if (document.hidden) log("chunk " + idx + " arrived while screen locked/hidden (" + e.data.size + " bytes)");
-      tx("chunks", "readwrite", function (st) { st.put({ sid: sid, i: idx, t: now(), blob: e.data }); })
-        .catch(function (err) { log("save failed: " + err.message); });
+      tx("chunks", "readwrite", function (st) { st.put({ sid: sid, i: idx, t: now(), blob: e.data, up: 0 }); })
+        .then(pump).catch(function (err) { log("save failed: " + err.message); });
     };
     recorder.onerror = function (e) { log("recorder error: " + (e.error && e.error.message)); };
     recorder.onpause = function () { log("recorder paused by the system"); };
@@ -234,7 +234,9 @@
     await new Promise(function (r) { setTimeout(r, 300); }); // let the last chunk save
     say("Checking the recording…");
     s.result = await analyse(s);
+    s.drive = drive() ? { state: "pending" } : null;
     await putSession(s);
+    pump();
     cur = null; t0 = 0;
     big.disabled = false; big.classList.remove("on"); big.innerHTML = "Start<small>tap once, then riff</small>";
     say(s.result.headline, s.result.cls);
@@ -290,10 +292,12 @@
         '<div class="verdict ' + (res.cls || "") + '"></div>' +
         '<div class="meta">' + (s.standalone ? "Home-screen app" : "Browser tab") + " · screen-on " + (s.wakeLock ? "ON" : "OFF") +
         " · " + rows.length + " chunks · " + Math.round(blob.size / 1024) + " KB</div>" +
+        '<div class="meta drive"></div>' +
         '<audio controls preload="metadata"></audio>' +
         '<div class="row"><button type="button" class="mp3">Save as MP3</button><a class="btn dl">Original file</a></div>' +
         '<div class="row"><button type="button" class="txt">Transcript</button><button type="button" class="copy">Copy test report</button><button type="button" class="del">Delete</button></div>';
       div.querySelector(".verdict").textContent = res.headline || "";
+      driveLine(div.querySelector(".drive"), s, rows);
       div.querySelector("audio").src = url;
       var a = div.querySelector(".dl"); a.href = url; a.download = "riff-" + new Date(s.started).toISOString().slice(0, 16).replace(/[:T]/g, "-") + "." + ext;
       var base = a.download.replace(/\.[a-z0-9]+$/, "");
@@ -387,7 +391,7 @@
     var buf = await new Promise(function (res, rej) { c.decodeAudioData(ab, res, rej); });
     c.close();
     var rate = buf.sampleRate, ch0 = buf.getChannelData(0), ch1 = buf.numberOfChannels > 1 ? buf.getChannelData(1) : null;
-    var enc = new lamejs.Mp3Encoder(1, rate, 128), out = [], block = 1152 * 20, pcm = new Int16Array(block);
+    var enc = new lamejs.Mp3Encoder(1, rate, 96), out = [], block = 1152 * 20, pcm = new Int16Array(block);
     for (var i = 0; i < ch0.length; i += block) {
       var n = Math.min(block, ch0.length - i);
       for (var k = 0; k < n; k++) { var v = ch1 ? (ch0[i + k] + ch1[i + k]) / 2 : ch0[i + k]; v = Math.max(-1, Math.min(1, v)); pcm[k] = v < 0 ? v * 0x8000 : v * 0x7fff; }
@@ -417,12 +421,87 @@
     return lines.join("\n");
   }
 
+  // ---------- free Google Drive backup (tools/riff-drive-backup.gs, set up once) ----------
+  function drive() { try { var d = JSON.parse(localStorage.getItem("riffDrive") || "null"); return d && d.url && d.code ? d : null; } catch (e) { return null; } }
+  (function readConnectLink() {
+    var m = location.hash.match(/drive=([^&]+)&code=([\w]+)/);
+    if (!m) return;
+    localStorage.setItem("riffDrive", JSON.stringify({ url: decodeURIComponent(m[1]), code: m[2] }));
+    history.replaceState(null, "", location.pathname);
+    setTimeout(function () { say("Connected to your Google Drive. New sessions back up automatically.", "ok"); }, 50);
+  })();
+  function showDrive() {
+    var d = drive();
+    $("driveState").textContent = d ? "On: every session saves to Drive > Riff sessions." : "Off: sessions stay on this phone only.";
+    $("driveOff").style.display = d ? "" : "none";
+  }
+  function b64(blob) {
+    return new Promise(function (res, rej) { var r = new FileReader(); r.onload = function () { res(String(r.result).split(",")[1] || ""); }; r.onerror = rej; r.readAsDataURL(blob); });
+  }
+  async function send(body) {
+    var d = drive(); body.code = d.code;
+    var r = await fetch(d.url, { method: "POST", body: JSON.stringify(body) }); // text/plain: no CORS preflight
+    var j = await r.json();
+    if (!j.ok) throw new Error(j.error || "Drive said no");
+    return j;
+  }
+  function extFor(mime) { return /mp4|aac/.test(mime) ? "m4a" : /ogg/.test(mime) ? "ogg" : "webm"; }
+  function baseName(s) { return "riff-" + new Date(s.started).toISOString().slice(0, 16).replace(/[:T]/g, "-"); }
+  var pumping = false, pumpAgain = false, retryTimer = 0, backoff = 2000;
+  async function pump() {
+    if (!drive() || !db) return;
+    if (pumping) { pumpAgain = true; return; }
+    pumping = true; clearTimeout(retryTimer);
+    try {
+      var list = (await allSessions()).sort(function (a, b) { return a.started - b.started; });
+      for (const s0 of list) {
+        var s = (cur && s0.id === cur.id) ? cur : s0;
+        if (s.drive && s.drive.state === "done") continue;
+        if (!s.drive && s.ended) continue; // made before Drive was connected
+        var rows = await chunksFor(s.id), label = new Date(s.started).toLocaleString();
+        for (const r of rows) {
+          if (r.up) continue;
+          await send({ action: "put", sid: s.id, name: "audio", i: r.i, data: await b64(r.blob), label: label });
+          r.up = 1; await tx("chunks", "readwrite", function (st) { st.put(r); });
+        }
+        if (s === cur) { if (!s.drive) s.drive = { state: "pending" }; continue; } // still recording
+        if (!s.ended) s.ended = rows.length ? rows[rows.length - 1].t : s.started; // page closed mid-session: back up what was saved
+        var base = baseName(s), d = s.drive || (s.drive = {});
+        if (!d.joined) {
+          var j = await send({ action: "join", sid: s.id, name: "audio", parts: rows.length, filename: base + "." + extFor(s.mime), mime: s.mime });
+          d.joined = true; d.folder = j.folder; await putSession(s); log("backed up to Drive: " + base);
+        }
+        if (!d.text && (s.transcript || []).length) { await send({ action: "text", sid: s.id, filename: base + "-transcript.txt", text: transcriptText(s) }); d.text = true; await putSession(s); }
+        if (!d.mp3) {
+          var mp3 = await toMp3(new Blob(rows.map(function (r) { return r.blob; }), { type: s.mime }));
+          await send({ action: "file", sid: s.id, filename: base + ".mp3", mime: "audio/mpeg", data: await b64(mp3) });
+          d.mp3 = true; await putSession(s);
+        }
+        d.state = "done"; await putSession(s);
+        renderSessions();
+      }
+      backoff = 2000;
+    } catch (e) {
+      log("Drive backup waiting (" + e.message + "), retrying in " + Math.round(backoff / 1000) + "s");
+      retryTimer = setTimeout(pump, backoff); backoff = Math.min(backoff * 2, 60000);
+    } finally { pumping = false; if (pumpAgain) { pumpAgain = false; setTimeout(pump, 0); } }
+  }
+  function driveLine(el, s, rows) {
+    if (!s.drive) { el.textContent = drive() ? "Not in Drive (recorded before Drive was connected)" : ""; return; }
+    if (s.drive.state === "done") { el.innerHTML = 'In Google Drive ✓ <a href="" target="_blank" rel="noopener">open folder</a>'; el.querySelector("a").href = s.drive.folder || "https://drive.google.com"; return; }
+    var up = rows.filter(function (r) { return r.up; }).length;
+    el.textContent = "Backing up to Drive: " + up + " of " + rows.length + " pieces" + (up === rows.length ? ", finishing…" : "") + (navigator.onLine ? "" : " (waiting for signal)");
+  }
+  window.addEventListener("online", function () { backoff = 2000; pump(); });
+  $("driveOff").addEventListener("click", function () { if (confirm("Stop backing up to Google Drive on this phone?")) { localStorage.removeItem("riffDrive"); showDrive(); } });
+
   // ---------- buttons ----------
   big.addEventListener("click", function () { recorder ? stop() : start(); });
   $("next").addEventListener("click", function () { nextTopic(false); });
   $("repeat").addEventListener("click", function () { speak(currentTopic()); });
 
-  openDb().then(renderSessions).catch(function (e) { say("Can't save on this phone (private browsing?): " + e.message, "bad"); });
+  showDrive();
+  openDb().then(function () { renderSessions(); pump(); }).catch(function (e) { say("Can't save on this phone (private browsing?): " + e.message, "bad"); });
   showTopic();
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(function () {});
 })();
