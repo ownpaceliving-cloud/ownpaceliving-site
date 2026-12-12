@@ -1,8 +1,7 @@
-# Guide QA report (2026-12-11)
+# Guide QA report (2026-12-12)
 
-## christmas-gifts-for-teens-from-grandparents: PASS (0 fail, 0 warn)
-
-## gifts-for-busy-parents-from-grandparents: PASS (0 fail, 0 warn)
-
-## trending-gifts-for-grandkids: PASS (0 fail, 0 warn)
+## big-button-gifts-for-low-vision: PASS (0 fail, 3 warn)
+- WARN: source [[utah-lv]] couldn't be fetched from here; relying on the manual check dated 2026-12-12
+- WARN: source [[ndsu-lv]] couldn't be fetched from here; relying on the manual check dated 2026-12-12
+- WARN: source [[wi-obvi]] couldn't be fetched from here; relying on the manual check dated 2026-12-12
 
