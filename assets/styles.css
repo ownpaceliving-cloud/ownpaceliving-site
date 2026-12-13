@@ -374,3 +374,7 @@ h1.center { margin-bottom: 36px; }
 .pgrid-4 .pcard-body h3 { font-size: 1.2rem; }
 @media (max-width: 1080px) { .pgrid-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 560px) { .pgrid-4 { grid-template-columns: 1fr; } }
+/* Anything marked hidden stays hidden, even if its class sets display (e.g. the Meowl buy box before launch). */
+[hidden] { display: none !important; }
+/* "Photo coming soon" boxes: soft solid color, matching the product grid. */
+.soon-box { background: #efe9de; }
