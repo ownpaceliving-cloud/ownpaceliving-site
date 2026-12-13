@@ -344,3 +344,33 @@ h1.center { margin-bottom: 36px; }
 @media (max-width: 560px) { .pgrid { grid-template-columns: 1fr; } }
 .guide-card.has-photo .pcard-media { margin: -30px -26px 20px; border-radius: 0; }
 .guide-card.has-photo:hover .pcard-media img { transform: scale(1.04); }
+
+/* ===== Shipping & FAQ page ===== */
+.help-hero { background: var(--cream); padding: 56px 0 48px; }
+.help-hero h1 { margin-bottom: 10px; }
+.help-hero .lead { max-width: 640px; margin-bottom: 22px; }
+.help-facts-wrap { padding: 36px 0 24px; }
+.help-facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.help-facts li { background: var(--cream); border-radius: 22px; padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 4px; }
+.help-facts strong { font-size: 1.15rem; }
+.help-facts span:not(.hf-icon) { color: var(--muted); }
+.hf-icon { width: 48px; height: 48px; border-radius: 50%; background: var(--white); display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 8px; }
+.help-layout { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: start; padding-bottom: 64px; }
+.help-toc { position: sticky; top: 24px; display: flex; flex-direction: column; gap: 4px; }
+.help-toc a { color: var(--ink); text-decoration: none; font-weight: 700; padding: 10px 14px; border-radius: 10px; }
+.help-toc a:hover { background: var(--cream); color: var(--green); }
+.help-main { max-width: 760px; }
+.help-main h2 { font-size: 1.7rem; margin: 36px 0 14px; scroll-margin-top: 20px; }
+.help-main h2:first-child { margin-top: 0; }
+.help-main details { border: 0; background: var(--cream); border-radius: 16px; }
+.help-main details[open] { background: #efeae0; }
+.help-contact { margin-top: 44px; background: var(--green); color: var(--cream); border-radius: 24px; padding: 32px; }
+.help-contact h2 { color: var(--cream); margin: 0 0 8px; }
+.help-contact p { color: var(--cream); margin-bottom: 18px; }
+.help-policy { margin-top: 22px; font-size: .95rem; color: var(--muted); }
+@media (max-width: 900px) { .help-facts { grid-template-columns: repeat(2, 1fr); } .help-layout { grid-template-columns: 1fr; gap: 20px; } .help-toc { position: static; flex-direction: row; flex-wrap: wrap; } }
+@media (max-width: 520px) { .help-facts { grid-template-columns: 1fr; } }
+.pgrid-4 { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.pgrid-4 .pcard-body h3 { font-size: 1.2rem; }
+@media (max-width: 1080px) { .pgrid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .pgrid-4 { grid-template-columns: 1fr; } }
