@@ -145,6 +145,7 @@ idx = head("Buying Guides for Aging in Place | Own Pace Living","Plain-English b
 idx += """<section class="bg-cream"><div class="wrap">
 <h1>Buying guides</h1>
 <p class="lead">Plain-English guides to the everyday tools that help parents and grandparents stay independent at home. Each one tells you what to look for and what to skip.</p>
+<p>Curious how we run this shop? <a href="/guides/make-money-with-ai.html">See how we're building it with AI, from $0</a>.</p>
 <div class="guide-grid">
 """
 for g in GUIDES:
@@ -153,10 +154,10 @@ idx += "</div></div></section>\n" + FOOT
 open(os.path.join(ROOT,"guides","index.html"),"w").write(idx)
 
 # sitemap
-pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
+pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/guides/make-money-with-ai.html","/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in pages) + "</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\nDisallow: /riff/\n\nSitemap: {SITE}/sitemap.xml\n")
-llms = "# Own Pace Living\n\n> Everyday helpers, photo gifts and plain-English buying guides for older adults and their families. Written for older adults and their adult children. General information, not medical advice.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n"
+llms = "# Own Pace Living\n\n> Everyday helpers, photo gifts and plain-English buying guides for older adults and their families. Written for older adults and their adult children. General information, not medical advice.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n" + f"\n## Behind the scenes\n\n- [How we're using AI to build this shop from $0, in public]({SITE}/guides/make-money-with-ai.html): real 5-day build log, free tools, copy-paste prompts, no income claims.\n"
 open(os.path.join(ROOT,"llms.txt"),"w").write(llms)
 print("built", len(GUIDES))

@@ -20,3 +20,7 @@
 
 - [Medical alert quiz](https://ownpaceliving.com/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.
 - [32-inch foldable reacher 2-pack](https://ownpaceliving.com/reacher.html): Own Pace Living's own reacher grabber.
+
+## Behind the scenes
+
+- [How we're using AI to build this shop from $0, in public](https://ownpaceliving.com/guides/make-money-with-ai.html): real 5-day build log, free tools, copy-paste prompts, no income claims.
