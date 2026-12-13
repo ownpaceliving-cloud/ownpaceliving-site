@@ -1,6 +1,6 @@
 /* ===== Own Pace Living site settings — edit these, nothing else needed ===== */
 window.OPL_CONFIG = {
-  // The "10% off your first order" pop-up. false = turned off for now (Cat, Dec 10 2026).
+  // The "10% off your first order" pop-up. false = turned off for now (Dec 10 2026).
   welcomeOffer: false,
 
   // Where email signups are sent. Create a free form at https://formspree.io and paste its URL,

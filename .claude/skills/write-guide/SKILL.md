@@ -53,7 +53,7 @@ Use a fresh agent or a different person who did not write the draft. For each `[
 4. Confirm the source is the right kind for the claim (a government page for Medicare rules, not a seller's blog).
 Also read the whole guide once for any claim the script missed (it only catches common patterns). Record the result in the source's `verified` field with today's date.
 
-## 6. Human voice pass (Cat)
+## 6. Human voice pass (owner)
 Read the guide out loud. Anything you wouldn't say to a friend's mom over coffee, rewrite. Check that every product link goes where it says.
 
 ## 7. Publish
