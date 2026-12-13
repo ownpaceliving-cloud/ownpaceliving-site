@@ -1,0 +1,85 @@
+{
+  "slug": "underwood-ranches-sriracha-story",
+  "crumb": "Gifts",
+  "title": "The Farm Behind Sriracha's Peppers Now Makes Its Own Hot Sauce | Own Pace Living",
+  "h1": "The farm that grew peppers for sriracha now makes its own hot sauce",
+  "desc": "For years one farm grew the red jalapeños for Huy Fong's sriracha. Here's the story, and where to find the farm's own hot sauce.",
+  "answer": "Underwood Ranches grew red jalapeños for Huy Fong's sriracha for 28 years [[cnbc-underwood]]. The deal ended in 2017, a jury later ruled for the farm, and the farm now bottles its own hot sauces [[cnbc-underwood]]. It makes a fun gift for the hot sauce fan in the family, and it comes with a story.",
+  "picks": [
+    {
+      "name": "Underwood Ranches sriracha",
+      "q": "Underwood Ranches sriracha",
+      "why": "This is the farm's own sriracha-style sauce. If someone in the family puts sriracha on everything, this one comes with a story to tell at dinner.",
+      "look": [
+        "The Underwood Ranches name on the label",
+        "Check the bottle size before you buy",
+        "Look at the heat level if they like it mild"
+      ]
+    },
+    {
+      "name": "Underwood Ranches hot sauce variety pack",
+      "q": "Underwood Ranches hot sauce variety pack",
+      "why": "A sampler lets them try a few flavors and heat levels before picking a favorite. It wraps up nicely as a gift.",
+      "look": [
+        "Several flavors in one box",
+        "A mix of mild and hot",
+        "Small bottles, so nothing goes to waste"
+      ]
+    },
+    {
+      "name": "Hot sauce gift set with a stand",
+      "q": "hot sauce gift set",
+      "why": "For the person who already owns three bottles, a gift set with a tray or stand turns the collection into something to show off.",
+      "look": [
+        "A sturdy box or stand",
+        "Labels that are easy to read",
+        "Flavors they don't already have"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "The story in short",
+      "html": "<p>For 28 years, Underwood Ranches grew the ripe red jalapeños that Huy Fong Foods needed for its sriracha [[cnbc-underwood]]. In 2017 the two couldn't agree on that year's harvest, and the partnership ended [[cnbc-underwood]].</p><p>The fight went to court. In 2019 a jury awarded the farm $23.3 million [[cnbc-underwood]]. After the split, the farm started its own line of hot sauces made with its peppers [[cnbc-underwood]].</p>"
+    },
+    {
+      "h": "Why it makes a good gift",
+      "html": "<p>A bottle with a story beats a gift card. Tell the tale when they open it, then let them taste it next to the bottle already in the fridge and pick a winner.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Who grew the peppers for Huy Fong sriracha?",
+      "a": "Underwood Ranches grew red jalapeños for Huy Fong's sriracha for 28 years, until 2017 [[cnbc-underwood]]."
+    },
+    {
+      "q": "Does Underwood Ranches make its own hot sauce?",
+      "a": "Yes. After the partnership ended, the farm created its own line of hot sauces with its peppers [[cnbc-underwood]]."
+    },
+    {
+      "q": "Is Underwood Ranches sriracha the same as Huy Fong's?",
+      "a": "No. It's a different company's sauce, so expect it to taste different. Try them side by side and pick a favorite."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cnbc-underwood",
+      "title": "Sriracha maker loses lawsuit to its former jalapeno grower",
+      "publisher": "CNBC",
+      "url": "https://www.cnbc.com/2019/07/05/sriracha-maker-loses-lawsuit-to-its-former-jalapeno-grower.html",
+      "quote": "For 28 years, Underwood Ranches provided Huy Fong Foods with the ripe red jalapeno peppers that it needed for its Sriracha.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page with a web fetch and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    }
+  ],
+  "status": "published",
+  "published": "2026-12-12",
+  "updated": "2026-12-12",
+  "order": 1,
+  "qa": {
+    "date": "2026-12-13",
+    "warnings": 1
+  }
+}
