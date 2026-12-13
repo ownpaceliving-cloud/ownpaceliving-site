@@ -94,7 +94,7 @@ def check(g, live=True):
     if not 50 <= len(g["desc"]) <= 165: add("WARN", f"meta description is {len(g['desc'])} characters; aim for 50-165")
     if len(g["title"]) > 90: add("WARN", "title tag is long; Google cuts titles near 60 characters")
     for i, p in enumerate(g["picks"]):
-        if not (p.get("own") or p.get("quiz") or p.get("q")): add("FAIL", f"pick {i+1} has no link")
+        if not (p.get("own") or p.get("quiz") or p.get("q") or p.get("url")): add("FAIL", f"pick {i+1} has no link")
         if len(p["look"]) < 2: add("FAIL", f"pick {i+1} needs at least 2 'what to look for' points")
     # Sourcing
     src = {s["id"]: s for s in g["sources"]}

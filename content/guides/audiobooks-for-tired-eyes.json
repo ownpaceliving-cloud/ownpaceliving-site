@@ -1,0 +1,92 @@
+{
+  "slug": "audiobooks-for-tired-eyes",
+  "crumb": "Reading",
+  "title": "Audiobooks for Tired Eyes: Easy Ways for Seniors to Keep Reading | Own Pace Living",
+  "h1": "Audiobooks for tired eyes: easy ways to keep reading",
+  "desc": "When small print gets hard, audiobooks keep the stories coming. How to try Audible, what Kindle Unlimited adds, and a free library service for vision loss.",
+  "answer": "If reading print has gotten tiring, try audiobooks. Audible is the easiest place to start, and it often has a trial or intro price for new members. If eyesight makes print hard to read, the free Library of Congress talking book service is worth a call too. Set it up on a phone or smart speaker so it's one tap or one sentence to start listening.",
+  "picks": [
+    {
+      "name": "Audible membership",
+      "badge": "Easiest start",
+      "url": "https://www.amazon.com/hz/audible/mlp",
+      "cta": "See the Audible offer",
+      "why": "The biggest audiobook store, with an app for phones and tablets, and it works with Alexa-enabled devices. Check the current new-member offer before you sign up.",
+      "look": [
+        "A new-member trial or intro price",
+        "Titles you buy or get with a credit stay in your library",
+        "Works on a phone, tablet or smart speaker"
+      ]
+    },
+    {
+      "name": "Kindle Unlimited",
+      "url": "https://www.amazon.com/kindle-dbs/hz/signup",
+      "cta": "See Kindle Unlimited",
+      "why": "A monthly plan for reading and listening to a big library of titles. Some titles include audio narration, and a Kindle or tablet has adjustable text size.",
+      "look": [
+        "Adjustable text size on a Kindle or tablet",
+        "Some titles include audio narration",
+        "Check how to cancel before you join"
+      ]
+    },
+    {
+      "name": "A simple smart speaker",
+      "q": "echo pop smart speaker",
+      "why": "Saying \"play my book\" beats hunting for tiny buttons. A small smart speaker by the chair makes listening easy.",
+      "look": [
+        "Clear speaker for voices",
+        "Big, simple volume buttons",
+        "Works with the audiobook app you choose"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Free talking books from the Library of Congress",
+      "html": "<p>Before you pay for anything, check the National Library Service. It is a free braille and audio book library service run by the Library of Congress [[nls]]. People who can't read regular print because of vision or physical limits can apply [[nls]]. Books can come by mail or by download [[nls]].</p>"
+    },
+    {
+      "h": "How to set it up for a parent",
+      "html": "<p>Do the setup together, on their phone or tablet. Download the app, sign in, and start the first book for them. Then put the app on the home screen, or set up a smart speaker so they can just ask for it. Show them how to pause and how to go back 30 seconds.</p>"
+    },
+    {
+      "h": "Make it a gift",
+      "html": "<p>An audiobook membership makes a nice gift for a parent who loved to read. Pair it with a comfy chair blanket and a short note with their first book already picked out.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are audiobooks good for seniors with poor eyesight?",
+      "a": "Yes. Audiobooks let someone keep enjoying books when print gets hard to see. A phone, tablet or smart speaker is all they need."
+    },
+    {
+      "q": "Is there a free audiobook service for people with vision loss?",
+      "a": "Yes. The Library of Congress runs a free talking book library for people who can't read regular print because of vision or physical limits [[nls]]."
+    },
+    {
+      "q": "Can I cancel Audible after the trial?",
+      "a": "Audible has a cancel page for members. Check the current terms before you start, and set a reminder before any trial ends."
+    }
+  ],
+  "sources": [
+    {
+      "id": "nls",
+      "title": "Apply for NLS Services",
+      "publisher": "National Library Service for the Blind and Print Disabled, Library of Congress",
+      "url": "https://www.loc.gov/nls/about/eligibility-for-nls-services/",
+      "quote": "is a free braille and audio book library service",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    }
+  ],
+  "published": "",
+  "updated": "2026-12-13",
+  "status": "published",
+  "order": 13,
+  "qa": {
+    "date": "2026-12-13",
+    "warnings": 1
+  }
+}

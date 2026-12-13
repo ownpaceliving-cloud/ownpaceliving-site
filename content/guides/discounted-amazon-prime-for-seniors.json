@@ -1,0 +1,115 @@
+{
+  "slug": "discounted-amazon-prime-for-seniors",
+  "crumb": "Saving money",
+  "title": "Discounted Amazon Prime if You Get Benefits (Prime Access) | Own Pace Living",
+  "h1": "Discounted Amazon Prime if you get benefits (Prime Access)",
+  "desc": "Prime Access is a cheaper Prime for people on qualifying government programs. Who qualifies, what it costs and how to sign up safely.",
+  "answer": "If you get a government benefit like Medicaid, SNAP or SSI, check Prime Access [[prime-programs]]. It gives you all of Prime for $6.99 a month [[prime-access-price]]. You re-verify once a year [[prime-reverify]]. You can check if you qualify online.",
+  "picks": [
+    {
+      "name": "Prime Access (discounted Prime)",
+      "badge": "If you get benefits",
+      "url": "https://www.amazon.com/qualify",
+      "cta": "Check if you qualify",
+      "why": "All of Prime for $6.99 a month for people on qualifying government programs [[prime-access-price]].",
+      "look": [
+        "Check Amazon's list of qualifying programs",
+        "Re-verify every 12 months",
+        "All of Prime's benefits, same as regular Prime [[prime-access-price]]"
+      ]
+    },
+    {
+      "name": "Regular Prime free trial",
+      "url": "https://www.amazon.com/amazonprime",
+      "cta": "See the Prime trial",
+      "why": "Don't get benefits? Amazon often offers eligible new members a free trial of Prime. Check the current offer before you start.",
+      "look": [
+        "Free trial for eligible new members",
+        "Cancel before it ends if it isn't worth it",
+        "Free delivery on eligible items"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Who qualifies",
+      "html": "<p>Amazon says qualifying government assistance recipients and income-verified customers can join [[prime-eligible]]. The list of programs includes Medicaid, SNAP EBT, SSI and WIC [[prime-programs]]. You keep it by re-verifying once a year [[prime-reverify]].</p>"
+    },
+    {
+      "h": "Is Prime worth it for a grandparent?",
+      "html": "<p>It can be, if they order things often. Free delivery means no trips for heavy things like water, pet food or paper towels. Prime also includes video, music and photo storage, which is handy for family pictures.</p><p>If they only order a few times a year, skip it. A trial is a good way to find out.</p>"
+    },
+    {
+      "h": "Help them sign up safely",
+      "html": "<p>Sit with them and sign up on the real Amazon site, not from a text or email link. Be wary of any text or email that asks for card or benefit numbers, and go to Amazon directly instead. Write down the date a trial ends, so there are no surprise charges.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "How much is Prime Access?",
+      "a": "Prime Access is $6.99 a month for all of Prime's benefits [[prime-access-price]]."
+    },
+    {
+      "q": "Does Medicaid qualify you for discounted Prime?",
+      "a": "Yes, Medicaid is on Amazon's list of qualifying programs, along with SNAP EBT, SSI and others [[prime-programs]]."
+    },
+    {
+      "q": "Do you have to re-verify Prime Access?",
+      "a": "Yes. Amazon asks Prime Access members to re-verify their eligibility every 12 months [[prime-reverify]]."
+    }
+  ],
+  "sources": [
+    {
+      "id": "prime-access-price",
+      "title": "Everything you need to know about Prime Access",
+      "publisher": "Amazon (About Amazon)",
+      "url": "https://aboutamazon.com/news/retail/amazon-prime-access-discounted-membership",
+      "quote": "Prime Access members enjoy all of Prime membership’s benefits for just $6.99 per month.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "prime-eligible",
+      "title": "Everything you need to know about Prime Access",
+      "publisher": "Amazon (About Amazon)",
+      "url": "https://aboutamazon.com/news/retail/amazon-prime-access-discounted-membership",
+      "quote": "Qualifying government assistance recipients and income-verified customers are eligible to join.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "prime-programs",
+      "title": "Everything you need to know about Prime Access",
+      "publisher": "Amazon (About Amazon)",
+      "url": "https://aboutamazon.com/news/retail/amazon-prime-access-discounted-membership",
+      "quote": "Supplemental Security Income (SSI)",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "prime-reverify",
+      "title": "Everything you need to know about Prime Access",
+      "publisher": "Amazon (About Amazon)",
+      "url": "https://aboutamazon.com/news/retail/amazon-prime-access-discounted-membership",
+      "quote": "To keep your Prime Access membership, you must reverify your eligibility every 12 months.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    }
+  ],
+  "published": "",
+  "updated": "2026-12-13",
+  "status": "published",
+  "order": 14,
+  "qa": {
+    "date": "2026-12-13",
+    "warnings": 4
+  }
+}

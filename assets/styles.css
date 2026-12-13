@@ -6,7 +6,7 @@
   --cream-2: #d9ded8;
   --gold: #D9A441;
   --ink: #24302a;
-  --muted: #55635b;
+  --muted: #45524a;
   --white: #FFFFFF;
   --radius: 14px;
   --max: 1120px;
@@ -344,3 +344,118 @@ h1.center { margin-bottom: 36px; }
 @media (max-width: 560px) { .pgrid { grid-template-columns: 1fr; } }
 .guide-card.has-photo .pcard-media { margin: -30px -26px 20px; border-radius: 0; }
 .guide-card.has-photo:hover .pcard-media img { transform: scale(1.04); }
+
+/* ===== Shipping & FAQ page ===== */
+.help-hero { background: var(--cream); padding: 56px 0 48px; }
+.help-hero h1 { margin-bottom: 10px; }
+.help-hero .lead { max-width: 640px; margin-bottom: 22px; }
+.help-facts-wrap { padding: 36px 0 24px; }
+.help-facts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+.help-facts li { background: var(--cream); border-radius: 22px; padding: 22px 22px 24px; display: flex; flex-direction: column; gap: 4px; }
+.help-facts strong { font-size: 1.15rem; }
+.help-facts span:not(.hf-icon) { color: var(--muted); }
+.hf-icon { width: 48px; height: 48px; border-radius: 50%; background: var(--white); display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 8px; }
+.help-layout { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: start; padding-bottom: 64px; }
+.help-toc { position: sticky; top: 24px; display: flex; flex-direction: column; gap: 4px; }
+.help-toc a { color: var(--ink); text-decoration: none; font-weight: 700; padding: 10px 14px; border-radius: 10px; }
+.help-toc a:hover { background: var(--cream); color: var(--green); }
+.help-main { max-width: 760px; }
+.help-main h2 { font-size: 1.7rem; margin: 36px 0 14px; scroll-margin-top: 20px; }
+.help-main h2:first-child { margin-top: 0; }
+.help-main details { border: 0; background: var(--cream); border-radius: 16px; }
+.help-main details[open] { background: #efeae0; }
+.help-contact { margin-top: 44px; background: var(--green); color: var(--cream); border-radius: 24px; padding: 32px; }
+.help-contact h2 { color: var(--cream); margin: 0 0 8px; }
+.help-contact p { color: var(--cream); margin-bottom: 18px; }
+.help-policy { margin-top: 22px; font-size: .95rem; color: var(--muted); }
+@media (max-width: 900px) { .help-facts { grid-template-columns: repeat(2, 1fr); } .help-layout { grid-template-columns: 1fr; gap: 20px; } .help-toc { position: static; flex-direction: row; flex-wrap: wrap; } }
+@media (max-width: 520px) { .help-facts { grid-template-columns: 1fr; } }
+.pgrid-4 { grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.pgrid-4 .pcard-body h3 { font-size: 1.2rem; }
+@media (max-width: 1080px) { .pgrid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .pgrid-4 { grid-template-columns: 1fr; } }
+/* Anything marked hidden stays hidden, even if its class sets display (e.g. the Meowl buy box before launch). */
+[hidden] { display: none !important; }
+/* "Photo coming soon" boxes: soft solid color, matching the product grid. */
+.soon-box { background: #efe9de; }
+
+/* ===== Easy-reading pass (for older eyes) =====
+   Bigger base text, no tiny labels, stronger contrast, bigger tap targets. */
+html { font-size: 118.75%; }               /* 19px base (was 18px) */
+body { line-height: 1.65; }
+p, li, td, th, summary { max-width: 72ch; }
+.eyebrow, .pick-label { font-size: 0.9rem; letter-spacing: 0.06em; }   /* about 17px, was 15px */
+.band-green .eyebrow { color: #F6E2B3; }    /* light gold: readable on green (was too faint) */
+.trust ul { font-size: 1rem; }
+.nav a { font-size: 1.05rem; padding: 12px 12px; min-height: 48px; display: inline-flex; align-items: center; }
+.tag, .pcard-tag, .tile-badge { font-size: 0.9rem; }
+.form-note, .help-policy, .disclosure { font-size: 0.95rem; }
+.cite { font-size: 0.85em; padding: 0 2px; }
+.pcard-body p, .tile-body p:not(.eyebrow) { font-size: 1.02rem; }
+.pcard-btn { padding: 14px 24px; font-size: 1.1rem; }
+.pcard-price { font-size: 1.6rem; }
+summary { padding: 20px 0; }
+input, select, textarea { font-size: 1.05rem !important; min-height: 52px; }
+input[type="radio"], input[type="checkbox"] { min-height: 0; width: 22px; height: 22px; }
+/* Links inside text are always underlined so they're easy to spot. */
+.prose a:not(.btn), .help-main a:not(.btn), main p a:not(.btn), main li a:not(.btn) { text-decoration: underline; text-decoration-thickness: 2px; }
+/* A clear, thick focus ring for keyboard users. */
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 600px) { html { font-size: 112.5%; } }   /* 18px on phones so lines don't get too short */
+
+/* ===== "Your gift is on its way" printable card ===== */
+.gw-intro { padding: 48px 0 36px; }
+.gw-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; padding: 40px 0 56px; }
+.gw-form { display: flex; flex-direction: column; gap: 8px; }
+.gw-form label { font-weight: 700; margin-top: 10px; }
+.gw-form input, .gw-form select, .gw-form textarea { border: 2px solid var(--cream-2); border-radius: 12px; padding: 12px 14px; font-family: inherit; background: #fff; }
+.gw-form .btn { margin-top: 18px; }
+.gw-card { background: #fff; border: 2px solid var(--cream-2); border-radius: 22px; padding: 28px; text-align: center; box-shadow: 0 10px 30px rgba(36,48,42,.08); }
+.gw-kicker { font-family: "Gloock", Georgia, serif; font-size: 1.6rem; color: #a8322d; margin: 0 0 14px; max-width: none; }
+.gw-photo { border-radius: 16px; overflow: hidden; aspect-ratio: 1/1; max-width: 340px; margin: 0 auto 16px; }
+.gw-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gw-title { font-size: 1.6rem; margin: 0 0 10px; }
+.gw-msg { margin: 0 auto 10px; max-width: 34ch; }
+.gw-from { font-weight: 700; margin: 0 auto 10px; max-width: none; }
+.gw-brand { font-size: .9rem; color: var(--muted); margin: 14px auto 0; max-width: none; }
+@media (max-width: 900px) { .gw-layout { grid-template-columns: 1fr; } }
+@media print {
+  body:has(.gw-card) .site-header, body:has(.gw-card) .trust, body:has(.gw-card) .site-footer, .gw-intro, .gw-form, .gw-preview-wrap > .eyebrow, body:has(.gw-card) main > section:not(:has(.gw-card)), body:has(.gw-card) .vb-open, .skip { display: none !important; }
+  body:has(.gw-card) { background: #fff; padding: 0 !important; }
+  .gw-layout { display: block; padding: 0; }
+  .gw-card { border: 0; box-shadow: none; padding: 0.3in; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .gw-photo { max-width: 4.2in; }
+}
+
+
+/* ===== Large-print printables ===== */
+.pr-intro { padding: 48px 0 36px; }
+.pr-tabs { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.pr-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 32px 0 20px; }
+.pr-controls label { font-weight: 700; }
+.pr-controls select, .pr-controls input { border: 2px solid var(--cream-2); border-radius: 12px; padding: 10px 14px; font-family: inherit; background: #fff; }
+.pr-sheet { background: #fff; border: 2px solid var(--cream-2); border-radius: 18px; padding: 28px; margin-bottom: 56px; }
+.pr-h { font-size: 2rem; margin: 0 0 16px; text-align: center; }
+.pr-sub { font-size: 1.2rem; text-align: center; margin: 16px auto; }
+.pr-foot { font-size: .95rem; color: var(--muted); text-align: center; margin: 18px auto 0; }
+.ws-grid { border-collapse: collapse; margin: 0 auto; }
+.ws-grid td { width: 2.6rem; height: 2.6rem; text-align: center; font: 700 1.7rem/1 "Atkinson Hyperlegible", sans-serif; color: #111; }
+.ws-words { list-style: none; padding: 0; margin: 8px auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px 18px; max-width: 760px; font: 700 1.35rem "Atkinson Hyperlegible", sans-serif; text-align: center; }
+.cal-grid, .med-grid { width: 100%; border-collapse: collapse; }
+.cal-grid th { font-size: 1.2rem; padding: 8px; }
+.cal-grid td { border: 2px solid #222; height: 5.5rem; vertical-align: top; padding: 6px 8px; width: 14.28%; }
+.cal-grid td span { font: 700 1.6rem "Atkinson Hyperlegible", sans-serif; }
+.med-grid th, .med-grid td { border: 2px solid #222; padding: 10px; font-size: 1.2rem; height: 3.4rem; }
+.pr-more { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+@media (max-width: 800px) { .pr-more { grid-template-columns: 1fr; } .ws-grid td { width: 1.7rem; height: 1.7rem; font-size: 1.1rem; } }
+@media print {
+  body:has(.pr-sheet) .site-header, body:has(.pr-sheet) .trust, body:has(.pr-sheet) .site-footer, body:has(.pr-sheet) .pr-intro, body:has(.pr-sheet) .pr-controls, body:has(.pr-sheet) main > section.bg-cream, body:has(.pr-sheet) [data-panel][hidden], body:has(.pr-sheet) .vb-open, body:has(.pr-sheet) .pr-panel > :not(.pr-sheet) { display: none !important; }
+  body:has(.pr-sheet) { background: #fff; padding: 0 !important; }
+  .pr-sheet { border: 0; padding: 0; margin: 0; }
+  .ws-grid td { width: 0.6in; height: 0.6in; font-size: 26pt; }
+}
+
+/* ===== Occasion gift pages ===== */
+.occ-links { font-size: 1.15rem; line-height: 1.9; padding-left: 1.2em; }
+.occ-links a { display: inline-block; padding: 6px 0; color: var(--green, #466653); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+.band-green .form-note { color: #E8F0EA; }

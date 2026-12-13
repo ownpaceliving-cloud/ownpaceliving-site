@@ -53,8 +53,8 @@ FOOT = """</main>
         <p>Everyday helpers, heartfelt gifts and honest guides for grandparents and the families who love them.</p>
         <p>Questions? Email <a href="mailto:ownpaceliving@gmail.com">ownpaceliving@gmail.com</a>. A real person replies within one business day.</p>
       </div>
-      <div><h3>Shop &amp; learn</h3><ul><li><a href="/guides/">Buying Guides</a></li><li><a href="/reacher.html">Reacher &amp; Grabber</a></li><li><a href="/medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="/send-a-smile.html">Send a free card</a></li><li><a href="/about.html">About Us</a></li></ul></div>
-      <div><h3>Help</h3><ul><li><a href="/help.html">Help &amp; Returns</a></li><li><a href="/help.html#shipping">Shipping</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/disclosure.html">Affiliate Disclosure</a></li></ul></div>
+      <div><h3>Shop &amp; learn</h3><ul><li><a href="/guides/">Buying Guides</a></li><li><a href="/reacher.html">Reacher &amp; Grabber</a></li><li><a href="/medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="/send-a-smile.html">Send a free card</a></li><li><a href="/printables.html">Free large-print printables</a></li><li><a href="/about.html">About Us</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="/help.html">Shipping &amp; FAQ</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/disclosure.html">Affiliate Disclosure</a></li></ul></div>
     </div>
     <p class="disclosure">Own Pace Living may earn a commission when you buy through some links on this site, at no extra cost to you. Our guides are general information, not medical advice; talk with a doctor or occupational therapist about health and safety needs. &copy; <span id="yr">2026</span> Own Pace Living.</p>
   </div>
@@ -82,6 +82,8 @@ def cite(text, g):
 def product(p, g):
     if p.get("own"):
         btn = f'<a class="btn btn-primary" href="{p["own"]}">{p.get("cta","See ours")}</a>'
+    elif p.get("url"):  # a direct affiliate link (e.g. an Amazon free-trial page); data-amz adds our tag
+        btn = f'<a class="btn btn-primary" data-amz href="{p["url"]}" rel="sponsored nofollow noopener" target="_blank">{p.get("cta","See it on Amazon")}</a>'
     elif p.get("quiz"):
         btn = '<a class="btn btn-primary" href="/medical-alert-quiz.html">Take the 1-minute quiz</a>'
     else:
@@ -153,10 +155,10 @@ idx += "</div></div></section>\n" + FOOT
 open(os.path.join(ROOT,"guides","index.html"),"w").write(idx)
 
 # sitemap
-pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
+pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/memorial-photo-blanket.html","/photo-mug.html","/photo-ornament.html","/gift-on-the-way.html","/printables.html","/gifts.html"]+[f"/gifts-{s}.html" for s in ["mothers-day","fathers-day","grandparents-day","valentines-day","birthday","anniversary","sympathy"]]+["/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in pages) + "</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\nDisallow: /riff/\n\nSitemap: {SITE}/sitemap.xml\n")
-llms = "# Own Pace Living\n\n> Everyday helpers, photo gifts and plain-English buying guides for older adults and their families. Written for older adults and their adult children. General information, not medical advice.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n"
+llms = f"# Own Pace Living\n\n> Everyday helpers, photo gifts and plain-English buying guides for older adults and their families. Written for older adults and their adult children. General information, not medical advice.\n\n## Products\n\n- [Family photo blanket]({SITE}/photo-blanket.html): A family photo on a soft throw (50x60 $89, 60x80 $109, free US shipping). See a real preview before you buy. Family packs ship to each household.\n- [Memorial photo blanket]({SITE}/memorial-photo-blanket.html): A favorite photo of someone you miss, printed on a soft throw, with the same sizes and family packs.\n- [Photo mug]({SITE}/photo-mug.html), [photo ornament]({SITE}/photo-ornament.html) and [photo sweatshirt]({SITE}/christmas-sweaters.html): made to order with a real preview first.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n- [Free large-print printables]({SITE}/printables.html): Word searches, a 2027 calendar and a medicine chart in big, easy-to-read print.\n"
 open(os.path.join(ROOT,"llms.txt"),"w").write(llms)
 print("built", len(GUIDES))

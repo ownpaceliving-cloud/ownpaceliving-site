@@ -1,0 +1,166 @@
+{
+  "slug": "kitchen-tools-for-arthritis-hands",
+  "crumb": "Kitchen",
+  "title": "Kitchen Tools for Arthritis in the Hands: What Actually Helps | Own Pace Living",
+  "h1": "Kitchen tools for arthritis in the hands",
+  "desc": "Jar openers, an electric can opener and fat-handled utensils take the strain off sore hands. What to look for in each, in plain English.",
+  "answer": "Start with the jobs that hurt most. For jars, a jar opener with a big cushioned grip, or one mounted under a cabinet, does the twisting for you. For cans, an electric can opener saves your fingers. Then swap in peelers, spatulas and spoons with fat handles. Small changes like these make cooking feel easier again.",
+  "picks": [
+    {
+      "name": "Cushioned or under-cabinet jar opener",
+      "badge": "Start here",
+      "q": "under cabinet jar opener arthritis",
+      "why": "Jar openers with larger, cushioned grips ease the stress on hand joints [[mayo-jar]]. Mayo Clinic also lists a mounted jar opener as an option [[mayo-mount]].",
+      "look": [
+        "Big, soft grip",
+        "Fits small and large lids",
+        "Mounts with screws or strong tape"
+      ]
+    },
+    {
+      "name": "Electric can opener",
+      "q": "electric can opener easy one touch",
+      "why": "An electric can opener avoids the finger strain of turning a hand-held one [[mayo-can]].",
+      "look": [
+        "One-touch lever",
+        "Opens tall and short cans",
+        "Smooth-edge cut"
+      ]
+    },
+    {
+      "name": "Fat-handled utensils",
+      "q": "built up handle utensils arthritis",
+      "why": "Peelers, spatulas and serving spoons with bigger handles can ease the pressure on your joints [[mayo-handles]].",
+      "look": [
+        "Soft, wide handles",
+        "Light weight",
+        "Dishwasher safe"
+      ]
+    },
+    {
+      "name": "Rocker knife",
+      "q": "rocker knife for arthritis",
+      "why": "NCOA lists rocker knives among tools for cutting [[ncoa-rocker]]. You press down and rock the blade instead of sawing back and forth.",
+      "look": [
+        "Comfortable top handle",
+        "Curved blade",
+        "Blade guard for the drawer"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Use your bigger joints",
+      "html": "<p>Large joints are stronger than small ones [[mayo-large]]. Carry a pan with two hands, push a drawer shut with your hip, and lift with your palms instead of your fingers.</p>"
+    },
+    {
+      "h": "Make the pans lighter",
+      "html": "<p>Heavy cast iron is hard on sore hands. Lighter pans with two handles are easier to lift and pour.</p>"
+    },
+    {
+      "h": "A gift that gets used",
+      "html": "<p>A jar opener and an electric can opener make a small, useful gift. Set them up before you hand them over, so they're ready to go.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the easiest jar opener for arthritis?",
+      "a": "A jar opener with a big cushioned grip, or one mounted under a cabinet, takes most of the twisting off your hands [[mayo-jar]]."
+    },
+    {
+      "q": "Do built-up handles help?",
+      "a": "Yes. Building up a handle eases the pressure on hand joints [[mayo-built]]. Look for peelers, spatulas and spoons that come with fat, soft handles."
+    },
+    {
+      "q": "Is an electric can opener worth it?",
+      "a": "If turning a hand-held opener hurts, yes. An electric one avoids that finger strain [[mayo-can]]."
+    }
+  ],
+  "sources": [
+    {
+      "id": "mayo-jar",
+      "title": "Joint protection for people with hand arthritis",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/joint-protection/art-20546794",
+      "quote": "Jar openers with larger, cushioned grips ease the stress on your hand joints.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "mayo-mount",
+      "title": "Joint protection for people with hand arthritis",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/joint-protection/art-20546794",
+      "quote": "Installing a mounted jar opener is another option.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "mayo-can",
+      "title": "Joint protection for people with hand arthritis",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/joint-protection/art-20546794",
+      "quote": "For cans, use an electric can opener to avoid the finger strain of turning a hand-held model.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "mayo-handles",
+      "title": "Joint protection for people with hand arthritis",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/joint-protection/art-20546794",
+      "quote": "Vegetable peelers, spatulas and serving spoons with bigger handles can ease the pressure on your joints.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "mayo-built",
+      "title": "Joint protection for people with hand arthritis",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/joint-protection/art-20546794",
+      "quote": "Building up the handle eases the pressure on the hand joints.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "mayo-large",
+      "title": "Joint protection for people with hand arthritis",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/arthritis/in-depth/joint-protection/art-20546794",
+      "quote": "Large joints are stronger than small ones.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "ncoa-rocker",
+      "title": "Get Cooking! Top Tips for Older Adults Managing Arthritis Hand Pain",
+      "publisher": "National Council on Aging",
+      "url": "https://www.ncoa.org/article/get-cooking-top-tips-for-older-adults-managing-arthritis-hand-pain",
+      "quote": "Rocker knives",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    }
+  ],
+  "published": "",
+  "updated": "2026-12-13",
+  "status": "published",
+  "order": 15,
+  "qa": {
+    "date": "2026-12-13",
+    "warnings": 7
+  }
+}
