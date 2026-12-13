@@ -420,10 +420,37 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .gw-brand { font-size: .9rem; color: var(--muted); margin: 14px auto 0; max-width: none; }
 @media (max-width: 900px) { .gw-layout { grid-template-columns: 1fr; } }
 @media print {
-  .site-header, .trust, .site-footer, .gw-intro, .gw-form, .gw-preview-wrap > .eyebrow, main > section:not(:has(.gw-card)), .vb-open, .skip { display: none !important; }
-  body { background: #fff; padding: 0 !important; }
+  body:has(.gw-card) .site-header, body:has(.gw-card) .trust, body:has(.gw-card) .site-footer, .gw-intro, .gw-form, .gw-preview-wrap > .eyebrow, body:has(.gw-card) main > section:not(:has(.gw-card)), body:has(.gw-card) .vb-open, .skip { display: none !important; }
+  body:has(.gw-card) { background: #fff; padding: 0 !important; }
   .gw-layout { display: block; padding: 0; }
   .gw-card { border: 0; box-shadow: none; padding: 0.3in; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .gw-photo { max-width: 4.2in; }
 }
 
+
+/* ===== Large-print printables ===== */
+.pr-intro { padding: 48px 0 36px; }
+.pr-tabs { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+.pr-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 32px 0 20px; }
+.pr-controls label { font-weight: 700; }
+.pr-controls select, .pr-controls input { border: 2px solid var(--cream-2); border-radius: 12px; padding: 10px 14px; font-family: inherit; background: #fff; }
+.pr-sheet { background: #fff; border: 2px solid var(--cream-2); border-radius: 18px; padding: 28px; margin-bottom: 56px; }
+.pr-h { font-size: 2rem; margin: 0 0 16px; text-align: center; }
+.pr-sub { font-size: 1.2rem; text-align: center; margin: 16px auto; }
+.pr-foot { font-size: .95rem; color: var(--muted); text-align: center; margin: 18px auto 0; }
+.ws-grid { border-collapse: collapse; margin: 0 auto; }
+.ws-grid td { width: 2.6rem; height: 2.6rem; text-align: center; font: 700 1.7rem/1 "Atkinson Hyperlegible", sans-serif; color: #111; }
+.ws-words { list-style: none; padding: 0; margin: 8px auto 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 6px 18px; max-width: 760px; font: 700 1.35rem "Atkinson Hyperlegible", sans-serif; text-align: center; }
+.cal-grid, .med-grid { width: 100%; border-collapse: collapse; }
+.cal-grid th { font-size: 1.2rem; padding: 8px; }
+.cal-grid td { border: 2px solid #222; height: 5.5rem; vertical-align: top; padding: 6px 8px; width: 14.28%; }
+.cal-grid td span { font: 700 1.6rem "Atkinson Hyperlegible", sans-serif; }
+.med-grid th, .med-grid td { border: 2px solid #222; padding: 10px; font-size: 1.2rem; height: 3.4rem; }
+.pr-more { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; }
+@media (max-width: 800px) { .pr-more { grid-template-columns: 1fr; } .ws-grid td { width: 1.7rem; height: 1.7rem; font-size: 1.1rem; } }
+@media print {
+  body:has(.pr-sheet) .site-header, body:has(.pr-sheet) .trust, body:has(.pr-sheet) .site-footer, body:has(.pr-sheet) .pr-intro, body:has(.pr-sheet) .pr-controls, body:has(.pr-sheet) main > section.bg-cream, body:has(.pr-sheet) [data-panel][hidden], body:has(.pr-sheet) .vb-open, body:has(.pr-sheet) .pr-panel > :not(.pr-sheet) { display: none !important; }
+  body:has(.pr-sheet) { background: #fff; padding: 0 !important; }
+  .pr-sheet { border: 0; padding: 0; margin: 0; }
+  .ws-grid td { width: 0.6in; height: 0.6in; font-size: 26pt; }
+}
