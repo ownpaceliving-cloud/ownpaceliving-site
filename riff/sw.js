@@ -1,0 +1,10 @@
+// Riff recorder: tiny offline cache so the page opens with no signal (e.g. in the car).
+var CACHE = "riff-v2";
+var FILES = ["./", "index.html", "app.js", "manifest.json", "icon-192.png", "icon-512.png", "lame.min.js"];
+self.addEventListener("install", function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); })); self.skipWaiting(); });
+self.addEventListener("activate", function (e) { e.waitUntil(caches.keys().then(function (ks) { return Promise.all(ks.filter(function (k) { return k !== CACHE; }).map(function (k) { return caches.delete(k); })); })); self.clients.claim(); });
+self.addEventListener("fetch", function (e) {
+  if (e.request.method !== "GET") return;
+  // network first, cache as fallback, so updates show up right away when online
+  e.respondWith(fetch(e.request).then(function (r) { var copy = r.clone(); caches.open(CACHE).then(function (c) { c.put(e.request, copy); }); return r; }).catch(function () { return caches.match(e.request); }));
+});
