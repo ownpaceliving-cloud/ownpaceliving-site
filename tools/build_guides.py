@@ -156,7 +156,7 @@ open(os.path.join(ROOT,"guides","index.html"),"w").write(idx)
 pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in pages) + "</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
-open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\n\nSitemap: {SITE}/sitemap.xml\n")
+open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\nDisallow: /riff/\n\nSitemap: {SITE}/sitemap.xml\n")
 llms = "# Own Pace Living\n\n> Everyday helpers, photo gifts and plain-English buying guides for older adults and their families. Written for older adults and their adult children. General information, not medical advice.\n\n## Buying guides\n\n" + "".join(f"- [{g['h1']}]({SITE}/guides/{g['slug']}.html): {CITE.sub('', g['answer'])}\n" for g in GUIDES) + f"\n## Tools\n\n- [Medical alert quiz]({SITE}/medical-alert-quiz.html): 5 questions that point to the right type of medical alert system.\n- [32-inch foldable reacher 2-pack]({SITE}/reacher.html): Own Pace Living's own reacher grabber.\n"
 open(os.path.join(ROOT,"llms.txt"),"w").write(llms)
 print("built", len(GUIDES))
