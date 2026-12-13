@@ -60,7 +60,7 @@ function sweatVariants_() {
 var PRODUCTS = {
   "blanket-50x60": { name: "Family Photo Blanket, 50 x 60 in", price: 8900, printfulProduct: 395, variant: 10986, customerPhoto: true },
   "blanket-60x80": { name: "Family Photo Blanket, 60 x 80 in", price: 10900, printfulProduct: 395, variant: 13222, customerPhoto: true },
-  "sweatshirt":    { name: "Family Photo Christmas Sweatshirt", price: 4495, printfulProduct: 145, variants: sweatVariants_(), customerPhoto: true },
+  "sweatshirt":    { name: "Family Photo Christmas Sweatshirt", price: 4495, printfulProduct: 145, variants: sweatVariants_(), customerPhoto: true, placement: "front" },
   "mug-11":        { name: "Photo Mug, 11 oz", price: 2495, printfulProduct: 19, variant: 1320, customerPhoto: true },
   "mug-15":        { name: "Photo Mug, 15 oz", price: 2995, printfulProduct: 19, variant: 4830, customerPhoto: true },
   "ornament":      { name: "Photo Ornament (ceramic)", price: 1995, printfulProduct: 881,
@@ -133,10 +133,10 @@ function savePhoto_(dataUrl) {
 }
 
 // Fill the whole print area with the image (cover), centered.
-function position_(productId, variantId, imgW, imgH) {
+function position_(productId, variantId, imgW, imgH, placement) {
   var pf = pf_("get", "/mockup-generator/printfiles/" + productId);
   var vp = (pf.variant_printfiles || []).filter(function (v) { return v.variant_id === variantId; })[0];
-  var printfileId = vp && vp.placements && vp.placements["default"];
+  var printfileId = vp && vp.placements && vp.placements[placement || "default"];
   var printfile = (pf.printfiles || []).filter(function (p) { return p.printfile_id === printfileId; })[0] || pf.printfiles[0];
   var W = printfile.width, H = printfile.height;
   var scale = Math.max(W / imgW, H / imgH);
@@ -150,8 +150,8 @@ function createMockup_(body) {
   var variant = variantFor_(p, body.option);
   if (!variant) return { ok: false, error: "Please pick a color, size or shape." };
   var imageUrl = p.customerPhoto ? savePhoto_(body.image) : prop_("MEOWL_IMAGE_URL");
-  var file = { placement: "default", image_url: imageUrl };
-  if (body.width && body.height) file.position = position_(p.printfulProduct, variant, body.width, body.height);
+  var file = { placement: p.placement || "default", image_url: imageUrl };
+  if (body.width && body.height) file.position = position_(p.printfulProduct, variant, body.width, body.height, p.placement);
   var task = pf_("post", "/mockup-generator/create-task/" + p.printfulProduct,
     { variant_ids: [variant], format: "jpg", files: [file] });
   return { ok: true, taskKey: task.task_key, imageUrl: imageUrl };
@@ -245,7 +245,7 @@ function createPrintfulOrder_(s) {
       address1: a.line1, address2: a.line2 || "", city: a.city,
       state_code: a.state, zip: a.postal_code, country_code: a.country || "US"
     },
-    items: [{ variant_id: variantFor_(p, s.metadata.option), quantity: (p.units || 1) * (parseInt(s.metadata.quantity, 10) || 1), files: [{ url: s.metadata.image_url }] }]
+    items: [{ variant_id: variantFor_(p, s.metadata.option), quantity: (p.units || 1) * (parseInt(s.metadata.quantity, 10) || 1), files: [{ type: p.placement || "default", url: s.metadata.image_url }] }]
   });
   return order.id;
 }
