@@ -1,0 +1,805 @@
+{
+ "updated": "2026-12-13T00:03Z",
+ "topics": [
+  {
+   "headline": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
+   "date": "Sat, 12 Dec 2026 17:33:45 -0500",
+   "ask": "Good rule or overreach? Make the case like you're arguing with a friend.",
+   "spoken": "From NPR: Why AOC's Senate bid didn't come as a surprise to those who were watching. Good rule or overreach? Make the case like you're arguing with a friend.",
+   "hot": true
+  },
+  {
+   "headline": "Will this law lower your electricity bill?",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+   "date": "Fri, 11 Dec 2026 07:00:00 -0500",
+   "ask": "Good rule or overreach? Make the case like you're arguing with a friend.",
+   "spoken": "From NPR Business: Will this law lower your electricity bill?. Good rule or overreach? Make the case like you're arguing with a friend.",
+   "hot": true
+  },
+  {
+   "headline": "Researchers derailed AI cyberattacks with video games",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+   "date": "2026-12-12T14:13:34-05:00",
+   "ask": "Is this a smart use of AI or a line crossed? Defend your answer.",
+   "spoken": "From The Verge: Researchers derailed AI cyberattacks with video games. Is this a smart use of AI or a line crossed? Defend your answer.",
+   "hot": true
+  },
+  {
+   "headline": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
+   "date": "Thu, 10 Dec 2026 18:03:20 -0500",
+   "ask": "Fair price, or a cash grab? Where's your line, and why?",
+   "spoken": "From NPR Health: The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat. Fair price, or a cash grab? Where's your line, and why?",
+   "hot": true
+  },
+  {
+   "headline": "Arrest made over Strictly Come Dancing lewd noises",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 16:45:54 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Arrest made over Strictly Come Dancing lewd noises. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/esa-calls-on-us-government-to-extend-proposed-tax-incentive-bill-for-film-and-tv-production-to-games-industry",
+   "date": "Fri, 11 Dec 2026 10:42:10 +0000",
+   "ask": "Who does this actually hurt or help, and what would you do about it?",
+   "spoken": "From GamesIndustry.biz: ESA calls on US government to extend proposed tax incentive bill for film and TV production to games industry. Who does this actually hurt or help, and what would you do about it?",
+   "hot": true
+  },
+  {
+   "headline": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+   "date": "Sat, 12 Dec 2026 05:00:00 -0500",
+   "ask": "Is this a smart use of AI or a line crossed? Defend your answer.",
+   "spoken": "From NPR: When people with eating disorders turn to AI chatbots, 'sick choices' can happen. Is this a smart use of AI or a line crossed? Defend your answer.",
+   "hot": true
+  },
+  {
+   "headline": "A federal THC ban is a buzzkill for customers and businesses",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "date": "Fri, 11 Dec 2026 05:00:00 -0500",
+   "ask": "Good rule or overreach? Make the case like you're arguing with a friend.",
+   "spoken": "From NPR Business: A federal THC ban is a buzzkill for customers and businesses. Good rule or overreach? Make the case like you're arguing with a friend.",
+   "hot": true
+  },
+  {
+   "headline": "Why the SpaceX-Tesla merger fell apart",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+   "date": "2026-12-12T09:24:50-05:00",
+   "ask": "Good for regular people, or just more power for a few big companies?",
+   "spoken": "From The Verge: Why the SpaceX-Tesla merger fell apart. Good for regular people, or just more power for a few big companies?",
+   "hot": true
+  },
+  {
+   "headline": "This California city already had a soda tax. Voters just agreed to double it",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
+   "date": "Thu, 10 Dec 2026 05:00:00 -0500",
+   "ask": "Who does this actually hurt or help, and what would you do about it?",
+   "spoken": "From NPR Health: This California city already had a soda tax. Voters just agreed to double it. Who does this actually hurt or help, and what would you do about it?",
+   "hot": true
+  },
+  {
+   "headline": "Gotye sues Doechii over sample from Somebody That I Used To Know",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 07:42:08 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Gotye sues Doechii over sample from Somebody That I Used To Know. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\"",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/playstation-using-ai-tools-in-development-workflow-to-improve-efficiency-not-as-a-tool-to-replace-people",
+   "date": "Thu, 10 Dec 2026 15:00:00 +0000",
+   "ask": "Is this a smart use of AI or a line crossed? Defend your answer.",
+   "spoken": "From GamesIndustry.biz: PlayStation using AI tools in development workflow to improve efficiency, \"not as a tool to replace people\". Is this a smart use of AI or a line crossed? Defend your answer.",
+   "hot": true
+  },
+  {
+   "headline": "How poetry can help you when you have a beauty emergency",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6070981/how-poetry-can-help-you-when-you-have-a-beauty-emergency",
+   "date": "Sat, 12 Dec 2026 17:35:43 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: How poetry can help you when you have a beauty emergency. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+   "date": "Sat, 12 Dec 2026 12:00:01 GMT",
+   "ask": "Fair price, or a cash grab? Where's your line, and why?",
+   "spoken": "From CNBC: 'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres. Fair price, or a cash grab? Where's your line, and why?",
+   "hot": true
+  },
+  {
+   "headline": "AI fan films have none of their low-budget predecessors’ human charm",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+   "date": "2026-12-11T17:14:33-05:00",
+   "ask": "Is this a smart use of AI or a line crossed? Defend your answer.",
+   "spoken": "From The Verge: AI fan films have none of their low-budget predecessors’ human charm. Is this a smart use of AI or a line crossed? Defend your answer.",
+   "hot": true
+  },
+  {
+   "headline": "Turn self doubt into love with a practice from Eat, Pray, Love's Elizabeth Gilbert",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+   "date": "Fri, 11 Dec 2026 05:00:00 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Health: Turn self doubt into love with a practice from Eat, Pray, Love's Elizabeth Gilbert. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Blind BBC News correspondent has surgery to remove both eyes",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/c6n4kn94j17wo?at_medium=RSS&at_campaign=rss",
+   "date": "Fri, 11 Dec 2026 21:21:32 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Blind BBC News correspondent has surgery to remove both eyes. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series",
+   "source": "Polygon",
+   "category": "games",
+   "link": "https://www.polygon.com/star-trek-for-all-mankind-on-apple-tv-streaming/",
+   "date": "Sat, 12 Dec 2026 21:28:17 GMT",
+   "ask": "Smart move or a mistake? Who wins and who loses here?",
+   "spoken": "From Polygon: Star Trek Is No Longer TV's Best Space Exploration Sci-Fi Thanks to Apple's 5-Part Series. Smart move or a mistake? Who wins and who loses here?",
+   "hot": true
+  },
+  {
+   "headline": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076837/geminids-meteor-shower-peaks",
+   "date": "Sat, 12 Dec 2026 15:20:28 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: One of the biggest meteor showers of the year peaks Sunday. Here's how to see it. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/11/nissan-us-manufacturing-investment.html",
+   "date": "Fri, 11 Dec 2026 09:00:01 GMT",
+   "ask": "Fair price, or a cash grab? Where's your line, and why?",
+   "spoken": "From CNBC: Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks. Fair price, or a cash grab? Where's your line, and why?",
+   "hot": true
+  },
+  {
+   "headline": "Google’s SynthID Detector is checking for C2PA metadata now",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+   "date": "2026-12-11T18:13:05-05:00",
+   "ask": "Smart move or a mistake? Who wins and who loses here?",
+   "spoken": "From The Verge: Google’s SynthID Detector is checking for C2PA metadata now. Smart move or a mistake? Who wins and who loses here?",
+   "hot": true
+  },
+  {
+   "headline": "What does CVS breakup say about the state of U.S. healthcare?",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+   "date": "Fri, 11 Dec 2026 04:41:41 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Health: What does CVS breakup say about the state of U.S. healthcare?. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/cqn4enddgg4wo?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 19:07:21 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: I'd rather sing Welsh anthem, says Katherine Jenkins after Fury v Joshua. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals",
+   "source": "Polygon",
+   "category": "games",
+   "link": "https://www.polygon.com/wishlister-dec-12/",
+   "date": "Sat, 12 Dec 2026 18:44:58 GMT",
+   "ask": "Smart move or a mistake? Who wins and who loses here?",
+   "spoken": "From Polygon: 6 Upcoming Steam Games To Wishlist From Game Awards Season Reveals. Smart move or a mistake? Who wins and who loses here?",
+   "hot": true
+  },
+  {
+   "headline": "Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076840/jacky-liang-death-rally",
+   "date": "Sat, 12 Dec 2026 13:21:24 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: Nationwide rallies honor Jacky Liang, Chinese chef killed in the New York subway. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
+   "date": "Thu, 10 Dec 2026 20:48:22 GMT",
+   "ask": "Whose side are you on here, and why?",
+   "spoken": "From CNBC: Skydance strikes exclusive partnership with James Cameron’s Lightstorm. Whose side are you on here, and why?",
+   "hot": true
+  },
+  {
+   "headline": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
+   "source": "Ars Technica",
+   "category": "tech",
+   "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
+   "date": "Fri, 11 Dec 2026 22:44:19 +0000",
+   "ask": "Fair price, or a cash grab? Where's your line, and why?",
+   "spoken": "From Ars Technica: As medical bills crush Americans, healthcare CEOs take home $4.3B: Report. Fair price, or a cash grab? Where's your line, and why?",
+   "hot": true
+  },
+  {
+   "headline": "Annual respiratory virus season is here",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
+   "date": "Fri, 11 Dec 2026 04:38:22 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Health: Annual respiratory virus season is here. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
+   "date": "Fri, 11 Dec 2026 00:00:39 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Justice: 'We made more music for GTA 6 than all our previous albums combined'. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Nintendo Always Gets Snubbed at the Game Awards",
+   "source": "Polygon",
+   "category": "games",
+   "link": "https://www.polygon.com/switchboard-game-awards-zelda-ocarina-of-time-art-direction/",
+   "date": "Sat, 12 Dec 2026 18:00:17 GMT",
+   "ask": "Smart move or a mistake? Who wins and who loses here?",
+   "spoken": "From Polygon: Nintendo Always Gets Snubbed at the Game Awards. Smart move or a mistake? Who wins and who loses here?",
+   "hot": true
+  },
+  {
+   "headline": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+   "date": "Sat, 12 Dec 2026 09:05:15 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "date": "Wed, 09 Dec 2026 23:24:09 GMT",
+   "ask": "Good rule or overreach? Make the case like you're arguing with a friend.",
+   "spoken": "From CNBC: House passes bill to ban Chinese vehicles in the U.S. through at least 2042. Good rule or overreach? Make the case like you're arguing with a friend.",
+   "hot": true
+  },
+  {
+   "headline": "Ars is looking to hire a senior AI reporter—apply if that's you!",
+   "source": "Ars Technica",
+   "category": "tech",
+   "link": "https://arstechnica.com/staff/2026/12/ars-is-looking-to-hire-a-senior-ai-reporter-apply-if-thats-you/",
+   "date": "Fri, 11 Dec 2026 21:44:27 +0000",
+   "ask": "Is this a smart use of AI or a line crossed? Defend your answer.",
+   "spoken": "From Ars Technica: Ars is looking to hire a senior AI reporter—apply if that's you!. Is this a smart use of AI or a line crossed? Defend your answer.",
+   "hot": true
+  },
+  {
+   "headline": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
+   "date": "Thu, 10 Dec 2026 17:00:00 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Health: 'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Eamonn Holmes death like losing a member of my family, says Hunniford",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/cmn0d778rdxro?at_medium=RSS&at_campaign=rss",
+   "date": "Fri, 11 Dec 2026 17:07:37 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Eamonn Holmes death like losing a member of my family, says Hunniford. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel",
+   "source": "Polygon",
+   "category": "games",
+   "link": "https://www.polygon.com/marvels-wolverine-playstation-ending-sequel-potential-liam-mcintyre/",
+   "date": "Sat, 12 Dec 2026 16:31:17 GMT",
+   "ask": "Is this what people want, or proof Hollywood and games are out of ideas?",
+   "spoken": "From Polygon: Wolverine’s Ending Was Filmed Multiple Ways, Leaving Narrative Room for a Sequel. Is this what people want, or proof Hollywood and games are out of ideas?",
+   "hot": true
+  },
+  {
+   "headline": "Perspective: Let the woman have her lobster salad!",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6067192/perspective-let-the-woman-have-her-lobster-salad",
+   "date": "Sat, 12 Dec 2026 08:00:00 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: Perspective: Let the woman have her lobster salad!. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "For nine days, millions of Americans have been locked out of their retirement accounts",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6076340/principal-retirement-accounts-outage",
+   "date": "Fri, 11 Dec 2026 17:58:14 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Business: For nine days, millions of Americans have been locked out of their retirement accounts. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Trump FCC repeal of TV ownership cap to take effect as court denies stay request",
+   "source": "Ars Technica",
+   "category": "tech",
+   "link": "https://arstechnica.com/tech-policy/2026/12/trump-fcc-repeal-of-tv-ownership-cap-to-take-effect-as-court-denies-stay-request/",
+   "date": "Fri, 11 Dec 2026 19:05:47 +0000",
+   "ask": "Good rule or overreach? Make the case like you're arguing with a friend.",
+   "spoken": "From Ars Technica: Trump FCC repeal of TV ownership cap to take effect as court denies stay request. Good rule or overreach? Make the case like you're arguing with a friend.",
+   "hot": true
+  },
+  {
+   "headline": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+   "date": "Thu, 10 Dec 2026 14:01:50 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Health: Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Don McLean, singer of American Pie, dies at 81",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+   "date": "Fri, 11 Dec 2026 01:06:31 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Don McLean, singer of American Pie, dies at 81. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development",
+   "source": "PC Gamer",
+   "category": "games",
+   "link": "https://www.pcgamer.com/games/the-witcher/cd-projekt-says-everything-you-experience-in-its-games-will-continue-to-be-created-by-people-though-it-is-working-on-ai-tools-for-development/",
+   "date": "Sat, 12 Dec 2026 20:41:42 +0000",
+   "ask": "Is this a smart use of AI or a line crossed? Defend your answer.",
+   "spoken": "From PC Gamer: CD Projekt says everything you experience in its games will continue to be 'created by people,' though it is working on AI tools for development. Is this a smart use of AI or a line crossed? Defend your answer.",
+   "hot": true
+  },
+  {
+   "headline": "Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6076374/milwaukee-mosque-shooting-was-a-targeted-attack-suspect-killed-at-scene-police-say",
+   "date": "Sat, 12 Dec 2026 07:40:44 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: Milwaukee mosque shooting was a targeted attack; suspect killed at scene, police say. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "How insurance quietly reshapes our homes",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6069535/how-insurance-quietly-reshapes-our-homes",
+   "date": "Fri, 11 Dec 2026 17:05:06 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Business: How insurance quietly reshapes our homes. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "I tested a bunch of Switch 2 screen protectors, and these are the best",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
+   "date": "2026-12-12T13:01:14-05:00",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From The Verge: I tested a bunch of Switch 2 screen protectors, and these are the best. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Study finds retraining the brain could help those with chronic pain",
+   "source": "NPR Health",
+   "category": "life",
+   "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
+   "date": "Wed, 09 Dec 2026 16:40:10 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Health: Study finds retraining the brain could help those with chronic pain. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/cwz0k2rrz3g3o?at_medium=RSS&at_campaign=rss",
+   "date": "Fri, 11 Dec 2026 09:37:02 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: GTA 6 sweeps 2026 Game Awards... and Lady Gaga makes a surprise appearance. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Grand Theft Auto: Vice City review (2003)",
+   "source": "PC Gamer",
+   "category": "games",
+   "link": "https://www.pcgamer.com/games/grand-theft-auto/grand-theft-auto-vice-city-review-2003/",
+   "date": "Sat, 12 Dec 2026 18:00:00 +0000",
+   "ask": "Do you trust that verdict? What are reviewers missing, if anything?",
+   "spoken": "From PC Gamer: Grand Theft Auto: Vice City review (2003). Do you trust that verdict? What are reviewers missing, if anything?",
+   "hot": true
+  },
+  {
+   "headline": "Data centers are eyesores. Better design could help more than just their looks",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/nx-s1-6068166/ai-data-center-design-architecture",
+   "date": "Sat, 12 Dec 2026 07:00:00 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: Data centers are eyesores. Better design could help more than just their looks. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Millions of Americans locked out of their retirement accounts",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6071905/millions-of-americans-locked-out-of-their-retirement-accounts",
+   "date": "Fri, 11 Dec 2026 16:56:06 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Business: Millions of Americans locked out of their retirement accounts. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "OpenAI’s new water and power numbers are missing the big picture",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+   "date": "2026-12-12T12:24:57-05:00",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From The Verge: OpenAI’s new water and power numbers are missing the big picture. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Spoken-word ode to M62 becomes first performance artwork to win Turner Prize",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/c65y1z0rmxdgo?at_medium=RSS&at_campaign=rss",
+   "date": "Thu, 10 Dec 2026 19:57:46 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Spoken-word ode to M62 becomes first performance artwork to win Turner Prize. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement",
+   "source": "PC Gamer",
+   "category": "games",
+   "link": "https://www.pcgamer.com/gaming-industry/house-house-pulls-untitled-goose-game-from-xbox-store-donates-revenue-to-bds-movement/",
+   "date": "Sat, 12 Dec 2026 17:17:19 +0000",
+   "ask": "Smart move or a mistake? Who wins and who loses here?",
+   "spoken": "From PC Gamer: House House pulls Untitled Goose Game from Xbox store, donates revenue to BDS movement. Smart move or a mistake? Who wins and who loses here?",
+   "hot": true
+  },
+  {
+   "headline": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+   "source": "NPR",
+   "category": "news",
+   "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+   "date": "Sat, 12 Dec 2026 05:00:00 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR: Women drivers love these autorickshaws. So does Prince William's Earthshot Prize. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Can Jensen Huang survive as Nvidia CEO?",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6070727/can-jensen-huang-survive-as-nvidia-ceo",
+   "date": "Fri, 11 Dec 2026 15:51:38 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Business: Can Jensen Huang survive as Nvidia CEO?. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Ledger tells Taproot users to move funds",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+   "date": "2026-12-12T12:20:14-05:00",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From The Verge: Ledger tells Taproot users to move funds. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Take That to be honoured by Brits 'in the city where it all started'",
+   "source": "BBC Entertainment",
+   "category": "culture",
+   "link": "https://www.bbc.co.uk/news/articles/c64gnywzrgd7o?at_medium=RSS&at_campaign=rss",
+   "date": "Fri, 11 Dec 2026 08:01:12 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC Entertainment: Take That to be honoured by Brits 'in the city where it all started'. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Women-Led Games platform launches grant program for women-led and majority-women studios",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/women-led-games-platform-launches-grant-program-for-women-led-and-majority-women-studios",
+   "date": "Fri, 11 Dec 2026 14:59:40 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From GamesIndustry.biz: Women-Led Games platform launches grant program for women-led and majority-women studios. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700",
+   "source": "BBC",
+   "category": "news",
+   "link": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 21:08:28 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC: Blast at Serbia explosives factory devastates town, killing 11 and injuring more than 1,700. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Can the lessons of 1929 help us avert another economic crisis?",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+   "date": "Fri, 11 Dec 2026 05:00:00 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Business: Can the lessons of 1929 help us avert another economic crisis?. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Boys Noize on his tech obsessions and investing in yourself",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire",
+   "date": "2026-12-09T16:16:41-05:00",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From The Verge: Boys Noize on his tech obsessions and investing in yourself. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "The Game Awards showcased an industry taking no risks | Opinion",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/the-game-awards-showcased-an-industry-taking-no-risks-opinion",
+   "date": "Fri, 11 Dec 2026 14:44:20 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From GamesIndustry.biz: The Game Awards showcased an industry taking no risks | Opinion. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast",
+   "source": "BBC",
+   "category": "news",
+   "link": "https://www.bbc.co.uk/news/videos/cwm2jg4xlpmmo?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 17:03:36 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC: 'Almost apocalyptic scenes': BBC reporter at the scene of Serbian blast. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Senior economist discusses latest stock market downturn",
+   "source": "NPR Business",
+   "category": "money",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6072191/senior-economist-discusses-latest-stock-market-downturn",
+   "date": "Fri, 11 Dec 2026 04:41:22 -0500",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From NPR Business: Senior economist discusses latest stock market downturn. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Teenage Engineering’s KO-Amp is almost a knockout",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+   "date": "2026-12-12T09:46:00-05:00",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From The Verge: Teenage Engineering’s KO-Amp is almost a knockout. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/pcgamesn-and-pocket-tactics-publisher-network-n-laying-off-majority-of-editorial-staff",
+   "date": "Fri, 11 Dec 2026 14:14:00 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From GamesIndustry.biz: PCGamesN and Pocket Tactics publisher Network N laying off majority of editorial staff. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Chris Mason: Burnham's Manchester City dealings are about much more than football",
+   "source": "BBC",
+   "category": "news",
+   "link": "https://www.bbc.co.uk/news/articles/c60rkd0dej45o?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 12:37:23 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC: Chris Mason: Burnham's Manchester City dealings are about much more than football. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+   "date": "Sat, 12 Dec 2026 12:00:01 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From CNBC: Why the largest used car auction in the U.S. isn't worried about Carvana. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Time to get back into Fortnite",
+   "source": "The Verge",
+   "category": "tech",
+   "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+   "date": "2026-12-11T13:20:38-05:00",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From The Verge: Time to get back into Fortnite. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/hitman-world-of-assassination-reaches-88m-players-and-surpasses-28m-lifetime-units-sold",
+   "date": "Fri, 11 Dec 2026 13:51:40 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From GamesIndustry.biz: Hitman World of Assassination reaches 88m players and surpasses 28m lifetime units sold. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Lacey Turner forced to withdraw from Strictly after injury",
+   "source": "BBC",
+   "category": "news",
+   "link": "https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 21:06:55 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC: Lacey Turner forced to withdraw from Strictly after injury. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+   "date": "Fri, 11 Dec 2026 21:43:24 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From CNBC: FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "For sale: Custom space program, ready to launch",
+   "source": "Ars Technica",
+   "category": "tech",
+   "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+   "date": "Sat, 12 Dec 2026 12:11:14 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From Ars Technica: For sale: Custom space program, ready to launch. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Acorn Computers co-founder Chris Curry passes away at 80",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/acorn-computers-co-founder-chris-curry-passes-away-at-80",
+   "date": "Fri, 11 Dec 2026 13:08:00 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From GamesIndustry.biz: Acorn Computers co-founder Chris Curry passes away at 80. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+   "source": "BBC",
+   "category": "news",
+   "link": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 23:17:00 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC: Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+   "date": "Fri, 11 Dec 2026 19:25:30 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From CNBC: U.S. hemp THC restrictions take effect after shoppers rush to stock up. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+   "source": "Ars Technica",
+   "category": "tech",
+   "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+   "date": "Sat, 12 Dec 2026 11:00:57 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From Ars Technica: Astronaut, others' letters to Arthur C. Clarke need your help digitizing. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY",
+   "source": "GamesIndustry.biz",
+   "category": "games",
+   "link": "https://www.gamesindustry.biz/gta-6-wins-eight-of-nine-nominations-at-the-game-awards-2026-including-goty",
+   "date": "Fri, 11 Dec 2026 08:44:00 +0000",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From GamesIndustry.biz: GTA 6 wins eight of nine nominations at The Game Awards 2026, including GOTY. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding",
+   "source": "BBC",
+   "category": "news",
+   "link": "https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&at_campaign=rss",
+   "date": "Sat, 12 Dec 2026 18:40:53 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From BBC: BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  },
+  {
+   "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+   "source": "CNBC",
+   "category": "money",
+   "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
+   "date": "Fri, 11 Dec 2026 21:41:41 GMT",
+   "ask": "What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "spoken": "From CNBC: Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider. What's your take? Good news or bad news, and why? Give it to me in one sentence, then make the case.",
+   "hot": false
+  }
+ ]
+}
