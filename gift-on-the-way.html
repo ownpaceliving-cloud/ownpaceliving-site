@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print a "Your gift is on its way" card | Own Pace Living</title>
+<meta name="description" content="Ordered a photo gift that will arrive after Christmas? Print a free card with a picture of the gift to put under the tree.">
+<meta property="og:title" content="Print a free &quot;Your gift is on its way&quot; card">
+<meta property="og:description" content="Put a card under the tree that shows the gift that's on its way.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#466653">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<meta property="og:image" content="https://ownpaceliving.com/assets/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+<!-- META PIXEL: paste the Meta Pixel base code here once the Pixel is created (see README). -->
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html" ><img src="assets/logo.png" alt="Own Pace Living" width="300" height="40"></a>
+    <nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="christmas.html">Gifts</a><a href="guides/">Guides</a><a href="send-a-smile.html">Free Card</a><a href="about.html">About</a><a href="help.html">Help</a></nav>
+  </div>
+</header>
+<div class="trust"><ul class="wrap"><li>Damaged items replaced free</li><li>Real people answer every message</li><li>Secure checkout</li><li>Free US shipping</li></ul></div>
+<main id="main">
+<section class="bg-cream gw-intro">
+  <div class="wrap">
+    <p class="eyebrow">Free &middot; print at home</p>
+    <h1>Gift arriving after Christmas? Put this under the tree.</h1>
+    <p class="lead">Made-to-order gifts take a little time. Print a card with a picture of the gift on it, so there&#39;s still something to open on Christmas morning.</p>
+  </div>
+</section>
+<section class="bg-white">
+  <div class="wrap gw-layout">
+    <form class="gw-form" onsubmit="return false">
+      <label for="gw-item">1. Which gift?</label>
+      <select id="gw-item">
+        <option value="blanket">Family Photo Blanket</option>
+        <option value="sweatshirt">Photo Christmas Sweatshirt</option>
+        <option value="mug">Family Photo Mug</option>
+        <option value="ornament">Family Photo Ornament</option>
+      </select>
+      <label for="gw-photo-in">2. The photo you used (optional)</label>
+      <input id="gw-photo-in" type="file" accept="image/*">
+      <p class="form-note" style="margin:0">Shows your photo on the card in place of the gift picture. It stays on your device.</p>
+      <label for="gw-to">3. Who is it for?</label>
+      <input id="gw-to" type="text" placeholder="e.g. Grandma" maxlength="40">
+      <label for="gw-msg">4. A short note (optional)</label>
+      <textarea id="gw-msg" rows="3" maxlength="160" placeholder="It&#39;s being made just for you. Worth the wait, we promise!"></textarea>
+      <label for="gw-from">5. From</label>
+      <input id="gw-from" type="text" placeholder="e.g. The whole family" maxlength="40">
+      <button class="btn btn-primary" type="button" id="gw-print">Print my card</button>
+      <p class="form-note">Prints on one sheet of regular paper. Fold it, tuck it in an envelope or tape it to a ribbon.</p>
+    </form>
+    <div class="gw-preview-wrap">
+      <p class="eyebrow">Your card</p>
+      <div class="gw-card" id="gw-card">
+        <p class="gw-kicker">Merry Christmas<span id="gw-to-out"></span>!</p>
+        <div class="gw-photo" id="gw-photo"><img id="gw-img" src="assets/products/shop-blanket.jpg" alt="Picture of the gift"></div>
+        <h2 class="gw-title">Your <span id="gw-name">Family Photo Blanket</span> is on its way</h2>
+        <p class="gw-msg" id="gw-msg-out">It&#39;s being made just for you. Worth the wait, we promise!</p>
+        <p class="gw-from" id="gw-from-out"></p>
+        <p class="gw-brand">ownpaceliving.com</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="bg-cream">
+  <div class="wrap" style="text-align:center">
+    <h2>Haven&#39;t ordered yet?</h2>
+    <p class="lead" style="margin:0 auto 18px">Upload a photo, see a real preview, and print this card the same day.</p>
+    <a class="btn btn-gold" href="shop.html">See the photo gifts</a>
+  </div>
+</section>
+</main>
+<script>
+(function(){
+  var items={blanket:["Family Photo Blanket","shop-blanket.jpg","#E3EBF1"],sweatshirt:["Photo Christmas Sweatshirt","shop-sweatshirt.jpg","#F3ECE1"],mug:["Family Photo Mug","shop-mug.jpg","#E4EBE3"],ornament:["Family Photo Ornament","shop-ornament.jpg","#F4E4E0"]};
+  var $=function(id){return document.getElementById(id)};
+  var q=new URLSearchParams(location.search).get("item");if(q&&items[q])$("gw-item").value=q;
+  var mine=null;$("gw-photo-in").addEventListener("change",function(e){var f=e.target.files[0];if(!f)return;var r=new FileReader();r.onload=function(){mine=r.result;upd()};r.readAsDataURL(f)});
+  function upd(){var it=items[$("gw-item").value];$("gw-name").textContent=it[0];$("gw-img").src=mine||("assets/products/"+it[1]);$("gw-img").alt="Picture of the "+it[0];$("gw-photo").style.background=it[2];
+    var to=$("gw-to").value.trim();$("gw-to-out").textContent=to?", "+to:"";
+    $("gw-msg-out").textContent=$("gw-msg").value.trim()||$("gw-msg").placeholder.replace("&#39;","'");
+    var fr=$("gw-from").value.trim();$("gw-from-out").textContent=fr?"Love, "+fr:"";}
+  ["gw-item","gw-to","gw-msg","gw-from"].forEach(function(id){$(id).addEventListener("input",upd)});
+  $("gw-print").addEventListener("click",function(){upd();window.print()});
+  upd();
+})();
+</script>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>Own Pace Living</h3>
+        <p>Everyday helpers, heartfelt gifts and honest guides for grandparents and the families who love them.</p>
+        <p>Questions? Email <a href="mailto:ownpaceliving@gmail.com">ownpaceliving@gmail.com</a>. A real person replies within one business day.</p>
+      </div>
+      <div><h3>Shop &amp; learn</h3><ul><li><a href="guides/">Buying Guides</a></li><li><a href="shop.html">Shop</a></li><li><a href="photo-blanket.html">Photo Blankets</a></li><li><a href="reacher.html">Reacher &amp; Grabber</a></li><li><a href="medical-alert-quiz.html">Medical Alert Guide</a></li><li><a href="how-it-helps.html">How It Helps</a></li><li><a href="send-a-smile.html">Send a free card</a></li><li><a href="about.html">About Us</a></li></ul></div>
+      <div><h3>Help</h3><ul><li><a href="help.html">Shipping &amp; FAQ</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="disclosure.html">Affiliate Disclosure</a></li></ul></div>
+    </div>
+    <p class="disclosure">Own Pace Living may earn a commission when you buy through some links on this site, at no extra cost to you. We only recommend products we believe are genuinely useful. Our guides are general information, not medical advice; talk with a doctor about health and safety needs. &copy; <span id="yr">2026</span> Own Pace Living.</p>
+  </div>
+</footer>
+<script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+
+<script src="assets/config.js"></script>
+<script src="assets/forms.js"></script>
+<script src="assets/signup.js"></script>
+<script src="assets/voice.js" defer></script>
+</body>
+</html>

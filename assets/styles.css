@@ -398,7 +398,32 @@ summary { padding: 20px 0; }
 input, select, textarea { font-size: 1.05rem !important; min-height: 52px; }
 input[type="radio"], input[type="checkbox"] { min-height: 0; width: 22px; height: 22px; }
 /* Links inside text are always underlined so they're easy to spot. */
-.prose a, .help-main a, main p a, main li a { text-decoration: underline; text-decoration-thickness: 2px; }
+.prose a:not(.btn), .help-main a:not(.btn), main p a:not(.btn), main li a:not(.btn) { text-decoration: underline; text-decoration-thickness: 2px; }
 /* A clear, thick focus ring for keyboard users. */
 a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 @media (max-width: 600px) { html { font-size: 112.5%; } }   /* 18px on phones so lines don't get too short */
+
+/* ===== "Your gift is on its way" printable card ===== */
+.gw-intro { padding: 48px 0 36px; }
+.gw-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: start; padding: 40px 0 56px; }
+.gw-form { display: flex; flex-direction: column; gap: 8px; }
+.gw-form label { font-weight: 700; margin-top: 10px; }
+.gw-form input, .gw-form select, .gw-form textarea { border: 2px solid var(--cream-2); border-radius: 12px; padding: 12px 14px; font-family: inherit; background: #fff; }
+.gw-form .btn { margin-top: 18px; }
+.gw-card { background: #fff; border: 2px solid var(--cream-2); border-radius: 22px; padding: 28px; text-align: center; box-shadow: 0 10px 30px rgba(36,48,42,.08); }
+.gw-kicker { font-family: "Gloock", Georgia, serif; font-size: 1.6rem; color: #a8322d; margin: 0 0 14px; max-width: none; }
+.gw-photo { border-radius: 16px; overflow: hidden; aspect-ratio: 1/1; max-width: 340px; margin: 0 auto 16px; }
+.gw-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gw-title { font-size: 1.6rem; margin: 0 0 10px; }
+.gw-msg { margin: 0 auto 10px; max-width: 34ch; }
+.gw-from { font-weight: 700; margin: 0 auto 10px; max-width: none; }
+.gw-brand { font-size: .9rem; color: var(--muted); margin: 14px auto 0; max-width: none; }
+@media (max-width: 900px) { .gw-layout { grid-template-columns: 1fr; } }
+@media print {
+  .site-header, .trust, .site-footer, .gw-intro, .gw-form, .gw-preview-wrap > .eyebrow, main > section:not(:has(.gw-card)), .vb-open, .skip { display: none !important; }
+  body { background: #fff; padding: 0 !important; }
+  .gw-layout { display: block; padding: 0; }
+  .gw-card { border: 0; box-shadow: none; padding: 0.3in; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .gw-photo { max-width: 4.2in; }
+}
+

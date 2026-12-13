@@ -29,9 +29,22 @@
 
 <section>
   <div class="wrap prose">
-    <h1>Thank you!</h1>
-    <p class="lead">You&#39;re on the list. We&#39;ll be in touch soon.</p>
-    <a class="btn btn-primary" href="index.html">Back to home</a>
+    <div data-when="signup">
+      <h1>Thank you!</h1>
+      <p class="lead">You&#39;re on the list. We&#39;ll be in touch soon.</p>
+      <a class="btn btn-primary" href="index.html">Back to home</a>
+    </div>
+    <div data-when="order" hidden>
+      <h1>Thank you for your order!</h1>
+      <p class="lead">We&#39;re making it just for you. You&#39;ll get an email with tracking as soon as it ships.</p>
+      <div class="card" style="margin:24px 0">
+        <h2 style="margin-top:0">Will it arrive after Christmas?</h2>
+        <p>Print a free card with a picture of your gift, so there&#39;s still something to open under the tree.</p>
+        <a class="btn btn-gold" href="gift-on-the-way.html">Print a &ldquo;gift on its way&rdquo; card</a>
+      </div>
+      <p>Questions? Email <a href="mailto:ownpaceliving@gmail.com">ownpaceliving@gmail.com</a>. A real person replies within one business day.</p>
+    </div>
+    <script>if(/[?&]order=/.test(location.search)){document.querySelector('[data-when="signup"]').hidden=true;document.querySelector('[data-when="order"]').hidden=false;}</script>
   </div>
 </section>
 
