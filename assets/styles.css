@@ -6,7 +6,7 @@
   --cream-2: #d9ded8;
   --gold: #D9A441;
   --ink: #24302a;
-  --muted: #55635b;
+  --muted: #45524a;
   --white: #FFFFFF;
   --radius: 14px;
   --max: 1120px;
@@ -378,3 +378,27 @@ h1.center { margin-bottom: 36px; }
 [hidden] { display: none !important; }
 /* "Photo coming soon" boxes: soft solid color, matching the product grid. */
 .soon-box { background: #efe9de; }
+
+/* ===== Easy-reading pass (for older eyes) =====
+   Bigger base text, no tiny labels, stronger contrast, bigger tap targets. */
+html { font-size: 118.75%; }               /* 19px base (was 18px) */
+body { line-height: 1.65; }
+p, li, td, th, summary { max-width: 72ch; }
+.eyebrow, .pick-label { font-size: 0.9rem; letter-spacing: 0.06em; }   /* about 17px, was 15px */
+.band-green .eyebrow { color: #F6E2B3; }    /* light gold: readable on green (was too faint) */
+.trust ul { font-size: 1rem; }
+.nav a { font-size: 1.05rem; padding: 12px 12px; min-height: 48px; display: inline-flex; align-items: center; }
+.tag, .pcard-tag, .tile-badge { font-size: 0.9rem; }
+.form-note, .help-policy, .disclosure { font-size: 0.95rem; }
+.cite { font-size: 0.85em; padding: 0 2px; }
+.pcard-body p, .tile-body p:not(.eyebrow) { font-size: 1.02rem; }
+.pcard-btn { padding: 14px 24px; font-size: 1.1rem; }
+.pcard-price { font-size: 1.6rem; }
+summary { padding: 20px 0; }
+input, select, textarea { font-size: 1.05rem !important; min-height: 52px; }
+input[type="radio"], input[type="checkbox"] { min-height: 0; width: 22px; height: 22px; }
+/* Links inside text are always underlined so they're easy to spot. */
+.prose a, .help-main a, main p a, main li a { text-decoration: underline; text-decoration-thickness: 2px; }
+/* A clear, thick focus ring for keyboard users. */
+a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+@media (max-width: 600px) { html { font-size: 112.5%; } }   /* 18px on phones so lines don't get too short */
