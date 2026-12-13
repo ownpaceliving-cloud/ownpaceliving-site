@@ -12,9 +12,11 @@ window.OPL_CONFIG = {
   shopEndpoint: "https://script.google.com/macros/s/AKfycbwX_-Yv911NLTd8Y6oc9HvxdvCr0a546VUQG8hzJHiIMqcvD2hQJdKxhi5dPbnITNqRIg/exec",
   // false while Stripe is in test mode: Buy buttons only show with ?shoptest=1 in the address.
   // Set to true after switching the script to the live Stripe key.
-  shopLive: false,
+  shopLive: true,
   // true once the Meowl print file is uploaded and MEOWL_IMAGE_URL is set in the script.
   meowlReady: false,
+  // true once the updated shop script (sweatshirt, mug, ornament) is deployed as a New version.
+  giftsReady: false,
   // Big "Tell us what would help" voice button. true once the updated shop script (voice action)
   // is deployed. Messages are emailed to NOTIFY_EMAIL (script property) or the script owner.
   voiceReady: false,
