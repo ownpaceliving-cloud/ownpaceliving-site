@@ -454,3 +454,8 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
   .pr-sheet { border: 0; padding: 0; margin: 0; }
   .ws-grid td { width: 0.6in; height: 0.6in; font-size: 26pt; }
 }
+
+/* ===== Occasion gift pages ===== */
+.occ-links { font-size: 1.15rem; line-height: 1.9; padding-left: 1.2em; }
+.occ-links a { display: inline-block; padding: 6px 0; color: var(--green, #466653); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
+.band-green .form-note { color: #E8F0EA; }
