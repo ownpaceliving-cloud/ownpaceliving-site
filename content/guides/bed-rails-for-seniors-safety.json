@@ -1,0 +1,113 @@
+{
+  "slug": "bed-rails-for-seniors-safety",
+  "crumb": "Bedroom safety",
+  "title": "Bed Rails for Seniors: How to Choose a Safe One | Own Pace Living",
+  "h1": "Bed rails for seniors: how to choose a safe one",
+  "desc": "Before you buy a bed rail for a parent, check the fit, the gap at the headboard and the safety standard. Plain-English tips based on federal safety advice.",
+  "answer": "A bed assist rail can make getting up easier, but fit matters more than anything. The federal safety agency says 90% of injuries tied to these rails come from getting trapped [[cpsc-90]]. Buy one that meets the federal safety standard and isn't recalled [[cpsc-standard]]. Leave a gap of at least 12.5 inches between the rail and the headboard or footboard [[cpsc-gap]].",
+  "picks": [
+    {
+      "name": "Bed assist handle that meets the safety standard",
+      "badge": "Check the label",
+      "q": "adult bed assist rail",
+      "why": "A short handle that slides under the mattress gives something firm to push up on. Look for one that says it meets the mandatory safety standard [[cpsc-standard]].",
+      "look": [
+        "Says it meets the federal safety standard",
+        "Compatible with your mattress",
+        "Retention strap installed and secured"
+      ]
+    },
+    {
+      "name": "Motion night light",
+      "q": "motion sensor night light plug in",
+      "why": "A light that turns on by itself when they get up at night helps them see the floor on the way to the bathroom.",
+      "look": [
+        "Turns on with motion",
+        "Soft, warm light",
+        "Plugs in near the bed"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "h": "Why fit matters so much",
+      "html": "<p>The federal safety agency says 90% of injuries tied to adult portable bed rails come from people getting trapped at the head, chest or neck [[cpsc-90]]. Since 2021 it has recalled more than 3 million of them [[cpsc-recall]]. So a rail that fits snugly, with no gaps a person could slip into, matters more than any other feature.</p>"
+    },
+    {
+      "h": "Before you buy",
+      "html": "<p>Check that the rail isn&#39;t on a recall list and that it meets the mandatory safety standard [[cpsc-standard]]. Make sure it&#39;s made to work with your mattress.</p>"
+    },
+    {
+      "h": "After you set it up",
+      "html": "<p>Leave at least 12.5 inches between the rail and the headboard or footboard [[cpsc-gap]]. Push on the rail and the mattress edge to check for gaps. Check it regularly to make sure it&#39;s still secure.</p><p>If your parent is confused at night or has trouble moving, ask their doctor or a physical therapist before using any bed rail.</p>"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Are bed rails safe for elderly people?",
+      "a": "They can help, but they carry a real risk of getting trapped [[cpsc-90]]. Choose one that meets the safety standard, fits the bed tightly, and leaves a big enough gap at the headboard."
+    },
+    {
+      "q": "How big should the gap be between a bed rail and the headboard?",
+      "a": "At least 12.5 inches, according to the federal safety agency [[cpsc-gap]]."
+    },
+    {
+      "q": "How do I know if a bed rail was recalled?",
+      "a": "Check the recall list on cpsc.gov, the federal safety agency&#39;s site, before you buy or use it."
+    }
+  ],
+  "sources": [
+    {
+      "id": "cpsc-90",
+      "title": "Adult Portable Bed Rails",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Adult-Portable-Bed-Rails",
+      "quote": "CPSC data show that 90% of injuries associated with adult portable bed rails are from entrapment of the head, chest or neck.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "cpsc-recall",
+      "title": "Adult Portable Bed Rails",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Adult-Portable-Bed-Rails",
+      "quote": "Since 2021, CPSC has recalled more than 3 million adult portable bed rails through nine recalls and safety warning notices.",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "cpsc-standard",
+      "title": "Adult Portable Bed Rails",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Adult-Portable-Bed-Rails",
+      "quote": "Make sure that your bedrail is not recalled and that it complies with the mandatory safety standard",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    },
+    {
+      "id": "cpsc-gap",
+      "title": "Adult Portable Bed Rails",
+      "publisher": "U.S. Consumer Product Safety Commission",
+      "url": "https://www.cpsc.gov/Safety-Education/Safety-Education-Centers/Adult-Portable-Bed-Rails",
+      "quote": "Make sure that there is at least a 12.5” gap between the bed rail and headboard/footboard",
+      "verified": {
+        "date": "2026-12-13",
+        "method": "Opened the page and found the quote word for word; independent fact-check pass 2026-12-13"
+      }
+    }
+  ],
+  "published": "",
+  "updated": "2026-12-13",
+  "status": "published",
+  "order": 16,
+  "qa": {
+    "date": "2026-12-13",
+    "warnings": 4
+  }
+}
