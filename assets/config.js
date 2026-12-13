@@ -16,10 +16,10 @@ window.OPL_CONFIG = {
   // true once the Meowl print file is uploaded and MEOWL_IMAGE_URL is set in the script.
   meowlReady: false,
   // true once the updated shop script (sweatshirt, mug, ornament) is deployed as a New version.
-  giftsReady: false,
+  giftsReady: true,
   // Big "Tell us what would help" voice button. true once the updated shop script (voice action)
   // is deployed. Messages are emailed to NOTIFY_EMAIL (script property) or the script owner.
-  voiceReady: false,
+  voiceReady: true,
 
   // Amazon Associates tracking ID (looks like "ownpaceliving-20"). Paste it once approved and every
   // "See options on Amazon" button in the guides starts earning. Leave "" until then.

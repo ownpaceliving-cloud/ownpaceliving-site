@@ -64,7 +64,7 @@ var PRODUCTS = {
   "mug-11":        { name: "Photo Mug, 11 oz", price: 2495, printfulProduct: 19, variant: 1320, customerPhoto: true },
   "mug-15":        { name: "Photo Mug, 15 oz", price: 2995, printfulProduct: 19, variant: 4830, customerPhoto: true },
   "ornament":      { name: "Photo Ornament (ceramic)", price: 1995, printfulProduct: 881,
-                     variants: { "Circle": 22782, "Heart": 22783, "Star": 22784, "Snowflake": 22785 }, customerPhoto: true },
+                     variants: { "Circle": 22782, "Heart": 22783, "Star": 22784, "Snowflake": 22785 }, customerPhoto: true, placement: "front" },
   "meowl-mini":    { name: "Meowl Pillow, Mini 10 in",    price: 3900, printfulProduct: 743, variant: 19122, customerPhoto: false },
   "meowl-classic": { name: "Meowl Pillow, Classic 16 in", price: 4900, printfulProduct: 743, variant: 19123, customerPhoto: false },
   "meowl-big":     { name: "Meowl Pillow, Big 22 in",     price: 5900, printfulProduct: 743, variant: 19124, customerPhoto: false },
