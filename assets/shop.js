@@ -86,6 +86,9 @@
         im.src = u; im.alt = "Preview of your finished order"; im.loading = "lazy";
         gallery.appendChild(im);
       });
+      // Swap the big product photo at the top for the customer's own preview.
+      var hero = document.querySelector("[data-hero-img]");
+      if (hero && urls[0]) { hero.src = urls[0]; hero.alt = "Preview of your order with your photo"; var tag = document.querySelector("[data-hero-tag]"); if (tag) tag.textContent = "Your photo"; }
       say("Here it is! Happy with it? Tap Buy now.");
       if (buyBtn) buyBtn.disabled = false;
     }).catch(function (e) { say(e.message || "Something went wrong. Please try again.", true); })
