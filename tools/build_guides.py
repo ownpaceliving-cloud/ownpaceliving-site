@@ -157,7 +157,7 @@ idx += '</div></div></section><script src="/assets/activity.js"></script>\n' + F
 open(os.path.join(ROOT,"guides","index.html"),"w").write(idx)
 
 # sitemap
-pages = ["/","/guides/"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/memorial-photo-blanket.html","/photo-mug.html","/photo-ornament.html","/gift-on-the-way.html","/printables.html","/gifts.html"]+[f"/gifts-{s}.html" for s in ["mothers-day","fathers-day","grandparents-day","valentines-day","birthday","anniversary","sympathy"]]+["/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
+pages = ["/","/guides/","/local/","/local/sonoma-library-tech-help.html"]+[f"/guides/{g['slug']}.html" for g in GUIDES]+["/shop.html","/send-a-smile.html","/christmas.html","/christmas-sweaters.html","/photo-blanket.html","/memorial-photo-blanket.html","/photo-mug.html","/photo-ornament.html","/gift-on-the-way.html","/printables.html","/gifts.html"]+[f"/gifts-{s}.html" for s in ["mothers-day","fathers-day","grandparents-day","valentines-day","birthday","anniversary","sympathy"]]+["/meowls.html","/reacher.html","/medical-alert-quiz.html","/how-it-helps.html","/about.html","/help.html","/disclosure.html","/privacy.html"]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"  <url><loc>{SITE}{p}</loc></url>\n" for p in pages) + "</urlset>\n"
 open(os.path.join(ROOT,"sitemap.xml"),"w").write(sm)
 open(os.path.join(ROOT,"robots.txt"),"w").write(f"User-agent: *\nAllow: /\nDisallow: /thanks.html\nDisallow: /riff/\n\nSitemap: {SITE}/sitemap.xml\n")
