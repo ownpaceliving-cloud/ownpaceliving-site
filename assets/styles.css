@@ -459,3 +459,15 @@ a:focus-visible, button:focus-visible, summary:focus-visible, input:focus-visibl
 .occ-links { font-size: 1.15rem; line-height: 1.9; padding-left: 1.2em; }
 .occ-links a { display: inline-block; padding: 6px 0; color: var(--green, #466653); text-decoration: underline; text-underline-offset: 3px; font-weight: 700; }
 .band-green .form-note { color: #E8F0EA; }
+
+@media print {
+  body:has(#ws-sheet) main > section.bg-white, body:has(#ws-sheet) main > section.bg-white .wrap { padding: 0; }
+  #ws-sheet .ws-grid td { width: .49in; height: .49in; font-size: 22pt; }
+  #ws-sheet .ws-words { grid-template-columns: repeat(4,1fr); font-size: 13pt; gap: 4pt; }
+  #ws-sheet .pr-h { font-size: 21pt; margin-bottom: 8pt; }
+  #ws-sheet .pr-sub, #ws-sheet .pr-foot { font-size: 13pt; margin: 8pt auto; }
+}
+@media screen and (max-width: 520px) {
+  #ws-sheet {padding: 12px 4px; overflow-x:auto}
+  #ws-sheet .ws-grid td {font-size:clamp(16px,4.7vw,22px);padding:0}
+}

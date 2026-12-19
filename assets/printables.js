@@ -49,7 +49,7 @@
     var name = $("#ws-theme").selectedOptions[0].textContent;
     var html = '<h2 class="pr-h">Word search: ' + name + '</h2><table class="ws-grid" aria-label="Word search grid">';
     g.forEach(function (row) { html += "<tr>" + row.map(function (ch) { return "<td>" + ch + "</td>"; }).join("") + "</tr>"; });
-    html += '</table><p class="pr-sub">Find these words. They go across, down or diagonally.</p><ul class="ws-words">' + words.sort().map(function (w) { return "<li>" + w + "</li>"; }).join("") + '</ul><p class="pr-foot">Free from ownpaceliving.com/printables</p>';
+    html += '</table><p class="pr-sub">Find these words. They go across, down or diagonally.</p><ul class="ws-words">' + words.sort().map(function (w) { return "<li>" + w + "</li>"; }).join("") + '</ul><p class="pr-foot">Free from ownpaceliving.com/printables.html</p>';
     $("#ws-sheet").innerHTML = html;
   }
   $("#ws-theme").addEventListener("change", drawWS);
@@ -67,7 +67,7 @@
     for (var i = 0; i < first; i++, cell++) html += "<td></td>";
     for (var d = 1; d <= days; d++, cell++) { if (cell && cell % 7 === 0) html += "</tr><tr>"; html += "<td><span>" + d + "</span></td>"; }
     while (cell % 7) { html += "<td></td>"; cell++; }
-    html += '</tr></table><p class="pr-foot">Free from ownpaceliving.com/printables</p>';
+    html += '</tr></table><p class="pr-foot">Free from ownpaceliving.com/printables.html</p>';
     $("#cal-sheet").innerHTML = html;
   }
   var now = new Date(); sel.value = now.getFullYear() === 2027 ? now.getMonth() : 0;
@@ -80,7 +80,7 @@
     $("#med-sheet").innerHTML = '<h2 class="pr-h">' + (who ? who.replace(/</g, "&lt;") + "&#39;s medicines" : "My medicines") + '</h2>' +
       '<table class="med-grid"><tr><th>Medicine</th><th>How much</th><th>Morning</th><th>Noon</th><th>Evening</th><th>Bedtime</th></tr>' + rows + "</table>" +
       '<p class="pr-sub">Doctor&#39;s phone: ____________________ &nbsp; Pharmacy: ____________________</p>' +
-      '<p class="pr-foot">Keep this list up to date and bring it to every appointment. Free from ownpaceliving.com/printables</p>';
+      '<p class="pr-foot">Keep this list up to date and bring it to every appointment. Free from ownpaceliving.com/printables.html</p>';
   }
   $("#med-name").addEventListener("input", drawMed); drawMed();
 })();
