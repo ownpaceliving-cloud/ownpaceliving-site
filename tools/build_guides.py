@@ -9,7 +9,7 @@ def human(d): return datetime.date.fromisoformat(d).strftime("%B %-d, %Y")
 def amz(q):
     return "https://www.amazon.com/s?k=" + quote_plus(q)
 
-NAV = [("/index.html","Home"),("/shop.html","Shop"),("/christmas.html","Gifts"),("/guides/","Guides"),("/send-a-smile.html","Free Card"),("/about.html","About"),("/help.html","Help")]
+NAV = [("/index.html","Home"),("/printables.html","Printables"),("/guides/","Guides"),("/shop.html","Shop"),("/send-a-smile.html","Free card"),("/help.html","Help")]
 
 def head(title, desc, path, schema):
     return f"""<!DOCTYPE html>
@@ -146,12 +146,14 @@ schema = {"@context":"https://schema.org","@type":"CollectionPage","name":"Buyin
 idx = head("Buying Guides for Aging in Place | Own Pace Living","Plain-English buying guides for older adults and their families: reachers, bathroom safety, medical alerts, dressing aids and gifts.","/guides/",schema)
 idx += """<section class="bg-cream"><div class="wrap">
 <h1>Buying guides</h1>
-<p class="lead">Plain-English guides to the everyday tools that help parents and grandparents stay independent at home. Each one tells you what to look for and what to skip.</p>
+<p class="lead">Compare everyday tools and gifts. Search by topic, such as kitchen, reading or pets.</p>
+<div class="pace-search" hidden><label for="filter">Find a guide</label> <input type="search" id="filter" placeholder="Type a keyword"><span role="status" id="results"></span></div>
+<script src="/assets/filter.js" defer></script>
 <div class="guide-grid">
 """
 for g in GUIDES:
     idx += f'<a class="guide-card" href="/guides/{g["slug"]}.html"><p class="eyebrow">{g["crumb"]}</p><h2>{g["h1"]}</h2><p>{g["desc"]}</p><span class="more">Read the guide &rsaquo;</span></a>\n'
-idx += "</div></div></section>\n" + FOOT
+idx += '</div></div></section><script src="/assets/activity.js"></script>\n' + FOOT
 open(os.path.join(ROOT,"guides","index.html"),"w").write(idx)
 
 # sitemap

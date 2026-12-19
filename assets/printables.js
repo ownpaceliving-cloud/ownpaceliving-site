@@ -4,10 +4,17 @@
   // Tabs
   document.querySelectorAll("[data-tab]").forEach(function (b) {
     b.addEventListener("click", function () {
-      document.querySelectorAll("[data-tab]").forEach(function (x) { x.className = "btn " + (x === b ? "btn-primary" : "btn-outline"); });
+      document.querySelectorAll("[data-tab]").forEach(function (x) { x.setAttribute("aria-pressed", String(x === b)); x.className = "btn " + (x === b ? "btn-primary" : "btn-outline"); });
       document.querySelectorAll("[data-panel]").forEach(function (p) { p.hidden = p.dataset.panel !== b.dataset.tab; });
     });
   });
+  function choosePanel() {
+    var id = location.hash.slice(1);
+    if (!["cal","med","ws"].includes(id)) id = "ws";
+    document.querySelector('[data-tab="'+id+'"]').click();
+  }
+  choosePanel();
+  window.addEventListener("hashchange",choosePanel);
   document.querySelectorAll("[data-print]").forEach(function (b) { b.addEventListener("click", function () { window.print(); }); });
 
   // ---------- Word search ----------
