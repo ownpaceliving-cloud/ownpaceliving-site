@@ -15,6 +15,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Gloock&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 <!-- META PIXEL: paste the Meta Pixel base code here once the Pixel is created (see README). -->
+<style>
+.pr-choice {background:#f5f6ef;padding:14px 18px;margin:0 0 20px;border-radius:12px}
+.pr-choice a {display:inline-block;padding:10px 0;color:#254d3b;text-decoration:underline;text-underline-offset:4px;font-weight:700}
+.pr-choice small {display:block;font-size:1rem;color:#37463f}
+@media print { .pr-choice {display:none!important} }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -47,6 +53,10 @@
         <button class="btn btn-outline" type="button" id="ws-new">Make a new one</button>
         <button class="btn btn-primary" type="button" data-print>Print</button>
       </div>
+      <aside class="pr-choice" aria-label="Optional paid link">
+        Prefer a book you can take along? <a data-amz href="https://www.amazon.com/s?k=large+print+word+search+books+for+adults" rel="sponsored nofollow noopener" target="_blank">See large-print puzzle books on Amazon</a>
+        <small>Paid link. As an Amazon Associate I earn from qualifying purchases.</small>
+      </aside>
       <div class="pr-sheet" id="ws-sheet"></div>
     </div>
     <div class="pr-panel" data-panel="cal" hidden>
@@ -55,6 +65,10 @@
         <select id="cal-month"></select>
         <button class="btn btn-primary" type="button" data-print>Print</button>
       </div>
+      <aside class="pr-choice" aria-label="Optional paid link">
+        No printer? Prefer a wall calendar? <a data-amz href="https://www.amazon.com/s?k=2027+large+print+wall+calendar+large+numbers+writing+space" rel="sponsored nofollow noopener" target="_blank">Compare 2027 calendars on Amazon</a>
+        <small>Paid link. As an Amazon Associate I earn from qualifying purchases.</small>
+      </aside>
       <div class="pr-sheet" id="cal-sheet"></div>
     </div>
     <div class="pr-panel" data-panel="med" hidden>
@@ -81,15 +95,9 @@
       </form>
     </div>
     <div>
-      <h2>Choosing a wall calendar</h2>
-      <p>For reading across a room, look for bold numbers. For handwritten reminders, check the size of each day’s box before ordering.</p>
-      <p class="form-note">Paid link. As an Amazon Associate I earn from qualifying purchases.</p>
-      <a class="btn btn-outline" data-amz href="https://www.amazon.com/s?k=2027+large+print+wall+calendar+large+numbers+writing+space" rel="sponsored nofollow noopener" target="_blank">Compare 2027 calendars on Amazon</a>
-      <h2 style="margin-top:32px">Prefer a puzzle book?</h2>
-      <p>No printer handy? A large-print puzzle book works on the go. Look for a spiral binding if you like the pages to lie flat.</p>
-      <p class="form-note">Paid link. <a href="disclosure.html">How we make money</a>.</p>
-      <a class="btn btn-gold" data-amz href="https://www.amazon.com/s?k=large+print+word+search+books+for+adults" rel="sponsored nofollow noopener" target="_blank">See large-print puzzle books on Amazon</a>
-
+      <h2>Choosing a large-print edition</h2>
+      <p>For a wall calendar, look for bold numbers and enough space in each box to write appointments. For word searches, check the sample pages for letter size and spacing. Spiral binding helps a book lie flat.</p>
+      <a href="disclosure.html">How we make money</a>
     </div>
   </div>
 </section>
